@@ -1,0 +1,24 @@
+[project]
+name = "micro-soc-aura"
+version = "0.1.0"
+description = "Add your description here"
+readme = "README.md"
+requires-python = ">=3.13"
+dependencies = [
+    "beautifulsoup4>=4.13.4",
+    "django-redis>=5.4.0",
+    "lxml>=5.4.0",
+    "micro-core-aura",
+    "requests>=2.32.3",
+]
+
+[dependency-groups]
+dev = [
+    "bandit>=1.8.3",
+    "flake8>=7.2.0",
+    "pre-commit>=4.2.0",
+    "pylint>=3.3.7",
+]
+
+[tool.uv.sources]
+micro-core-aura = { git = "https://dev.azure.com/CelulaAIOPSredes/Casos_de_abonado/_git/micro-core-aura" }

@@ -1,0 +1,9 @@
+Traceback (most recent call last):
+  File "F:\Crowdsourcing\medux_to_db.py", line 11, in <module>
+    import utils.medux_api as mdx
+  File "F:\Crowdsourcing\utils\medux_api.py", line 8, in <module>
+    import config as cfg
+  File "F:\Crowdsourcing\config.py", line 66
+    "daniel.cardenas@amaris.com, 
+    ^
+SyntaxError: unterminated string literal (detected at line 66)

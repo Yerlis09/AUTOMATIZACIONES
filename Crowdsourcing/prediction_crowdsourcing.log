@@ -1,0 +1,1334 @@
+2026-05-18 04:00:36,986 - INFO - Fecha de hoy : 2026-05-18 04:00:33.519571.
+2026-05-18 04:00:36,987 - INFO - Fecha mas reciente en ambit_summary : 2026-05-18.
+2026-05-18 04:00:36,987 - INFO - Fecha mas antigua en las predicciones : 2026-05-03.
+2026-05-18 04:00:36,987 - INFO - Fecha inicial del dataset : 2025-05-01.
+2026-05-18 04:00:36,987 - INFO - Datos nuevos encontrados, iniciando predicciones.
+2026-05-18 04:00:37,591 - INFO - 0: Municipal, ÁBREGO - NORTE DE SANTANDER
+2026-05-18 04:00:37,591 - INFO - df_summary_acotado esta vacio.
+2026-05-18 04:00:37,959 - INFO - 1: Municipal, ACACÍAS - META
+2026-05-18 04:00:37,963 - INFO - La fecha mas reciente del ambito esta atrasada con respecto a la fecha actual por 4 dias.
+2026-05-18 04:00:37,963 - INFO - Se realizara la prediccion.
+2026-05-18 04:00:57,472 - INFO - Calculo realizado correctamente!
+2026-05-18 04:00:57,727 - INFO - 2: Municipal, ACEVEDO - HUILA
+2026-05-18 04:00:57,730 - INFO - La fecha mas reciente del ambito esta atrasada con respecto a la fecha actual por 5 dias.
+2026-05-18 04:00:57,730 - INFO - Se realizara la prediccion.
+2026-05-18 04:00:58,319 - INFO - 3: Municipal, AGUACHICA - CESAR
+2026-05-18 04:00:58,322 - INFO - La fecha mas reciente del ambito esta atrasada con respecto a la fecha actual por 4 dias.
+2026-05-18 04:00:58,323 - INFO - Se realizara la prediccion.
+2026-05-18 04:01:16,449 - INFO - Calculo realizado correctamente!
+2026-05-18 04:01:16,747 - INFO - 4: Municipal, AGUSTÍN CODAZZI - CESAR
+2026-05-18 04:01:16,750 - INFO - La fecha mas reciente del ambito esta atrasada con respecto a la fecha actual por 4 dias.
+2026-05-18 04:01:16,750 - INFO - Se realizara la prediccion.
+2026-05-18 04:01:35,551 - INFO - Calculo realizado correctamente!
+2026-05-18 04:01:35,846 - INFO - 5: Municipal, ANDALUCÍA - VALLE DEL CAUCA
+2026-05-18 04:01:35,849 - INFO - La fecha mas reciente del ambito esta atrasada con respecto a la fecha actual por 4 dias.
+2026-05-18 04:01:35,849 - INFO - Se realizara la prediccion.
+2026-05-18 04:01:54,682 - INFO - Calculo realizado correctamente!
+2026-05-18 04:01:54,977 - INFO - 6: Municipal, APARTADÓ - ANTIOQUIA
+2026-05-18 04:01:54,977 - INFO - La fecha mas reciente del ambito esta atrasada con respecto a la fecha actual por 4 dias.
+2026-05-18 04:01:54,977 - INFO - Se realizara la prediccion.
+2026-05-18 04:02:13,370 - INFO - Calculo realizado correctamente!
+2026-05-18 04:02:13,657 - INFO - 7: Municipal, ARAUCA - ARAUCA
+2026-05-18 04:02:13,657 - INFO - La fecha mas reciente del ambito esta atrasada con respecto a la fecha actual por 4 dias.
+2026-05-18 04:02:13,657 - INFO - Se realizara la prediccion.
+2026-05-18 04:02:32,202 - INFO - Calculo realizado correctamente!
+2026-05-18 04:02:32,458 - INFO - 8: Municipal, ARGELIA - CAUCA
+2026-05-18 04:02:32,461 - INFO - La fecha mas reciente del ambito esta atrasada con respecto a la fecha actual por 4 dias.
+2026-05-18 04:02:32,461 - INFO - Se realizara la prediccion.
+2026-05-18 04:02:33,030 - INFO - 9: Municipal, ARJONA - BOLÍVAR
+2026-05-18 04:02:33,033 - INFO - La fecha mas reciente del ambito esta atrasada con respecto a la fecha actual por 137 dias.
+2026-05-18 04:02:33,033 - INFO - No se realizara la prediccion.
+2026-05-18 04:02:33,388 - INFO - 10: Municipal, ARMENIA - QUINDIO
+2026-05-18 04:02:33,392 - INFO - La fecha mas reciente del ambito esta atrasada con respecto a la fecha actual por 4 dias.
+2026-05-18 04:02:33,393 - INFO - Se realizara la prediccion.
+2026-05-18 04:02:51,729 - INFO - Calculo realizado correctamente!
+2026-05-18 04:02:52,013 - INFO - 11: Municipal, BALBOA - CAUCA
+2026-05-18 04:02:52,016 - INFO - La fecha mas reciente del ambito esta atrasada con respecto a la fecha actual por 4 dias.
+2026-05-18 04:02:52,017 - INFO - Se realizara la prediccion.
+2026-05-18 04:03:10,231 - INFO - Calculo realizado correctamente!
+2026-05-18 04:03:10,519 - INFO - 12: Municipal, BARBACOAS - NARIÑO
+2026-05-18 04:03:10,522 - INFO - La fecha mas reciente del ambito esta atrasada con respecto a la fecha actual por 4 dias.
+2026-05-18 04:03:10,522 - INFO - Se realizara la prediccion.
+2026-05-18 04:03:28,703 - INFO - Calculo realizado correctamente!
+2026-05-18 04:03:29,000 - INFO - 13: Municipal, BARRANCABERMEJA - SANTANDER
+2026-05-18 04:03:29,002 - INFO - La fecha mas reciente del ambito esta atrasada con respecto a la fecha actual por 4 dias.
+2026-05-18 04:03:29,002 - INFO - Se realizara la prediccion.
+2026-05-18 04:03:47,614 - INFO - Calculo realizado correctamente!
+2026-05-18 04:03:47,912 - INFO - 14: Municipal, BARRANCAS - LA GUAJIRA
+2026-05-18 04:03:47,915 - INFO - La fecha mas reciente del ambito esta atrasada con respecto a la fecha actual por 4 dias.
+2026-05-18 04:03:47,915 - INFO - Se realizara la prediccion.
+2026-05-18 04:04:06,249 - INFO - Calculo realizado correctamente!
+2026-05-18 04:04:06,543 - INFO - 15: Municipal, BARRANQUILLA - ATLÁNTICO
+2026-05-18 04:04:06,546 - INFO - La fecha mas reciente del ambito esta atrasada con respecto a la fecha actual por 4 dias.
+2026-05-18 04:04:06,547 - INFO - Se realizara la prediccion.
+2026-05-18 04:04:25,457 - INFO - Calculo realizado correctamente!
+2026-05-18 04:04:25,753 - INFO - 16: Municipal, BELLO - ANTIOQUIA
+2026-05-18 04:04:25,756 - INFO - La fecha mas reciente del ambito esta atrasada con respecto a la fecha actual por 4 dias.
+2026-05-18 04:04:25,756 - INFO - Se realizara la prediccion.
+2026-05-18 04:04:44,490 - INFO - Calculo realizado correctamente!
+2026-05-18 04:04:44,796 - INFO - 17: Municipal, BOGOTÁ D.C. - BOGOTÁ D.C.
+2026-05-18 04:04:44,799 - INFO - La fecha mas reciente del ambito esta atrasada con respecto a la fecha actual por 1 dias.
+2026-05-18 04:04:44,799 - INFO - Se realizara la prediccion.
+2026-05-18 04:05:03,386 - INFO - Calculo realizado correctamente!
+2026-05-18 04:05:03,648 - INFO - 18: Municipal, BOLÍVAR - VALLE DEL CAUCA
+2026-05-18 04:05:03,651 - INFO - La fecha mas reciente del ambito esta atrasada con respecto a la fecha actual por 4 dias.
+2026-05-18 04:05:03,651 - INFO - Se realizara la prediccion.
+2026-05-18 04:05:04,223 - INFO - 19: Municipal, BUCARAMANGA - SANTANDER
+2026-05-18 04:05:04,223 - INFO - La fecha mas reciente del ambito esta atrasada con respecto a la fecha actual por 1 dias.
+2026-05-18 04:05:04,223 - INFO - Se realizara la prediccion.
+2026-05-18 04:05:22,903 - INFO - Calculo realizado correctamente!
+2026-05-18 04:05:23,209 - INFO - 20: Municipal, BUENAVENTURA - VALLE DEL CAUCA
+2026-05-18 04:05:23,212 - INFO - La fecha mas reciente del ambito esta atrasada con respecto a la fecha actual por 4 dias.
+2026-05-18 04:05:23,212 - INFO - Se realizara la prediccion.
+2026-05-18 04:05:41,898 - INFO - Calculo realizado correctamente!
+2026-05-18 04:05:42,189 - INFO - 21: Municipal, BUGALAGRANDE - VALLE DEL CAUCA
+2026-05-18 04:05:42,190 - INFO - La fecha mas reciente del ambito esta atrasada con respecto a la fecha actual por 4 dias.
+2026-05-18 04:05:42,190 - INFO - Se realizara la prediccion.
+2026-05-18 04:06:01,029 - INFO - Calculo realizado correctamente!
+2026-05-18 04:06:01,316 - INFO - 22: Municipal, CAJIBÍO - CAUCA
+2026-05-18 04:06:01,319 - INFO - La fecha mas reciente del ambito esta atrasada con respecto a la fecha actual por 4 dias.
+2026-05-18 04:06:01,320 - INFO - Se realizara la prediccion.
+2026-05-18 04:06:19,084 - INFO - Calculo realizado correctamente!
+2026-05-18 04:06:19,372 - INFO - 23: Municipal, CAJICÁ - CUNDINAMARCA
+2026-05-18 04:06:19,375 - INFO - La fecha mas reciente del ambito esta atrasada con respecto a la fecha actual por 4 dias.
+2026-05-18 04:06:19,375 - INFO - Se realizara la prediccion.
+2026-05-18 04:06:38,042 - INFO - Calculo realizado correctamente!
+2026-05-18 04:06:38,333 - INFO - 24: Municipal, CALARCÁ - QUINDIO
+2026-05-18 04:06:38,336 - INFO - La fecha mas reciente del ambito esta atrasada con respecto a la fecha actual por 4 dias.
+2026-05-18 04:06:38,337 - INFO - Se realizara la prediccion.
+2026-05-18 04:06:56,677 - INFO - Calculo realizado correctamente!
+2026-05-18 04:06:56,923 - INFO - 25: Municipal, CALDAS - ANTIOQUIA
+2026-05-18 04:06:56,923 - INFO - df_summary_acotado esta vacio.
+2026-05-18 04:06:57,209 - INFO - 26: Municipal, CALI - VALLE DEL CAUCA
+2026-05-18 04:06:57,209 - INFO - La fecha mas reciente del ambito esta atrasada con respecto a la fecha actual por 1 dias.
+2026-05-18 04:06:57,209 - INFO - Se realizara la prediccion.
+2026-05-18 04:07:15,910 - INFO - Calculo realizado correctamente!
+2026-05-18 04:07:16,199 - INFO - 27: Municipal, CALIMA - VALLE DEL CAUCA
+2026-05-18 04:07:16,203 - INFO - La fecha mas reciente del ambito esta atrasada con respecto a la fecha actual por 4 dias.
+2026-05-18 04:07:16,203 - INFO - Se realizara la prediccion.
+2026-05-18 04:07:34,229 - INFO - Calculo realizado correctamente!
+2026-05-18 04:07:34,501 - INFO - 28: Municipal, CALOTO - CAUCA
+2026-05-18 04:07:34,501 - INFO - La fecha mas reciente del ambito esta atrasada con respecto a la fecha actual por 137 dias.
+2026-05-18 04:07:34,501 - INFO - No se realizara la prediccion.
+2026-05-18 04:07:34,805 - INFO - 29: Municipal, CAMPOALEGRE - HUILA
+2026-05-18 04:07:34,808 - INFO - La fecha mas reciente del ambito esta atrasada con respecto a la fecha actual por 4 dias.
+2026-05-18 04:07:34,808 - INFO - Se realizara la prediccion.
+2026-05-18 04:07:53,251 - INFO - Calculo realizado correctamente!
+2026-05-18 04:07:53,541 - INFO - 30: Municipal, CANDELARIA - VALLE DEL CAUCA
+2026-05-18 04:07:53,545 - INFO - La fecha mas reciente del ambito esta atrasada con respecto a la fecha actual por 4 dias.
+2026-05-18 04:07:53,545 - INFO - Se realizara la prediccion.
+2026-05-18 04:08:12,202 - INFO - Calculo realizado correctamente!
+2026-05-18 04:08:12,495 - INFO - 31: Municipal, CARTAGENA DE INDIAS - BOLÍVAR
+2026-05-18 04:08:12,499 - INFO - La fecha mas reciente del ambito esta atrasada con respecto a la fecha actual por 2 dias.
+2026-05-18 04:08:12,499 - INFO - Se realizara la prediccion.
+2026-05-18 04:08:31,240 - INFO - Calculo realizado correctamente!
+2026-05-18 04:08:31,525 - INFO - 32: Municipal, CARTAGO - VALLE DEL CAUCA
+2026-05-18 04:08:31,525 - INFO - La fecha mas reciente del ambito esta atrasada con respecto a la fecha actual por 3 dias.
+2026-05-18 04:08:31,525 - INFO - Se realizara la prediccion.
+2026-05-18 04:08:50,448 - INFO - Calculo realizado correctamente!
+2026-05-18 04:08:50,735 - INFO - 33: Municipal, CHAPARRAL - TOLIMA
+2026-05-18 04:08:50,738 - INFO - La fecha mas reciente del ambito esta atrasada con respecto a la fecha actual por 4 dias.
+2026-05-18 04:08:50,738 - INFO - Se realizara la prediccion.
+2026-05-18 04:09:08,926 - INFO - Calculo realizado correctamente!
+2026-05-18 04:09:09,239 - INFO - 34: Municipal, CHÍA - CUNDINAMARCA
+2026-05-18 04:09:09,239 - INFO - La fecha mas reciente del ambito esta atrasada con respecto a la fecha actual por 4 dias.
+2026-05-18 04:09:09,239 - INFO - Se realizara la prediccion.
+2026-05-18 04:09:27,870 - INFO - Calculo realizado correctamente!
+2026-05-18 04:09:28,143 - INFO - 35: Municipal, CHINCHINÁ - CALDAS
+2026-05-18 04:09:28,143 - INFO - df_summary_acotado esta vacio.
+2026-05-18 04:09:28,462 - INFO - 36: Municipal, CHIQUINQUIRÁ - BOYACÁ
+2026-05-18 04:09:28,462 - INFO - La fecha mas reciente del ambito esta atrasada con respecto a la fecha actual por 137 dias.
+2026-05-18 04:09:28,462 - INFO - No se realizara la prediccion.
+2026-05-18 04:09:28,912 - INFO - 37: Municipal, CIÉNAGA - MAGDALENA
+2026-05-18 04:09:28,915 - INFO - La fecha mas reciente del ambito esta atrasada con respecto a la fecha actual por 4 dias.
+2026-05-18 04:09:28,915 - INFO - Se realizara la prediccion.
+2026-05-18 04:09:47,342 - INFO - Calculo realizado correctamente!
+2026-05-18 04:09:47,631 - INFO - 38: Municipal, CIMITARRA - SANTANDER
+2026-05-18 04:09:47,634 - INFO - La fecha mas reciente del ambito esta atrasada con respecto a la fecha actual por 4 dias.
+2026-05-18 04:09:47,635 - INFO - Se realizara la prediccion.
+2026-05-18 04:10:05,996 - INFO - Calculo realizado correctamente!
+2026-05-18 04:10:06,282 - INFO - 39: Municipal, COPACABANA - ANTIOQUIA
+2026-05-18 04:10:06,282 - INFO - La fecha mas reciente del ambito esta atrasada con respecto a la fecha actual por 4 dias.
+2026-05-18 04:10:06,282 - INFO - Se realizara la prediccion.
+2026-05-18 04:10:25,024 - INFO - Calculo realizado correctamente!
+2026-05-18 04:10:25,272 - INFO - 40: Municipal, CORINTO - CAUCA
+2026-05-18 04:10:25,273 - INFO - df_summary_acotado esta vacio.
+2026-05-18 04:10:25,558 - INFO - 41: Municipal, COTA - CUNDINAMARCA
+2026-05-18 04:10:25,561 - INFO - La fecha mas reciente del ambito esta atrasada con respecto a la fecha actual por 4 dias.
+2026-05-18 04:10:25,561 - INFO - Se realizara la prediccion.
+2026-05-18 04:10:44,154 - INFO - Calculo realizado correctamente!
+2026-05-18 04:10:44,430 - INFO - 42: Municipal, CUMBAL - NARIÑO
+2026-05-18 04:10:44,433 - INFO - La fecha mas reciente del ambito esta atrasada con respecto a la fecha actual por 137 dias.
+2026-05-18 04:10:44,433 - INFO - No se realizara la prediccion.
+2026-05-18 04:10:44,727 - INFO - 43: Municipal, DAGUA - VALLE DEL CAUCA
+2026-05-18 04:10:44,730 - INFO - La fecha mas reciente del ambito esta atrasada con respecto a la fecha actual por 4 dias.
+2026-05-18 04:10:44,730 - INFO - Se realizara la prediccion.
+2026-05-18 04:11:02,782 - INFO - Calculo realizado correctamente!
+2026-05-18 04:11:03,070 - INFO - 44: Municipal, DOSQUEBRADAS - RISARALDA
+2026-05-18 04:11:03,073 - INFO - La fecha mas reciente del ambito esta atrasada con respecto a la fecha actual por 4 dias.
+2026-05-18 04:11:03,073 - INFO - Se realizara la prediccion.
+2026-05-18 04:11:21,973 - INFO - Calculo realizado correctamente!
+2026-05-18 04:11:22,268 - INFO - 45: Municipal, DUITAMA - BOYACÁ
+2026-05-18 04:11:22,272 - INFO - La fecha mas reciente del ambito esta atrasada con respecto a la fecha actual por 4 dias.
+2026-05-18 04:11:22,272 - INFO - Se realizara la prediccion.
+2026-05-18 04:11:40,897 - INFO - Calculo realizado correctamente!
+2026-05-18 04:11:41,195 - INFO - 46: Municipal, EL CERRITO - VALLE DEL CAUCA
+2026-05-18 04:11:41,198 - INFO - La fecha mas reciente del ambito esta atrasada con respecto a la fecha actual por 4 dias.
+2026-05-18 04:11:41,198 - INFO - Se realizara la prediccion.
+2026-05-18 04:11:59,526 - INFO - Calculo realizado correctamente!
+2026-05-18 04:11:59,813 - INFO - 47: Municipal, EL PASO - CESAR
+2026-05-18 04:11:59,813 - INFO - La fecha mas reciente del ambito esta atrasada con respecto a la fecha actual por 4 dias.
+2026-05-18 04:11:59,813 - INFO - Se realizara la prediccion.
+2026-05-18 04:12:18,389 - INFO - Calculo realizado correctamente!
+2026-05-18 04:12:18,666 - INFO - 48: Municipal, EL RETORNO - GUAVIARE
+2026-05-18 04:12:18,668 - INFO - La fecha mas reciente del ambito esta atrasada con respecto a la fecha actual por 137 dias.
+2026-05-18 04:12:18,668 - INFO - No se realizara la prediccion.
+2026-05-18 04:12:18,957 - INFO - 49: Municipal, ENVIGADO - ANTIOQUIA
+2026-05-18 04:12:18,959 - INFO - La fecha mas reciente del ambito esta atrasada con respecto a la fecha actual por 4 dias.
+2026-05-18 04:12:18,959 - INFO - Se realizara la prediccion.
+2026-05-18 04:12:37,647 - INFO - Calculo realizado correctamente!
+2026-05-18 04:12:37,934 - INFO - 50: Municipal, ESPINAL - TOLIMA
+2026-05-18 04:12:37,936 - INFO - La fecha mas reciente del ambito esta atrasada con respecto a la fecha actual por 4 dias.
+2026-05-18 04:12:37,937 - INFO - Se realizara la prediccion.
+2026-05-18 04:12:56,301 - INFO - Calculo realizado correctamente!
+2026-05-18 04:12:56,589 - INFO - 51: Municipal, FACATATIVÁ - CUNDINAMARCA
+2026-05-18 04:12:56,592 - INFO - La fecha mas reciente del ambito esta atrasada con respecto a la fecha actual por 4 dias.
+2026-05-18 04:12:56,592 - INFO - Se realizara la prediccion.
+2026-05-18 04:13:14,793 - INFO - Calculo realizado correctamente!
+2026-05-18 04:13:15,066 - INFO - 52: Municipal, FLORENCIA - CAQUETÁ
+2026-05-18 04:13:15,082 - INFO - La fecha mas reciente del ambito esta atrasada con respecto a la fecha actual por 4 dias.
+2026-05-18 04:13:15,082 - INFO - Se realizara la prediccion.
+2026-05-18 04:13:33,233 - INFO - Calculo realizado correctamente!
+2026-05-18 04:13:33,523 - INFO - 53: Municipal, FLORIDA - VALLE DEL CAUCA
+2026-05-18 04:13:33,526 - INFO - La fecha mas reciente del ambito esta atrasada con respecto a la fecha actual por 4 dias.
+2026-05-18 04:13:33,526 - INFO - Se realizara la prediccion.
+2026-05-18 04:13:51,831 - INFO - Calculo realizado correctamente!
+2026-05-18 04:13:52,149 - INFO - 54: Municipal, FLORIDABLANCA - SANTANDER
+2026-05-18 04:13:52,152 - INFO - La fecha mas reciente del ambito esta atrasada con respecto a la fecha actual por 4 dias.
+2026-05-18 04:13:52,152 - INFO - Se realizara la prediccion.
+2026-05-18 04:14:11,093 - INFO - Calculo realizado correctamente!
+2026-05-18 04:14:11,374 - INFO - 55: Municipal, FONSECA - LA GUAJIRA
+2026-05-18 04:14:11,377 - INFO - La fecha mas reciente del ambito esta atrasada con respecto a la fecha actual por 137 dias.
+2026-05-18 04:14:11,377 - INFO - No se realizara la prediccion.
+2026-05-18 04:14:11,658 - INFO - 56: Municipal, FUNDACIÓN - MAGDALENA
+2026-05-18 04:14:11,661 - INFO - La fecha mas reciente del ambito esta atrasada con respecto a la fecha actual por 137 dias.
+2026-05-18 04:14:11,662 - INFO - No se realizara la prediccion.
+2026-05-18 04:14:11,951 - INFO - 57: Municipal, FUNZA - CUNDINAMARCA
+2026-05-18 04:14:11,954 - INFO - La fecha mas reciente del ambito esta atrasada con respecto a la fecha actual por 4 dias.
+2026-05-18 04:14:11,954 - INFO - Se realizara la prediccion.
+2026-05-18 04:14:30,278 - INFO - Calculo realizado correctamente!
+2026-05-18 04:14:30,569 - INFO - 58: Municipal, FUSAGASUGÁ - CUNDINAMARCA
+2026-05-18 04:14:30,572 - INFO - La fecha mas reciente del ambito esta atrasada con respecto a la fecha actual por 4 dias.
+2026-05-18 04:14:30,573 - INFO - Se realizara la prediccion.
+2026-05-18 04:14:48,879 - INFO - Calculo realizado correctamente!
+2026-05-18 04:14:49,168 - INFO - 59: Municipal, GIRARDOT - CUNDINAMARCA
+2026-05-18 04:14:49,168 - INFO - La fecha mas reciente del ambito esta atrasada con respecto a la fecha actual por 4 dias.
+2026-05-18 04:14:49,168 - INFO - Se realizara la prediccion.
+2026-05-18 04:15:07,650 - INFO - Calculo realizado correctamente!
+2026-05-18 04:15:07,935 - INFO - 60: Municipal, GIRÓN - SANTANDER
+2026-05-18 04:15:07,935 - INFO - La fecha mas reciente del ambito esta atrasada con respecto a la fecha actual por 4 dias.
+2026-05-18 04:15:07,935 - INFO - Se realizara la prediccion.
+2026-05-18 04:15:26,687 - INFO - Calculo realizado correctamente!
+2026-05-18 04:15:26,952 - INFO - 61: Municipal, GRANADA - META
+2026-05-18 04:15:26,952 - INFO - La fecha mas reciente del ambito esta atrasada con respecto a la fecha actual por 137 dias.
+2026-05-18 04:15:26,967 - INFO - No se realizara la prediccion.
+2026-05-18 04:15:27,260 - INFO - 62: Municipal, GUACARÍ - VALLE DEL CAUCA
+2026-05-18 04:15:27,263 - INFO - La fecha mas reciente del ambito esta atrasada con respecto a la fecha actual por 4 dias.
+2026-05-18 04:15:27,263 - INFO - Se realizara la prediccion.
+2026-05-18 04:15:45,490 - INFO - Calculo realizado correctamente!
+2026-05-18 04:15:45,744 - INFO - 63: Municipal, GUACHUCAL - NARIÑO
+2026-05-18 04:15:45,747 - INFO - La fecha mas reciente del ambito esta atrasada con respecto a la fecha actual por 4 dias.
+2026-05-18 04:15:45,747 - INFO - Se realizara la prediccion.
+2026-05-18 04:15:46,321 - INFO - 64: Municipal, GUADALAJARA DE BUGA - VALLE DEL CAUCA
+2026-05-18 04:15:46,321 - INFO - La fecha mas reciente del ambito esta atrasada con respecto a la fecha actual por 4 dias.
+2026-05-18 04:15:46,321 - INFO - Se realizara la prediccion.
+2026-05-18 04:16:04,752 - INFO - Calculo realizado correctamente!
+2026-05-18 04:16:05,012 - INFO - 65: Municipal, HATONUEVO - LA GUAJIRA
+2026-05-18 04:16:05,012 - INFO - df_summary_acotado esta vacio.
+2026-05-18 04:16:05,301 - INFO - 66: Municipal, IBAGUÉ - TOLIMA
+2026-05-18 04:16:05,304 - INFO - La fecha mas reciente del ambito esta atrasada con respecto a la fecha actual por 4 dias.
+2026-05-18 04:16:05,304 - INFO - Se realizara la prediccion.
+2026-05-18 04:16:23,817 - INFO - Calculo realizado correctamente!
+2026-05-18 04:16:24,069 - INFO - 67: Municipal, ILES - NARIÑO
+2026-05-18 04:16:24,072 - INFO - La fecha mas reciente del ambito esta atrasada con respecto a la fecha actual por 5 dias.
+2026-05-18 04:16:24,072 - INFO - Se realizara la prediccion.
+2026-05-18 04:16:24,648 - INFO - 68: Municipal, IPIALES - NARIÑO
+2026-05-18 04:16:24,651 - INFO - La fecha mas reciente del ambito esta atrasada con respecto a la fecha actual por 4 dias.
+2026-05-18 04:16:24,652 - INFO - Se realizara la prediccion.
+2026-05-18 04:16:42,680 - INFO - Calculo realizado correctamente!
+2026-05-18 04:16:42,969 - INFO - 69: Municipal, ITAGÜÍ - ANTIOQUIA
+2026-05-18 04:16:42,971 - INFO - La fecha mas reciente del ambito esta atrasada con respecto a la fecha actual por 4 dias.
+2026-05-18 04:16:42,972 - INFO - Se realizara la prediccion.
+2026-05-18 04:17:01,268 - INFO - Calculo realizado correctamente!
+2026-05-18 04:17:01,557 - INFO - 70: Municipal, JAMUNDÍ - VALLE DEL CAUCA
+2026-05-18 04:17:01,560 - INFO - La fecha mas reciente del ambito esta atrasada con respecto a la fecha actual por 4 dias.
+2026-05-18 04:17:01,560 - INFO - Se realizara la prediccion.
+2026-05-18 04:17:19,886 - INFO - Calculo realizado correctamente!
+2026-05-18 04:17:20,149 - INFO - 71: Municipal, LA CUMBRE - VALLE DEL CAUCA
+2026-05-18 04:17:20,149 - INFO - df_summary_acotado esta vacio.
+2026-05-18 04:17:20,428 - INFO - 72: Municipal, LA DORADA - CALDAS
+2026-05-18 04:17:20,428 - INFO - La fecha mas reciente del ambito esta atrasada con respecto a la fecha actual por 4 dias.
+2026-05-18 04:17:20,428 - INFO - Se realizara la prediccion.
+2026-05-18 04:17:38,658 - INFO - Calculo realizado correctamente!
+2026-05-18 04:17:38,946 - INFO - 73: Municipal, LA ESTRELLA - ANTIOQUIA
+2026-05-18 04:17:38,949 - INFO - La fecha mas reciente del ambito esta atrasada con respecto a la fecha actual por 4 dias.
+2026-05-18 04:17:38,950 - INFO - Se realizara la prediccion.
+2026-05-18 04:17:57,138 - INFO - Calculo realizado correctamente!
+2026-05-18 04:17:57,424 - INFO - 74: Municipal, LA PLATA - HUILA
+2026-05-18 04:17:57,427 - INFO - La fecha mas reciente del ambito esta atrasada con respecto a la fecha actual por 4 dias.
+2026-05-18 04:17:57,427 - INFO - Se realizara la prediccion.
+2026-05-18 04:18:15,814 - INFO - Calculo realizado correctamente!
+2026-05-18 04:18:16,092 - INFO - 75: Municipal, LA TEBAIDA - QUINDIO
+2026-05-18 04:18:16,095 - INFO - La fecha mas reciente del ambito esta atrasada con respecto a la fecha actual por 137 dias.
+2026-05-18 04:18:16,095 - INFO - No se realizara la prediccion.
+2026-05-18 04:18:16,403 - INFO - 76: Municipal, LA UNIÓN - VALLE DEL CAUCA
+2026-05-18 04:18:16,406 - INFO - La fecha mas reciente del ambito esta atrasada con respecto a la fecha actual por 4 dias.
+2026-05-18 04:18:16,406 - INFO - Se realizara la prediccion.
+2026-05-18 04:18:34,622 - INFO - Calculo realizado correctamente!
+2026-05-18 04:18:34,915 - INFO - 77: Municipal, LA UNIÓN - NARIÑO
+2026-05-18 04:18:34,918 - INFO - La fecha mas reciente del ambito esta atrasada con respecto a la fecha actual por 137 dias.
+2026-05-18 04:18:34,918 - INFO - No se realizara la prediccion.
+2026-05-18 04:18:35,208 - INFO - 78: Municipal, LEBRIJA - SANTANDER
+2026-05-18 04:18:35,211 - INFO - La fecha mas reciente del ambito esta atrasada con respecto a la fecha actual por 4 dias.
+2026-05-18 04:18:35,211 - INFO - Se realizara la prediccion.
+2026-05-18 04:18:53,495 - INFO - Calculo realizado correctamente!
+2026-05-18 04:18:53,781 - INFO - 79: Municipal, LETICIA - AMAZONAS
+2026-05-18 04:18:53,783 - INFO - La fecha mas reciente del ambito esta atrasada con respecto a la fecha actual por 4 dias.
+2026-05-18 04:18:53,783 - INFO - Se realizara la prediccion.
+2026-05-18 04:19:11,749 - INFO - Calculo realizado correctamente!
+2026-05-18 04:19:12,033 - INFO - 80: Municipal, LÍBANO - TOLIMA
+2026-05-18 04:19:12,036 - INFO - La fecha mas reciente del ambito esta atrasada con respecto a la fecha actual por 4 dias.
+2026-05-18 04:19:12,036 - INFO - Se realizara la prediccion.
+2026-05-18 04:19:30,171 - INFO - Calculo realizado correctamente!
+2026-05-18 04:19:30,417 - INFO - 81: Municipal, LORICA - CÓRDOBA
+2026-05-18 04:19:30,418 - INFO - df_summary_acotado esta vacio.
+2026-05-18 04:19:30,710 - INFO - 82: Municipal, LOS PATIOS - NORTE DE SANTANDER
+2026-05-18 04:19:30,713 - INFO - La fecha mas reciente del ambito esta atrasada con respecto a la fecha actual por 4 dias.
+2026-05-18 04:19:30,714 - INFO - Se realizara la prediccion.
+2026-05-18 04:19:48,863 - INFO - Calculo realizado correctamente!
+2026-05-18 04:19:49,151 - INFO - 83: Municipal, MADRID - CUNDINAMARCA
+2026-05-18 04:19:49,154 - INFO - La fecha mas reciente del ambito esta atrasada con respecto a la fecha actual por 4 dias.
+2026-05-18 04:19:49,154 - INFO - Se realizara la prediccion.
+2026-05-18 04:20:07,585 - INFO - Calculo realizado correctamente!
+2026-05-18 04:20:07,872 - INFO - 84: Municipal, MAICAO - LA GUAJIRA
+2026-05-18 04:20:07,875 - INFO - La fecha mas reciente del ambito esta atrasada con respecto a la fecha actual por 4 dias.
+2026-05-18 04:20:07,875 - INFO - Se realizara la prediccion.
+2026-05-18 04:20:26,017 - INFO - Calculo realizado correctamente!
+2026-05-18 04:20:26,313 - INFO - 85: Municipal, MALAMBO - ATLÁNTICO
+2026-05-18 04:20:26,329 - INFO - La fecha mas reciente del ambito esta atrasada con respecto a la fecha actual por 4 dias.
+2026-05-18 04:20:26,329 - INFO - Se realizara la prediccion.
+2026-05-18 04:20:45,094 - INFO - Calculo realizado correctamente!
+2026-05-18 04:20:45,385 - INFO - 86: Municipal, MANIZALES - CALDAS
+2026-05-18 04:20:45,388 - INFO - La fecha mas reciente del ambito esta atrasada con respecto a la fecha actual por 4 dias.
+2026-05-18 04:20:45,388 - INFO - Se realizara la prediccion.
+2026-05-18 04:21:04,019 - INFO - Calculo realizado correctamente!
+2026-05-18 04:21:04,312 - INFO - 87: Municipal, MEDELLÍN - ANTIOQUIA
+2026-05-18 04:21:04,315 - INFO - La fecha mas reciente del ambito esta atrasada con respecto a la fecha actual por 2 dias.
+2026-05-18 04:21:04,315 - INFO - Se realizara la prediccion.
+2026-05-18 04:21:23,554 - INFO - Calculo realizado correctamente!
+2026-05-18 04:21:23,830 - INFO - 88: Municipal, MELGAR - TOLIMA
+2026-05-18 04:21:23,830 - INFO - La fecha mas reciente del ambito esta atrasada con respecto a la fecha actual por 4 dias.
+2026-05-18 04:21:23,830 - INFO - Se realizara la prediccion.
+2026-05-18 04:21:42,281 - INFO - Calculo realizado correctamente!
+2026-05-18 04:21:42,535 - INFO - 89: Municipal, MIRANDA - CAUCA
+2026-05-18 04:21:42,537 - INFO - La fecha mas reciente del ambito esta atrasada con respecto a la fecha actual por 4 dias.
+2026-05-18 04:21:42,538 - INFO - Se realizara la prediccion.
+2026-05-18 04:21:43,112 - INFO - 90: Municipal, MOCOA - PUTUMAYO
+2026-05-18 04:21:43,115 - INFO - La fecha mas reciente del ambito esta atrasada con respecto a la fecha actual por 4 dias.
+2026-05-18 04:21:43,115 - INFO - Se realizara la prediccion.
+2026-05-18 04:22:02,047 - INFO - Calculo realizado correctamente!
+2026-05-18 04:22:02,325 - INFO - 91: Municipal, MONTENEGRO - QUINDIO
+2026-05-18 04:22:02,329 - INFO - La fecha mas reciente del ambito esta atrasada con respecto a la fecha actual por 137 dias.
+2026-05-18 04:22:02,329 - INFO - No se realizara la prediccion.
+2026-05-18 04:22:02,625 - INFO - 92: Municipal, MONTERÍA - CÓRDOBA
+2026-05-18 04:22:02,628 - INFO - La fecha mas reciente del ambito esta atrasada con respecto a la fecha actual por 4 dias.
+2026-05-18 04:22:02,628 - INFO - Se realizara la prediccion.
+2026-05-18 04:22:21,370 - INFO - Calculo realizado correctamente!
+2026-05-18 04:22:21,658 - INFO - 93: Municipal, MOSQUERA - CUNDINAMARCA
+2026-05-18 04:22:21,662 - INFO - La fecha mas reciente del ambito esta atrasada con respecto a la fecha actual por 4 dias.
+2026-05-18 04:22:21,662 - INFO - Se realizara la prediccion.
+2026-05-18 04:22:40,010 - INFO - Calculo realizado correctamente!
+2026-05-18 04:22:40,298 - INFO - 94: Municipal, NEIVA - HUILA
+2026-05-18 04:22:40,300 - INFO - La fecha mas reciente del ambito esta atrasada con respecto a la fecha actual por 4 dias.
+2026-05-18 04:22:40,301 - INFO - Se realizara la prediccion.
+2026-05-18 04:22:59,127 - INFO - Calculo realizado correctamente!
+2026-05-18 04:22:59,420 - INFO - 95: Municipal, OCAÑA - NORTE DE SANTANDER
+2026-05-18 04:22:59,422 - INFO - La fecha mas reciente del ambito esta atrasada con respecto a la fecha actual por 4 dias.
+2026-05-18 04:22:59,423 - INFO - Se realizara la prediccion.
+2026-05-18 04:23:18,287 - INFO - Calculo realizado correctamente!
+2026-05-18 04:23:18,573 - INFO - 96: Municipal, OLAYA HERRERA - NARIÑO
+2026-05-18 04:23:18,577 - INFO - La fecha mas reciente del ambito esta atrasada con respecto a la fecha actual por 4 dias.
+2026-05-18 04:23:18,577 - INFO - Se realizara la prediccion.
+2026-05-18 04:23:36,504 - INFO - Calculo realizado correctamente!
+2026-05-18 04:23:36,793 - INFO - 97: Municipal, PALMIRA - VALLE DEL CAUCA
+2026-05-18 04:23:36,796 - INFO - La fecha mas reciente del ambito esta atrasada con respecto a la fecha actual por 4 dias.
+2026-05-18 04:23:36,796 - INFO - Se realizara la prediccion.
+2026-05-18 04:23:55,148 - INFO - Calculo realizado correctamente!
+2026-05-18 04:23:55,439 - INFO - 98: Municipal, PAMPLONA - NORTE DE SANTANDER
+2026-05-18 04:23:55,442 - INFO - La fecha mas reciente del ambito esta atrasada con respecto a la fecha actual por 4 dias.
+2026-05-18 04:23:55,443 - INFO - Se realizara la prediccion.
+2026-05-18 04:24:13,951 - INFO - Calculo realizado correctamente!
+2026-05-18 04:24:14,239 - INFO - 99: Municipal, PASTO - NARIÑO
+2026-05-18 04:24:14,242 - INFO - La fecha mas reciente del ambito esta atrasada con respecto a la fecha actual por 4 dias.
+2026-05-18 04:24:14,242 - INFO - Se realizara la prediccion.
+2026-05-18 04:24:32,990 - INFO - Calculo realizado correctamente!
+2026-05-18 04:24:33,277 - INFO - 100: Municipal, PATÍA - CAUCA
+2026-05-18 04:24:33,281 - INFO - La fecha mas reciente del ambito esta atrasada con respecto a la fecha actual por 4 dias.
+2026-05-18 04:24:33,282 - INFO - Se realizara la prediccion.
+2026-05-18 04:24:52,247 - INFO - Calculo realizado correctamente!
+2026-05-18 04:24:52,529 - INFO - 101: Municipal, PEREIRA - RISARALDA
+2026-05-18 04:24:52,529 - INFO - La fecha mas reciente del ambito esta atrasada con respecto a la fecha actual por 4 dias.
+2026-05-18 04:24:52,529 - INFO - Se realizara la prediccion.
+2026-05-18 04:25:11,497 - INFO - Calculo realizado correctamente!
+2026-05-18 04:25:11,788 - INFO - 102: Municipal, PIEDECUESTA - SANTANDER
+2026-05-18 04:25:11,792 - INFO - La fecha mas reciente del ambito esta atrasada con respecto a la fecha actual por 4 dias.
+2026-05-18 04:25:11,792 - INFO - Se realizara la prediccion.
+2026-05-18 04:25:30,351 - INFO - Calculo realizado correctamente!
+2026-05-18 04:25:30,639 - INFO - 103: Municipal, PIENDAMÓ - TUNÍA - CAUCA
+2026-05-18 04:25:30,642 - INFO - La fecha mas reciente del ambito esta atrasada con respecto a la fecha actual por 1 dias.
+2026-05-18 04:25:30,643 - INFO - Se realizara la prediccion.
+2026-05-18 04:25:48,979 - INFO - Calculo realizado correctamente!
+2026-05-18 04:25:49,269 - INFO - 104: Municipal, PITALITO - HUILA
+2026-05-18 04:25:49,272 - INFO - La fecha mas reciente del ambito esta atrasada con respecto a la fecha actual por 4 dias.
+2026-05-18 04:25:49,272 - INFO - Se realizara la prediccion.
+2026-05-18 04:26:08,038 - INFO - Calculo realizado correctamente!
+2026-05-18 04:26:08,293 - INFO - 105: Municipal, PLANADAS - TOLIMA
+2026-05-18 04:26:08,296 - INFO - La fecha mas reciente del ambito esta atrasada con respecto a la fecha actual por 4 dias.
+2026-05-18 04:26:08,297 - INFO - Se realizara la prediccion.
+2026-05-18 04:26:08,880 - INFO - 106: Municipal, POPAYÁN - CAUCA
+2026-05-18 04:26:08,883 - INFO - La fecha mas reciente del ambito esta atrasada con respecto a la fecha actual por 4 dias.
+2026-05-18 04:26:08,883 - INFO - Se realizara la prediccion.
+2026-05-18 04:26:27,508 - INFO - Calculo realizado correctamente!
+2026-05-18 04:26:27,800 - INFO - 107: Municipal, PRADERA - VALLE DEL CAUCA
+2026-05-18 04:26:27,802 - INFO - La fecha mas reciente del ambito esta atrasada con respecto a la fecha actual por 4 dias.
+2026-05-18 04:26:27,803 - INFO - Se realizara la prediccion.
+2026-05-18 04:26:46,308 - INFO - Calculo realizado correctamente!
+2026-05-18 04:26:46,575 - INFO - 108: Municipal, PUEBLO BELLO - CESAR
+2026-05-18 04:26:46,578 - INFO - La fecha mas reciente del ambito esta atrasada con respecto a la fecha actual por 4 dias.
+2026-05-18 04:26:46,578 - INFO - Se realizara la prediccion.
+2026-05-18 04:26:47,154 - INFO - 109: Municipal, PUERTO ASÍS - PUTUMAYO
+2026-05-18 04:26:47,157 - INFO - La fecha mas reciente del ambito esta atrasada con respecto a la fecha actual por 137 dias.
+2026-05-18 04:26:47,157 - INFO - No se realizara la prediccion.
+2026-05-18 04:26:47,452 - INFO - 110: Municipal, PUERTO BERRÍO - ANTIOQUIA
+2026-05-18 04:26:47,455 - INFO - La fecha mas reciente del ambito esta atrasada con respecto a la fecha actual por 137 dias.
+2026-05-18 04:26:47,455 - INFO - No se realizara la prediccion.
+2026-05-18 04:26:47,748 - INFO - 111: Municipal, PUERTO BOYACÁ - BOYACÁ
+2026-05-18 04:26:47,750 - INFO - La fecha mas reciente del ambito esta atrasada con respecto a la fecha actual por 4 dias.
+2026-05-18 04:26:47,751 - INFO - Se realizara la prediccion.
+2026-05-18 04:27:06,267 - INFO - Calculo realizado correctamente!
+2026-05-18 04:27:06,549 - INFO - 112: Municipal, PUERTO CARREÑO - VICHADA
+2026-05-18 04:27:06,549 - INFO - df_summary_acotado esta vacio.
+2026-05-18 04:27:06,836 - INFO - 113: Municipal, PUERTO COLOMBIA - ATLÁNTICO
+2026-05-18 04:27:06,838 - INFO - La fecha mas reciente del ambito esta atrasada con respecto a la fecha actual por 4 dias.
+2026-05-18 04:27:06,839 - INFO - Se realizara la prediccion.
+2026-05-18 04:27:25,560 - INFO - Calculo realizado correctamente!
+2026-05-18 04:27:25,852 - INFO - 114: Municipal, PUERTO GAITÁN - META
+2026-05-18 04:27:25,855 - INFO - La fecha mas reciente del ambito esta atrasada con respecto a la fecha actual por 4 dias.
+2026-05-18 04:27:25,856 - INFO - Se realizara la prediccion.
+2026-05-18 04:27:44,210 - INFO - Calculo realizado correctamente!
+2026-05-18 04:27:44,456 - INFO - 115: Municipal, PUERTO LÓPEZ - META
+2026-05-18 04:27:44,456 - INFO - df_summary_acotado esta vacio.
+2026-05-18 04:27:44,735 - INFO - 116: Municipal, PUERTO SANTANDER - NORTE DE SANTANDER
+2026-05-18 04:27:44,738 - INFO - La fecha mas reciente del ambito esta atrasada con respecto a la fecha actual por 137 dias.
+2026-05-18 04:27:44,738 - INFO - No se realizara la prediccion.
+2026-05-18 04:27:45,029 - INFO - 117: Municipal, PUERTO TEJADA - CAUCA
+2026-05-18 04:27:45,032 - INFO - La fecha mas reciente del ambito esta atrasada con respecto a la fecha actual por 4 dias.
+2026-05-18 04:27:45,032 - INFO - Se realizara la prediccion.
+2026-05-18 04:28:03,917 - INFO - Calculo realizado correctamente!
+2026-05-18 04:28:04,205 - INFO - 118: Municipal, PUERTO WILCHES - SANTANDER
+2026-05-18 04:28:04,208 - INFO - La fecha mas reciente del ambito esta atrasada con respecto a la fecha actual por 4 dias.
+2026-05-18 04:28:04,208 - INFO - Se realizara la prediccion.
+2026-05-18 04:28:23,247 - INFO - Calculo realizado correctamente!
+2026-05-18 04:28:23,533 - INFO - 119: Municipal, PUPIALES - NARIÑO
+2026-05-18 04:28:23,536 - INFO - La fecha mas reciente del ambito esta atrasada con respecto a la fecha actual por 4 dias.
+2026-05-18 04:28:23,537 - INFO - Se realizara la prediccion.
+2026-05-18 04:28:42,316 - INFO - Calculo realizado correctamente!
+2026-05-18 04:28:42,610 - INFO - 120: Municipal, QUIBDÓ - CHOCÓ
+2026-05-18 04:28:42,614 - INFO - La fecha mas reciente del ambito esta atrasada con respecto a la fecha actual por 4 dias.
+2026-05-18 04:28:42,614 - INFO - Se realizara la prediccion.
+2026-05-18 04:29:01,081 - INFO - Calculo realizado correctamente!
+2026-05-18 04:29:01,328 - INFO - 121: Municipal, RIOFRÍO - VALLE DEL CAUCA
+2026-05-18 04:29:01,329 - INFO - df_summary_acotado esta vacio.
+2026-05-18 04:29:01,613 - INFO - 122: Municipal, RIOHACHA - LA GUAJIRA
+2026-05-18 04:29:01,613 - INFO - La fecha mas reciente del ambito esta atrasada con respecto a la fecha actual por 4 dias.
+2026-05-18 04:29:01,613 - INFO - Se realizara la prediccion.
+2026-05-18 04:29:19,872 - INFO - Calculo realizado correctamente!
+2026-05-18 04:29:20,159 - INFO - 123: Municipal, RIONEGRO - SANTANDER
+2026-05-18 04:29:20,162 - INFO - La fecha mas reciente del ambito esta atrasada con respecto a la fecha actual por 4 dias.
+2026-05-18 04:29:20,162 - INFO - Se realizara la prediccion.
+2026-05-18 04:29:38,425 - INFO - Calculo realizado correctamente!
+2026-05-18 04:29:38,712 - INFO - 124: Municipal, RIONEGRO - ANTIOQUIA
+2026-05-18 04:29:38,715 - INFO - La fecha mas reciente del ambito esta atrasada con respecto a la fecha actual por 4 dias.
+2026-05-18 04:29:38,716 - INFO - Se realizara la prediccion.
+2026-05-18 04:29:56,849 - INFO - Calculo realizado correctamente!
+2026-05-18 04:29:57,141 - INFO - 125: Municipal, RIVERA - HUILA
+2026-05-18 04:29:57,144 - INFO - La fecha mas reciente del ambito esta atrasada con respecto a la fecha actual por 137 dias.
+2026-05-18 04:29:57,144 - INFO - No se realizara la prediccion.
+2026-05-18 04:29:57,435 - INFO - 126: Municipal, ROLDANILLO - VALLE DEL CAUCA
+2026-05-18 04:29:57,438 - INFO - La fecha mas reciente del ambito esta atrasada con respecto a la fecha actual por 4 dias.
+2026-05-18 04:29:57,438 - INFO - Se realizara la prediccion.
+2026-05-18 04:30:15,679 - INFO - Calculo realizado correctamente!
+2026-05-18 04:30:15,952 - INFO - 127: Municipal, SABANA DE TORRES - SANTANDER
+2026-05-18 04:30:15,967 - INFO - La fecha mas reciente del ambito esta atrasada con respecto a la fecha actual por 4 dias.
+2026-05-18 04:30:15,967 - INFO - Se realizara la prediccion.
+2026-05-18 04:30:34,379 - INFO - Calculo realizado correctamente!
+2026-05-18 04:30:34,667 - INFO - 128: Municipal, SABANETA - ANTIOQUIA
+2026-05-18 04:30:34,670 - INFO - La fecha mas reciente del ambito esta atrasada con respecto a la fecha actual por 4 dias.
+2026-05-18 04:30:34,670 - INFO - Se realizara la prediccion.
+2026-05-18 04:30:53,356 - INFO - Calculo realizado correctamente!
+2026-05-18 04:30:53,607 - INFO - 129: Municipal, SAMANIEGO - NARIÑO
+2026-05-18 04:30:53,610 - INFO - La fecha mas reciente del ambito esta atrasada con respecto a la fecha actual por 4 dias.
+2026-05-18 04:30:53,610 - INFO - Se realizara la prediccion.
+2026-05-18 04:30:54,188 - INFO - 130: Municipal, SAN ALBERTO - CESAR
+2026-05-18 04:30:54,191 - INFO - La fecha mas reciente del ambito esta atrasada con respecto a la fecha actual por 4 dias.
+2026-05-18 04:30:54,192 - INFO - Se realizara la prediccion.
+2026-05-18 04:31:12,740 - INFO - Calculo realizado correctamente!
+2026-05-18 04:31:13,038 - INFO - 131: Municipal, SAN ANDRÉS - ARCHIPIÉLAGO DE SAN ANDRÉS PROVIDENCIA Y SANTA CATALINA
+2026-05-18 04:31:13,041 - INFO - La fecha mas reciente del ambito esta atrasada con respecto a la fecha actual por 4 dias.
+2026-05-18 04:31:13,042 - INFO - Se realizara la prediccion.
+2026-05-18 04:31:31,253 - INFO - Calculo realizado correctamente!
+2026-05-18 04:31:31,553 - INFO - 132: Municipal, SAN ANDRÉS DE TUMACO - NARIÑO
+2026-05-18 04:31:31,555 - INFO - La fecha mas reciente del ambito esta atrasada con respecto a la fecha actual por 4 dias.
+2026-05-18 04:31:31,556 - INFO - Se realizara la prediccion.
+2026-05-18 04:31:49,711 - INFO - Calculo realizado correctamente!
+2026-05-18 04:31:49,958 - INFO - 133: Municipal, SANDONÁ - NARIÑO
+2026-05-18 04:31:49,958 - INFO - df_summary_acotado esta vacio.
+2026-05-18 04:31:50,241 - INFO - 134: Municipal, SAN GIL - SANTANDER
+2026-05-18 04:31:50,244 - INFO - La fecha mas reciente del ambito esta atrasada con respecto a la fecha actual por 4 dias.
+2026-05-18 04:31:50,244 - INFO - Se realizara la prediccion.
+2026-05-18 04:32:08,781 - INFO - Calculo realizado correctamente!
+2026-05-18 04:32:09,074 - INFO - 135: Municipal, SAN JOSÉ DE CÚCUTA - NORTE DE SANTANDER
+2026-05-18 04:32:09,077 - INFO - La fecha mas reciente del ambito esta atrasada con respecto a la fecha actual por 4 dias.
+2026-05-18 04:32:09,077 - INFO - Se realizara la prediccion.
+2026-05-18 04:32:27,829 - INFO - Calculo realizado correctamente!
+2026-05-18 04:32:28,117 - INFO - 136: Municipal, SAN JOSÉ DEL GUAVIARE - GUAVIARE
+2026-05-18 04:32:28,121 - INFO - La fecha mas reciente del ambito esta atrasada con respecto a la fecha actual por 4 dias.
+2026-05-18 04:32:28,121 - INFO - Se realizara la prediccion.
+2026-05-18 04:32:46,505 - INFO - Calculo realizado correctamente!
+2026-05-18 04:32:46,786 - INFO - 137: Municipal, SAN JUAN DEL CESAR - LA GUAJIRA
+2026-05-18 04:32:46,794 - INFO - La fecha mas reciente del ambito esta atrasada con respecto a la fecha actual por 137 dias.
+2026-05-18 04:32:46,794 - INFO - No se realizara la prediccion.
+2026-05-18 04:32:47,076 - INFO - 138: Municipal, SAN MARTÍN - CESAR
+2026-05-18 04:32:47,079 - INFO - La fecha mas reciente del ambito esta atrasada con respecto a la fecha actual por 4 dias.
+2026-05-18 04:32:47,079 - INFO - Se realizara la prediccion.
+2026-05-18 04:33:05,256 - INFO - Calculo realizado correctamente!
+2026-05-18 04:33:05,492 - INFO - 139: Municipal, SAN PABLO - BOLÍVAR
+2026-05-18 04:33:05,492 - INFO - df_summary_acotado esta vacio.
+2026-05-18 04:33:05,790 - INFO - 140: Municipal, SAN PEDRO - VALLE DEL CAUCA
+2026-05-18 04:33:05,793 - INFO - La fecha mas reciente del ambito esta atrasada con respecto a la fecha actual por 4 dias.
+2026-05-18 04:33:05,794 - INFO - Se realizara la prediccion.
+2026-05-18 04:33:24,047 - INFO - Calculo realizado correctamente!
+2026-05-18 04:33:24,333 - INFO - 141: Municipal, SAN SEBASTIÁN DE MARIQUITA - TOLIMA
+2026-05-18 04:33:24,336 - INFO - La fecha mas reciente del ambito esta atrasada con respecto a la fecha actual por 137 dias.
+2026-05-18 04:33:24,336 - INFO - No se realizara la prediccion.
+2026-05-18 04:33:24,627 - INFO - 142: Municipal, SANTA MARTA - MAGDALENA
+2026-05-18 04:33:24,627 - INFO - La fecha mas reciente del ambito esta atrasada con respecto a la fecha actual por 1 dias.
+2026-05-18 04:33:24,627 - INFO - Se realizara la prediccion.
+2026-05-18 04:33:44,053 - INFO - Calculo realizado correctamente!
+2026-05-18 04:33:44,384 - INFO - 143: Municipal, SANTANDER DE QUILICHAO - CAUCA
+2026-05-18 04:33:44,387 - INFO - La fecha mas reciente del ambito esta atrasada con respecto a la fecha actual por 4 dias.
+2026-05-18 04:33:44,387 - INFO - Se realizara la prediccion.
+2026-05-18 04:34:03,014 - INFO - Calculo realizado correctamente!
+2026-05-18 04:34:03,308 - INFO - 144: Municipal, SANTA ROSA DE CABAL - RISARALDA
+2026-05-18 04:34:03,311 - INFO - La fecha mas reciente del ambito esta atrasada con respecto a la fecha actual por 4 dias.
+2026-05-18 04:34:03,311 - INFO - Se realizara la prediccion.
+2026-05-18 04:34:21,813 - INFO - Calculo realizado correctamente!
+2026-05-18 04:34:22,101 - INFO - 145: Municipal, SANTA ROSA DEL SUR - BOLÍVAR
+2026-05-18 04:34:22,104 - INFO - La fecha mas reciente del ambito esta atrasada con respecto a la fecha actual por 4 dias.
+2026-05-18 04:34:22,104 - INFO - Se realizara la prediccion.
+2026-05-18 04:34:40,677 - INFO - Calculo realizado correctamente!
+2026-05-18 04:34:40,972 - INFO - 146: Municipal, SAN VICENTE DE CHUCURÍ - SANTANDER
+2026-05-18 04:34:40,975 - INFO - La fecha mas reciente del ambito esta atrasada con respecto a la fecha actual por 4 dias.
+2026-05-18 04:34:40,975 - INFO - Se realizara la prediccion.
+2026-05-18 04:35:00,004 - INFO - Calculo realizado correctamente!
+2026-05-18 04:35:00,290 - INFO - 147: Municipal, SEVILLA - VALLE DEL CAUCA
+2026-05-18 04:35:00,290 - INFO - La fecha mas reciente del ambito esta atrasada con respecto a la fecha actual por 4 dias.
+2026-05-18 04:35:00,290 - INFO - Se realizara la prediccion.
+2026-05-18 04:35:18,765 - INFO - Calculo realizado correctamente!
+2026-05-18 04:35:19,017 - INFO - 148: Municipal, SIBUNDOY - PUTUMAYO
+2026-05-18 04:35:19,020 - INFO - La fecha mas reciente del ambito esta atrasada con respecto a la fecha actual por 4 dias.
+2026-05-18 04:35:19,020 - INFO - Se realizara la prediccion.
+2026-05-18 04:35:19,596 - INFO - 149: Municipal, SINCELEJO - SUCRE
+2026-05-18 04:35:19,596 - INFO - La fecha mas reciente del ambito esta atrasada con respecto a la fecha actual por 4 dias.
+2026-05-18 04:35:19,596 - INFO - Se realizara la prediccion.
+2026-05-18 04:35:38,199 - INFO - Calculo realizado correctamente!
+2026-05-18 04:35:38,487 - INFO - 150: Municipal, SOACHA - CUNDINAMARCA
+2026-05-18 04:35:38,490 - INFO - La fecha mas reciente del ambito esta atrasada con respecto a la fecha actual por 4 dias.
+2026-05-18 04:35:38,490 - INFO - Se realizara la prediccion.
+2026-05-18 04:35:57,361 - INFO - Calculo realizado correctamente!
+2026-05-18 04:35:57,646 - INFO - 151: Municipal, SOCORRO - SANTANDER
+2026-05-18 04:35:57,649 - INFO - La fecha mas reciente del ambito esta atrasada con respecto a la fecha actual por 4 dias.
+2026-05-18 04:35:57,649 - INFO - Se realizara la prediccion.
+2026-05-18 04:36:16,040 - INFO - Calculo realizado correctamente!
+2026-05-18 04:36:16,324 - INFO - 152: Municipal, SOGAMOSO - BOYACÁ
+2026-05-18 04:36:16,327 - INFO - La fecha mas reciente del ambito esta atrasada con respecto a la fecha actual por 4 dias.
+2026-05-18 04:36:16,327 - INFO - Se realizara la prediccion.
+2026-05-18 04:36:35,164 - INFO - Calculo realizado correctamente!
+2026-05-18 04:36:35,454 - INFO - 153: Municipal, SOLEDAD - ATLÁNTICO
+2026-05-18 04:36:35,458 - INFO - La fecha mas reciente del ambito esta atrasada con respecto a la fecha actual por 4 dias.
+2026-05-18 04:36:35,458 - INFO - Se realizara la prediccion.
+2026-05-18 04:36:53,951 - INFO - Calculo realizado correctamente!
+2026-05-18 04:36:54,224 - INFO - 154: Municipal, SUPÍA - CALDAS
+2026-05-18 04:36:54,227 - INFO - La fecha mas reciente del ambito esta atrasada con respecto a la fecha actual por 137 dias.
+2026-05-18 04:36:54,227 - INFO - No se realizara la prediccion.
+2026-05-18 04:36:54,484 - INFO - 155: Municipal, TIERRALTA - CÓRDOBA
+2026-05-18 04:36:54,487 - INFO - La fecha mas reciente del ambito esta atrasada con respecto a la fecha actual por 4 dias.
+2026-05-18 04:36:54,488 - INFO - Se realizara la prediccion.
+2026-05-18 04:36:55,053 - INFO - 156: Municipal, TIMBIQUÍ - CAUCA
+2026-05-18 04:36:55,058 - INFO - La fecha mas reciente del ambito esta atrasada con respecto a la fecha actual por 4 dias.
+2026-05-18 04:36:55,058 - INFO - Se realizara la prediccion.
+2026-05-18 04:37:12,627 - INFO - Calculo realizado correctamente!
+2026-05-18 04:37:12,904 - INFO - 157: Municipal, TOCANCIPÁ - CUNDINAMARCA
+2026-05-18 04:37:12,907 - INFO - La fecha mas reciente del ambito esta atrasada con respecto a la fecha actual por 137 dias.
+2026-05-18 04:37:12,907 - INFO - No se realizara la prediccion.
+2026-05-18 04:37:13,185 - INFO - 158: Municipal, TULUÁ - VALLE DEL CAUCA
+2026-05-18 04:37:13,200 - INFO - La fecha mas reciente del ambito esta atrasada con respecto a la fecha actual por 4 dias.
+2026-05-18 04:37:13,200 - INFO - Se realizara la prediccion.
+2026-05-18 04:37:31,625 - INFO - Calculo realizado correctamente!
+2026-05-18 04:37:31,912 - INFO - 159: Municipal, TUNJA - BOYACÁ
+2026-05-18 04:37:31,913 - INFO - La fecha mas reciente del ambito esta atrasada con respecto a la fecha actual por 4 dias.
+2026-05-18 04:37:31,913 - INFO - Se realizara la prediccion.
+2026-05-18 04:37:51,324 - INFO - Calculo realizado correctamente!
+2026-05-18 04:37:51,608 - INFO - 160: Municipal, TÚQUERRES - NARIÑO
+2026-05-18 04:37:51,611 - INFO - La fecha mas reciente del ambito esta atrasada con respecto a la fecha actual por 4 dias.
+2026-05-18 04:37:51,611 - INFO - Se realizara la prediccion.
+2026-05-18 04:38:10,190 - INFO - Calculo realizado correctamente!
+2026-05-18 04:38:10,474 - INFO - 161: Municipal, TURBACO - BOLÍVAR
+2026-05-18 04:38:10,477 - INFO - La fecha mas reciente del ambito esta atrasada con respecto a la fecha actual por 4 dias.
+2026-05-18 04:38:10,477 - INFO - Se realizara la prediccion.
+2026-05-18 04:38:29,361 - INFO - Calculo realizado correctamente!
+2026-05-18 04:38:29,649 - INFO - 162: Municipal, TURBO - ANTIOQUIA
+2026-05-18 04:38:29,652 - INFO - La fecha mas reciente del ambito esta atrasada con respecto a la fecha actual por 4 dias.
+2026-05-18 04:38:29,653 - INFO - Se realizara la prediccion.
+2026-05-18 04:38:48,066 - INFO - Calculo realizado correctamente!
+2026-05-18 04:38:48,356 - INFO - 163: Municipal, VALLEDUPAR - CESAR
+2026-05-18 04:38:48,359 - INFO - La fecha mas reciente del ambito esta atrasada con respecto a la fecha actual por 4 dias.
+2026-05-18 04:38:48,359 - INFO - Se realizara la prediccion.
+2026-05-18 04:39:06,789 - INFO - Calculo realizado correctamente!
+2026-05-18 04:39:07,078 - INFO - 164: Municipal, VILLA DEL ROSARIO - NORTE DE SANTANDER
+2026-05-18 04:39:07,081 - INFO - La fecha mas reciente del ambito esta atrasada con respecto a la fecha actual por 4 dias.
+2026-05-18 04:39:07,081 - INFO - Se realizara la prediccion.
+2026-05-18 04:39:25,423 - INFO - Calculo realizado correctamente!
+2026-05-18 04:39:25,696 - INFO - 165: Municipal, VILLAVICENCIO - META
+2026-05-18 04:39:25,711 - INFO - La fecha mas reciente del ambito esta atrasada con respecto a la fecha actual por 4 dias.
+2026-05-18 04:39:25,711 - INFO - Se realizara la prediccion.
+2026-05-18 04:39:44,406 - INFO - Calculo realizado correctamente!
+2026-05-18 04:39:44,651 - INFO - 166: Municipal, YONDÓ - ANTIOQUIA
+2026-05-18 04:39:44,651 - INFO - df_summary_acotado esta vacio.
+2026-05-18 04:39:44,933 - INFO - 167: Municipal, YOPAL - CASANARE
+2026-05-18 04:39:44,936 - INFO - La fecha mas reciente del ambito esta atrasada con respecto a la fecha actual por 4 dias.
+2026-05-18 04:39:44,937 - INFO - Se realizara la prediccion.
+2026-05-18 04:40:03,254 - INFO - Calculo realizado correctamente!
+2026-05-18 04:40:03,546 - INFO - 168: Municipal, YOTOCO - VALLE DEL CAUCA
+2026-05-18 04:40:03,549 - INFO - La fecha mas reciente del ambito esta atrasada con respecto a la fecha actual por 4 dias.
+2026-05-18 04:40:03,550 - INFO - Se realizara la prediccion.
+2026-05-18 04:40:22,701 - INFO - Calculo realizado correctamente!
+2026-05-18 04:40:22,987 - INFO - 169: Municipal, YUMBO - VALLE DEL CAUCA
+2026-05-18 04:40:22,989 - INFO - La fecha mas reciente del ambito esta atrasada con respecto a la fecha actual por 4 dias.
+2026-05-18 04:40:22,989 - INFO - Se realizara la prediccion.
+2026-05-18 04:40:41,945 - INFO - Calculo realizado correctamente!
+2026-05-18 04:40:42,227 - INFO - 170: Municipal, ZARZAL - VALLE DEL CAUCA
+2026-05-18 04:40:42,227 - INFO - La fecha mas reciente del ambito esta atrasada con respecto a la fecha actual por 4 dias.
+2026-05-18 04:40:42,227 - INFO - Se realizara la prediccion.
+2026-05-18 04:41:01,009 - INFO - Calculo realizado correctamente!
+2026-05-18 04:41:01,296 - INFO - 171: Municipal, ZIPAQUIRÁ - CUNDINAMARCA
+2026-05-18 04:41:01,299 - INFO - La fecha mas reciente del ambito esta atrasada con respecto a la fecha actual por 4 dias.
+2026-05-18 04:41:01,300 - INFO - Se realizara la prediccion.
+2026-05-18 04:41:20,066 - INFO - Calculo realizado correctamente!
+2026-05-18 04:41:20,745 - INFO - 0: Localidad, 1100115
+2026-05-18 04:41:20,748 - INFO - La fecha mas reciente del ambito esta atrasada con respecto a la fecha actual por 1 dias.
+2026-05-18 04:41:20,749 - INFO - Se realizara la prediccion.
+2026-05-18 04:41:39,418 - INFO - Calculo realizado correctamente!
+2026-05-18 04:41:39,708 - INFO - 1: Localidad, 500104
+2026-05-18 04:41:39,711 - INFO - La fecha mas reciente del ambito esta atrasada con respecto a la fecha actual por 4 dias.
+2026-05-18 04:41:39,711 - INFO - Se realizara la prediccion.
+2026-05-18 04:41:58,524 - INFO - Calculo realizado correctamente!
+2026-05-18 04:41:58,817 - INFO - 2: Localidad, 1100112
+2026-05-18 04:41:58,820 - INFO - La fecha mas reciente del ambito esta atrasada con respecto a la fecha actual por 4 dias.
+2026-05-18 04:41:58,820 - INFO - Se realizara la prediccion.
+2026-05-18 04:42:17,295 - INFO - Calculo realizado correctamente!
+2026-05-18 04:42:17,585 - INFO - 3: Localidad, 500116
+2026-05-18 04:42:17,589 - INFO - La fecha mas reciente del ambito esta atrasada con respecto a la fecha actual por 4 dias.
+2026-05-18 04:42:17,589 - INFO - Se realizara la prediccion.
+2026-05-18 04:42:36,642 - INFO - Calculo realizado correctamente!
+2026-05-18 04:42:36,934 - INFO - 4: Localidad, 1100107
+2026-05-18 04:42:36,937 - INFO - La fecha mas reciente del ambito esta atrasada con respecto a la fecha actual por 4 dias.
+2026-05-18 04:42:36,937 - INFO - Se realizara la prediccion.
+2026-05-18 04:42:55,524 - INFO - Calculo realizado correctamente!
+2026-05-18 04:42:55,804 - INFO - 5: Localidad, 500109
+2026-05-18 04:42:55,820 - INFO - La fecha mas reciente del ambito esta atrasada con respecto a la fecha actual por 4 dias.
+2026-05-18 04:42:55,820 - INFO - Se realizara la prediccion.
+2026-05-18 04:43:14,462 - INFO - Calculo realizado correctamente!
+2026-05-18 04:43:14,754 - INFO - 6: Localidad, 6800112
+2026-05-18 04:43:14,757 - INFO - La fecha mas reciente del ambito esta atrasada con respecto a la fecha actual por 2 dias.
+2026-05-18 04:43:14,757 - INFO - Se realizara la prediccion.
+2026-05-18 04:43:33,575 - INFO - Calculo realizado correctamente!
+2026-05-18 04:43:33,863 - INFO - 7: Localidad, 1100117
+2026-05-18 04:43:33,866 - INFO - La fecha mas reciente del ambito esta atrasada con respecto a la fecha actual por 4 dias.
+2026-05-18 04:43:33,866 - INFO - Se realizara la prediccion.
+2026-05-18 04:43:52,651 - INFO - Calculo realizado correctamente!
+2026-05-18 04:43:52,942 - INFO - 8: Localidad, 500105
+2026-05-18 04:43:52,945 - INFO - La fecha mas reciente del ambito esta atrasada con respecto a la fecha actual por 4 dias.
+2026-05-18 04:43:52,945 - INFO - Se realizara la prediccion.
+2026-05-18 04:44:11,825 - INFO - Calculo realizado correctamente!
+2026-05-18 04:44:12,117 - INFO - 9: Localidad, 6800115
+2026-05-18 04:44:12,120 - INFO - La fecha mas reciente del ambito esta atrasada con respecto a la fecha actual por 4 dias.
+2026-05-18 04:44:12,120 - INFO - Se realizara la prediccion.
+2026-05-18 04:44:30,484 - INFO - Calculo realizado correctamente!
+2026-05-18 04:44:30,775 - INFO - 10: Localidad, 1100102
+2026-05-18 04:44:30,778 - INFO - La fecha mas reciente del ambito esta atrasada con respecto a la fecha actual por 4 dias.
+2026-05-18 04:44:30,779 - INFO - Se realizara la prediccion.
+2026-05-18 04:44:49,262 - INFO - Calculo realizado correctamente!
+2026-05-18 04:44:49,555 - INFO - 11: Localidad, 1100119
+2026-05-18 04:44:49,558 - INFO - La fecha mas reciente del ambito esta atrasada con respecto a la fecha actual por 4 dias.
+2026-05-18 04:44:49,558 - INFO - Se realizara la prediccion.
+2026-05-18 04:45:08,196 - INFO - Calculo realizado correctamente!
+2026-05-18 04:45:08,474 - INFO - 12: Localidad, 2000101
+2026-05-18 04:45:08,489 - INFO - La fecha mas reciente del ambito esta atrasada con respecto a la fecha actual por 4 dias.
+2026-05-18 04:45:08,489 - INFO - Se realizara la prediccion.
+2026-05-18 04:45:26,305 - INFO - Calculo realizado correctamente!
+2026-05-18 04:45:26,585 - INFO - 13: Localidad, 2000102
+2026-05-18 04:45:26,585 - INFO - La fecha mas reciente del ambito esta atrasada con respecto a la fecha actual por 4 dias.
+2026-05-18 04:45:26,585 - INFO - Se realizara la prediccion.
+2026-05-18 04:45:44,855 - INFO - Calculo realizado correctamente!
+2026-05-18 04:45:45,150 - INFO - 14: Localidad, 2000103
+2026-05-18 04:45:45,150 - INFO - La fecha mas reciente del ambito esta atrasada con respecto a la fecha actual por 4 dias.
+2026-05-18 04:45:45,150 - INFO - Se realizara la prediccion.
+2026-05-18 04:46:03,793 - INFO - Calculo realizado correctamente!
+2026-05-18 04:46:04,082 - INFO - 15: Localidad, 2000104
+2026-05-18 04:46:04,085 - INFO - La fecha mas reciente del ambito esta atrasada con respecto a la fecha actual por 4 dias.
+2026-05-18 04:46:04,086 - INFO - Se realizara la prediccion.
+2026-05-18 04:46:22,827 - INFO - Calculo realizado correctamente!
+2026-05-18 04:46:23,117 - INFO - 16: Localidad, 2000105
+2026-05-18 04:46:23,120 - INFO - La fecha mas reciente del ambito esta atrasada con respecto a la fecha actual por 4 dias.
+2026-05-18 04:46:23,120 - INFO - Se realizara la prediccion.
+2026-05-18 04:46:42,080 - INFO - Calculo realizado correctamente!
+2026-05-18 04:46:42,379 - INFO - 17: Localidad, 2000106
+2026-05-18 04:46:42,382 - INFO - La fecha mas reciente del ambito esta atrasada con respecto a la fecha actual por 4 dias.
+2026-05-18 04:46:42,382 - INFO - Se realizara la prediccion.
+2026-05-18 04:47:01,016 - INFO - Calculo realizado correctamente!
+2026-05-18 04:47:01,307 - INFO - 18: Localidad, 7600101
+2026-05-18 04:47:01,310 - INFO - La fecha mas reciente del ambito esta atrasada con respecto a la fecha actual por 4 dias.
+2026-05-18 04:47:01,310 - INFO - Se realizara la prediccion.
+2026-05-18 04:47:19,548 - INFO - Calculo realizado correctamente!
+2026-05-18 04:47:19,839 - INFO - 19: Localidad, 7300101
+2026-05-18 04:47:19,843 - INFO - La fecha mas reciente del ambito esta atrasada con respecto a la fecha actual por 4 dias.
+2026-05-18 04:47:19,843 - INFO - Se realizara la prediccion.
+2026-05-18 04:47:38,586 - INFO - Calculo realizado correctamente!
+2026-05-18 04:47:38,833 - INFO - 20: Localidad, 2300101
+2026-05-18 04:47:38,849 - INFO - La fecha mas reciente del ambito esta atrasada con respecto a la fecha actual por 4 dias.
+2026-05-18 04:47:38,849 - INFO - Se realizara la prediccion.
+2026-05-18 04:47:39,420 - INFO - 21: Localidad, 5000101
+2026-05-18 04:47:39,420 - INFO - La fecha mas reciente del ambito esta atrasada con respecto a la fecha actual por 137 dias.
+2026-05-18 04:47:39,420 - INFO - No se realizara la prediccion.
+2026-05-18 04:47:39,718 - INFO - 22: Localidad, 2575401
+2026-05-18 04:47:39,721 - INFO - La fecha mas reciente del ambito esta atrasada con respecto a la fecha actual por 4 dias.
+2026-05-18 04:47:39,721 - INFO - Se realizara la prediccion.
+2026-05-18 04:47:58,060 - INFO - Calculo realizado correctamente!
+2026-05-18 04:47:58,350 - INFO - 23: Localidad, 7300110
+2026-05-18 04:47:58,353 - INFO - La fecha mas reciente del ambito esta atrasada con respecto a la fecha actual por 4 dias.
+2026-05-18 04:47:58,353 - INFO - Se realizara la prediccion.
+2026-05-18 04:48:16,415 - INFO - Calculo realizado correctamente!
+2026-05-18 04:48:16,705 - INFO - 24: Localidad, 7600110
+2026-05-18 04:48:16,705 - INFO - La fecha mas reciente del ambito esta atrasada con respecto a la fecha actual por 4 dias.
+2026-05-18 04:48:16,705 - INFO - Se realizara la prediccion.
+2026-05-18 04:48:35,370 - INFO - Calculo realizado correctamente!
+2026-05-18 04:48:35,627 - INFO - 25: Localidad, 5400110
+2026-05-18 04:48:35,630 - INFO - La fecha mas reciente del ambito esta atrasada con respecto a la fecha actual por 4 dias.
+2026-05-18 04:48:35,630 - INFO - Se realizara la prediccion.
+2026-05-18 04:48:36,217 - INFO - 26: Localidad, 7600111
+2026-05-18 04:48:36,220 - INFO - La fecha mas reciente del ambito esta atrasada con respecto a la fecha actual por 4 dias.
+2026-05-18 04:48:36,220 - INFO - Se realizara la prediccion.
+2026-05-18 04:48:55,144 - INFO - Calculo realizado correctamente!
+2026-05-18 04:48:55,425 - INFO - 27: Localidad, 7300111
+2026-05-18 04:48:55,425 - INFO - La fecha mas reciente del ambito esta atrasada con respecto a la fecha actual por 4 dias.
+2026-05-18 04:48:55,425 - INFO - Se realizara la prediccion.
+2026-05-18 04:49:13,451 - INFO - Calculo realizado correctamente!
+2026-05-18 04:49:13,774 - INFO - 28: Localidad, 7600112
+2026-05-18 04:49:13,777 - INFO - La fecha mas reciente del ambito esta atrasada con respecto a la fecha actual por 4 dias.
+2026-05-18 04:49:13,777 - INFO - Se realizara la prediccion.
+2026-05-18 04:49:32,497 - INFO - Calculo realizado correctamente!
+2026-05-18 04:49:32,783 - INFO - 29: Localidad, 7300112
+2026-05-18 04:49:32,787 - INFO - La fecha mas reciente del ambito esta atrasada con respecto a la fecha actual por 4 dias.
+2026-05-18 04:49:32,787 - INFO - Se realizara la prediccion.
+2026-05-18 04:49:50,777 - INFO - Calculo realizado correctamente!
+2026-05-18 04:49:51,069 - INFO - 30: Localidad, 7600113
+2026-05-18 04:49:51,073 - INFO - La fecha mas reciente del ambito esta atrasada con respecto a la fecha actual por 4 dias.
+2026-05-18 04:49:51,073 - INFO - Se realizara la prediccion.
+2026-05-18 04:50:10,156 - INFO - Calculo realizado correctamente!
+2026-05-18 04:50:10,455 - INFO - 31: Localidad, 7300113
+2026-05-18 04:50:10,459 - INFO - La fecha mas reciente del ambito esta atrasada con respecto a la fecha actual por 4 dias.
+2026-05-18 04:50:10,459 - INFO - Se realizara la prediccion.
+2026-05-18 04:50:28,584 - INFO - Calculo realizado correctamente!
+2026-05-18 04:50:28,875 - INFO - 32: Localidad, 7600114
+2026-05-18 04:50:28,878 - INFO - La fecha mas reciente del ambito esta atrasada con respecto a la fecha actual por 4 dias.
+2026-05-18 04:50:28,878 - INFO - Se realizara la prediccion.
+2026-05-18 04:50:47,119 - INFO - Calculo realizado correctamente!
+2026-05-18 04:50:47,417 - INFO - 33: Localidad, 7600115
+2026-05-18 04:50:47,420 - INFO - La fecha mas reciente del ambito esta atrasada con respecto a la fecha actual por 4 dias.
+2026-05-18 04:50:47,421 - INFO - Se realizara la prediccion.
+2026-05-18 04:51:05,702 - INFO - Calculo realizado correctamente!
+2026-05-18 04:51:05,994 - INFO - 34: Localidad, 7600116
+2026-05-18 04:51:05,997 - INFO - La fecha mas reciente del ambito esta atrasada con respecto a la fecha actual por 4 dias.
+2026-05-18 04:51:05,997 - INFO - Se realizara la prediccion.
+2026-05-18 04:51:24,726 - INFO - Calculo realizado correctamente!
+2026-05-18 04:51:25,017 - INFO - 35: Localidad, 7600117
+2026-05-18 04:51:25,021 - INFO - La fecha mas reciente del ambito esta atrasada con respecto a la fecha actual por 4 dias.
+2026-05-18 04:51:25,021 - INFO - Se realizara la prediccion.
+2026-05-18 04:51:43,375 - INFO - Calculo realizado correctamente!
+2026-05-18 04:51:43,656 - INFO - 36: Localidad, 7600118
+2026-05-18 04:51:43,656 - INFO - La fecha mas reciente del ambito esta atrasada con respecto a la fecha actual por 4 dias.
+2026-05-18 04:51:43,656 - INFO - Se realizara la prediccion.
+2026-05-18 04:52:01,824 - INFO - Calculo realizado correctamente!
+2026-05-18 04:52:02,119 - INFO - 37: Localidad, 7600119
+2026-05-18 04:52:02,122 - INFO - La fecha mas reciente del ambito esta atrasada con respecto a la fecha actual por 4 dias.
+2026-05-18 04:52:02,122 - INFO - Se realizara la prediccion.
+2026-05-18 04:52:20,599 - INFO - Calculo realizado correctamente!
+2026-05-18 04:52:20,896 - INFO - 38: Localidad, 5400101
+2026-05-18 04:52:20,899 - INFO - La fecha mas reciente del ambito esta atrasada con respecto a la fecha actual por 4 dias.
+2026-05-18 04:52:20,899 - INFO - Se realizara la prediccion.
+2026-05-18 04:52:39,402 - INFO - Calculo realizado correctamente!
+2026-05-18 04:52:39,692 - INFO - 39: Localidad, 800105
+2026-05-18 04:52:39,695 - INFO - La fecha mas reciente del ambito esta atrasada con respecto a la fecha actual por 4 dias.
+2026-05-18 04:52:39,695 - INFO - Se realizara la prediccion.
+2026-05-18 04:52:58,217 - INFO - Calculo realizado correctamente!
+2026-05-18 04:52:58,509 - INFO - 40: Localidad, 7300102
+2026-05-18 04:52:58,513 - INFO - La fecha mas reciente del ambito esta atrasada con respecto a la fecha actual por 4 dias.
+2026-05-18 04:52:58,513 - INFO - Se realizara la prediccion.
+2026-05-18 04:53:16,463 - INFO - Calculo realizado correctamente!
+2026-05-18 04:53:16,765 - INFO - 41: Localidad, 7600102
+2026-05-18 04:53:16,767 - INFO - La fecha mas reciente del ambito esta atrasada con respecto a la fecha actual por 4 dias.
+2026-05-18 04:53:16,768 - INFO - Se realizara la prediccion.
+2026-05-18 04:53:35,031 - INFO - Calculo realizado correctamente!
+2026-05-18 04:53:35,313 - INFO - 42: Localidad, 2575402
+2026-05-18 04:53:35,313 - INFO - La fecha mas reciente del ambito esta atrasada con respecto a la fecha actual por 4 dias.
+2026-05-18 04:53:35,313 - INFO - Se realizara la prediccion.
+2026-05-18 04:53:53,570 - INFO - Calculo realizado correctamente!
+2026-05-18 04:53:53,851 - INFO - 43: Localidad, 5000102
+2026-05-18 04:53:53,851 - INFO - La fecha mas reciente del ambito esta atrasada con respecto a la fecha actual por 4 dias.
+2026-05-18 04:53:53,851 - INFO - Se realizara la prediccion.
+2026-05-18 04:54:12,403 - INFO - Calculo realizado correctamente!
+2026-05-18 04:54:12,866 - INFO - 44: Localidad, 7600120
+2026-05-18 04:54:12,869 - INFO - La fecha mas reciente del ambito esta atrasada con respecto a la fecha actual por 4 dias.
+2026-05-18 04:54:12,869 - INFO - Se realizara la prediccion.
+2026-05-18 04:54:31,201 - INFO - Calculo realizado correctamente!
+2026-05-18 04:54:31,489 - INFO - 45: Localidad, 7600121
+2026-05-18 04:54:31,492 - INFO - La fecha mas reciente del ambito esta atrasada con respecto a la fecha actual por 4 dias.
+2026-05-18 04:54:31,492 - INFO - Se realizara la prediccion.
+2026-05-18 04:54:49,459 - INFO - Calculo realizado correctamente!
+2026-05-18 04:54:49,773 - INFO - 46: Localidad, 7600122
+2026-05-18 04:54:49,776 - INFO - La fecha mas reciente del ambito esta atrasada con respecto a la fecha actual por 4 dias.
+2026-05-18 04:54:49,777 - INFO - Se realizara la prediccion.
+2026-05-18 04:55:07,586 - INFO - Calculo realizado correctamente!
+2026-05-18 04:55:07,916 - INFO - 47: Localidad, 5400102
+2026-05-18 04:55:07,918 - INFO - La fecha mas reciente del ambito esta atrasada con respecto a la fecha actual por 4 dias.
+2026-05-18 04:55:07,918 - INFO - Se realizara la prediccion.
+2026-05-18 04:55:26,668 - INFO - Calculo realizado correctamente!
+2026-05-18 04:55:26,979 - INFO - 48: Localidad, 800104
+2026-05-18 04:55:26,982 - INFO - La fecha mas reciente del ambito esta atrasada con respecto a la fecha actual por 4 dias.
+2026-05-18 04:55:26,983 - INFO - Se realizara la prediccion.
+2026-05-18 04:55:45,498 - INFO - Calculo realizado correctamente!
+2026-05-18 04:55:45,783 - INFO - 49: Localidad, 7600103
+2026-05-18 04:55:45,783 - INFO - La fecha mas reciente del ambito esta atrasada con respecto a la fecha actual por 1 dias.
+2026-05-18 04:55:45,783 - INFO - Se realizara la prediccion.
+2026-05-18 04:56:03,998 - INFO - Calculo realizado correctamente!
+2026-05-18 04:56:04,292 - INFO - 50: Localidad, 7300103
+2026-05-18 04:56:04,296 - INFO - La fecha mas reciente del ambito esta atrasada con respecto a la fecha actual por 4 dias.
+2026-05-18 04:56:04,296 - INFO - Se realizara la prediccion.
+2026-05-18 04:56:22,654 - INFO - Calculo realizado correctamente!
+2026-05-18 04:56:22,941 - INFO - 51: Localidad, 5000103
+2026-05-18 04:56:22,944 - INFO - La fecha mas reciente del ambito esta atrasada con respecto a la fecha actual por 4 dias.
+2026-05-18 04:56:22,944 - INFO - Se realizara la prediccion.
+2026-05-18 04:56:40,983 - INFO - Calculo realizado correctamente!
+2026-05-18 04:56:41,274 - INFO - 52: Localidad, 2575403
+2026-05-18 04:56:41,277 - INFO - La fecha mas reciente del ambito esta atrasada con respecto a la fecha actual por 4 dias.
+2026-05-18 04:56:41,278 - INFO - Se realizara la prediccion.
+2026-05-18 04:56:59,866 - INFO - Calculo realizado correctamente!
+2026-05-18 04:57:00,137 - INFO - 53: Localidad, 508803
+2026-05-18 04:57:00,140 - INFO - La fecha mas reciente del ambito esta atrasada con respecto a la fecha actual por 4 dias.
+2026-05-18 04:57:00,141 - INFO - Se realizara la prediccion.
+2026-05-18 04:57:00,720 - INFO - 54: Localidad, 800101
+2026-05-18 04:57:00,724 - INFO - La fecha mas reciente del ambito esta atrasada con respecto a la fecha actual por 4 dias.
+2026-05-18 04:57:00,724 - INFO - Se realizara la prediccion.
+2026-05-18 04:57:19,515 - INFO - Calculo realizado correctamente!
+2026-05-18 04:57:19,808 - INFO - 55: Localidad, 5400103
+2026-05-18 04:57:19,812 - INFO - La fecha mas reciente del ambito esta atrasada con respecto a la fecha actual por 4 dias.
+2026-05-18 04:57:19,813 - INFO - Se realizara la prediccion.
+2026-05-18 04:57:38,959 - INFO - Calculo realizado correctamente!
+2026-05-18 04:57:39,269 - INFO - 56: Localidad, 7300104
+2026-05-18 04:57:39,272 - INFO - La fecha mas reciente del ambito esta atrasada con respecto a la fecha actual por 4 dias.
+2026-05-18 04:57:39,272 - INFO - Se realizara la prediccion.
+2026-05-18 04:57:57,414 - INFO - Calculo realizado correctamente!
+2026-05-18 04:57:57,696 - INFO - 57: Localidad, 7600104
+2026-05-18 04:57:57,696 - INFO - La fecha mas reciente del ambito esta atrasada con respecto a la fecha actual por 4 dias.
+2026-05-18 04:57:57,696 - INFO - Se realizara la prediccion.
+2026-05-18 04:58:16,095 - INFO - Calculo realizado correctamente!
+2026-05-18 04:58:16,389 - INFO - 58: Localidad, 508804
+2026-05-18 04:58:16,392 - INFO - La fecha mas reciente del ambito esta atrasada con respecto a la fecha actual por 4 dias.
+2026-05-18 04:58:16,392 - INFO - Se realizara la prediccion.
+2026-05-18 04:58:35,011 - INFO - Calculo realizado correctamente!
+2026-05-18 04:58:35,287 - INFO - 59: Localidad, 2575404
+2026-05-18 04:58:35,287 - INFO - La fecha mas reciente del ambito esta atrasada con respecto a la fecha actual por 4 dias.
+2026-05-18 04:58:35,303 - INFO - Se realizara la prediccion.
+2026-05-18 04:58:53,574 - INFO - Calculo realizado correctamente!
+2026-05-18 04:58:53,825 - INFO - 60: Localidad, 2300104
+2026-05-18 04:58:53,825 - INFO - df_summary_acotado esta vacio.
+2026-05-18 04:58:54,135 - INFO - 61: Localidad, 5000104
+2026-05-18 04:58:54,138 - INFO - La fecha mas reciente del ambito esta atrasada con respecto a la fecha actual por 4 dias.
+2026-05-18 04:58:54,138 - INFO - Se realizara la prediccion.
+2026-05-18 04:59:12,721 - INFO - Calculo realizado correctamente!
+2026-05-18 04:59:13,004 - INFO - 62: Localidad, 800102
+2026-05-18 04:59:13,004 - INFO - La fecha mas reciente del ambito esta atrasada con respecto a la fecha actual por 4 dias.
+2026-05-18 04:59:13,004 - INFO - Se realizara la prediccion.
+2026-05-18 04:59:31,048 - INFO - Calculo realizado correctamente!
+2026-05-18 04:59:31,515 - INFO - 63: Localidad, 5400104
+2026-05-18 04:59:31,518 - INFO - La fecha mas reciente del ambito esta atrasada con respecto a la fecha actual por 4 dias.
+2026-05-18 04:59:31,518 - INFO - Se realizara la prediccion.
+2026-05-18 04:59:50,639 - INFO - Calculo realizado correctamente!
+2026-05-18 04:59:50,928 - INFO - 64: Localidad, 7600105
+2026-05-18 04:59:50,931 - INFO - La fecha mas reciente del ambito esta atrasada con respecto a la fecha actual por 4 dias.
+2026-05-18 04:59:50,932 - INFO - Se realizara la prediccion.
+2026-05-18 05:00:09,927 - INFO - Calculo realizado correctamente!
+2026-05-18 05:00:10,214 - INFO - 65: Localidad, 7300105
+2026-05-18 05:00:10,218 - INFO - La fecha mas reciente del ambito esta atrasada con respecto a la fecha actual por 4 dias.
+2026-05-18 05:00:10,218 - INFO - Se realizara la prediccion.
+2026-05-18 05:00:28,538 - INFO - Calculo realizado correctamente!
+2026-05-18 05:00:28,890 - INFO - 66: Localidad, 5000105
+2026-05-18 05:00:28,890 - INFO - La fecha mas reciente del ambito esta atrasada con respecto a la fecha actual por 4 dias.
+2026-05-18 05:00:28,890 - INFO - Se realizara la prediccion.
+2026-05-18 05:00:48,133 - INFO - Calculo realizado correctamente!
+2026-05-18 05:00:48,421 - INFO - 67: Localidad, 2575405
+2026-05-18 05:00:48,424 - INFO - La fecha mas reciente del ambito esta atrasada con respecto a la fecha actual por 4 dias.
+2026-05-18 05:00:48,424 - INFO - Se realizara la prediccion.
+2026-05-18 05:01:07,466 - INFO - Calculo realizado correctamente!
+2026-05-18 05:01:07,756 - INFO - 68: Localidad, 2300105
+2026-05-18 05:01:07,759 - INFO - La fecha mas reciente del ambito esta atrasada con respecto a la fecha actual por 4 dias.
+2026-05-18 05:01:07,759 - INFO - Se realizara la prediccion.
+2026-05-18 05:01:25,808 - INFO - Calculo realizado correctamente!
+2026-05-18 05:01:26,096 - INFO - 69: Localidad, 5400105
+2026-05-18 05:01:26,096 - INFO - La fecha mas reciente del ambito esta atrasada con respecto a la fecha actual por 4 dias.
+2026-05-18 05:01:26,096 - INFO - Se realizara la prediccion.
+2026-05-18 05:01:44,772 - INFO - Calculo realizado correctamente!
+2026-05-18 05:01:45,063 - INFO - 70: Localidad, 800103
+2026-05-18 05:01:45,063 - INFO - La fecha mas reciente del ambito esta atrasada con respecto a la fecha actual por 4 dias.
+2026-05-18 05:01:45,063 - INFO - Se realizara la prediccion.
+2026-05-18 05:02:04,022 - INFO - Calculo realizado correctamente!
+2026-05-18 05:02:04,305 - INFO - 71: Localidad, 7300106
+2026-05-18 05:02:04,321 - INFO - La fecha mas reciente del ambito esta atrasada con respecto a la fecha actual por 4 dias.
+2026-05-18 05:02:04,321 - INFO - Se realizara la prediccion.
+2026-05-18 05:02:23,002 - INFO - Calculo realizado correctamente!
+2026-05-18 05:02:23,298 - INFO - 72: Localidad, 7600106
+2026-05-18 05:02:23,301 - INFO - La fecha mas reciente del ambito esta atrasada con respecto a la fecha actual por 4 dias.
+2026-05-18 05:02:23,301 - INFO - Se realizara la prediccion.
+2026-05-18 05:02:42,343 - INFO - Calculo realizado correctamente!
+2026-05-18 05:02:42,638 - INFO - 73: Localidad, 2575406
+2026-05-18 05:02:42,641 - INFO - La fecha mas reciente del ambito esta atrasada con respecto a la fecha actual por 4 dias.
+2026-05-18 05:02:42,641 - INFO - Se realizara la prediccion.
+2026-05-18 05:03:01,598 - INFO - Calculo realizado correctamente!
+2026-05-18 05:03:01,856 - INFO - 74: Localidad, 2300106
+2026-05-18 05:03:01,859 - INFO - La fecha mas reciente del ambito esta atrasada con respecto a la fecha actual por 4 dias.
+2026-05-18 05:03:01,859 - INFO - Se realizara la prediccion.
+2026-05-18 05:03:02,435 - INFO - 75: Localidad, 5000106
+2026-05-18 05:03:02,438 - INFO - La fecha mas reciente del ambito esta atrasada con respecto a la fecha actual por 4 dias.
+2026-05-18 05:03:02,439 - INFO - Se realizara la prediccion.
+2026-05-18 05:03:21,168 - INFO - Calculo realizado correctamente!
+2026-05-18 05:03:21,456 - INFO - 76: Localidad, 5400106
+2026-05-18 05:03:21,456 - INFO - La fecha mas reciente del ambito esta atrasada con respecto a la fecha actual por 4 dias.
+2026-05-18 05:03:21,456 - INFO - Se realizara la prediccion.
+2026-05-18 05:03:40,231 - INFO - Calculo realizado correctamente!
+2026-05-18 05:03:40,523 - INFO - 77: Localidad, 7300107
+2026-05-18 05:03:40,526 - INFO - La fecha mas reciente del ambito esta atrasada con respecto a la fecha actual por 4 dias.
+2026-05-18 05:03:40,526 - INFO - Se realizara la prediccion.
+2026-05-18 05:03:59,101 - INFO - Calculo realizado correctamente!
+2026-05-18 05:03:59,401 - INFO - 78: Localidad, 7600107
+2026-05-18 05:03:59,404 - INFO - La fecha mas reciente del ambito esta atrasada con respecto a la fecha actual por 4 dias.
+2026-05-18 05:03:59,404 - INFO - Se realizara la prediccion.
+2026-05-18 05:04:17,666 - INFO - Calculo realizado correctamente!
+2026-05-18 05:04:17,953 - INFO - 79: Localidad, 508807
+2026-05-18 05:04:17,956 - INFO - La fecha mas reciente del ambito esta atrasada con respecto a la fecha actual por 137 dias.
+2026-05-18 05:04:17,956 - INFO - No se realizara la prediccion.
+2026-05-18 05:04:18,248 - INFO - 80: Localidad, 5000107
+2026-05-18 05:04:18,251 - INFO - La fecha mas reciente del ambito esta atrasada con respecto a la fecha actual por 4 dias.
+2026-05-18 05:04:18,251 - INFO - Se realizara la prediccion.
+2026-05-18 05:04:36,919 - INFO - Calculo realizado correctamente!
+2026-05-18 05:04:37,215 - INFO - 81: Localidad, 5400107
+2026-05-18 05:04:37,218 - INFO - La fecha mas reciente del ambito esta atrasada con respecto a la fecha actual por 4 dias.
+2026-05-18 05:04:37,219 - INFO - Se realizara la prediccion.
+2026-05-18 05:04:55,338 - INFO - Calculo realizado correctamente!
+2026-05-18 05:04:55,626 - INFO - 82: Localidad, 7600108
+2026-05-18 05:04:55,629 - INFO - La fecha mas reciente del ambito esta atrasada con respecto a la fecha actual por 4 dias.
+2026-05-18 05:04:55,629 - INFO - Se realizara la prediccion.
+2026-05-18 05:05:14,325 - INFO - Calculo realizado correctamente!
+2026-05-18 05:05:14,612 - INFO - 83: Localidad, 7300108
+2026-05-18 05:05:14,615 - INFO - La fecha mas reciente del ambito esta atrasada con respecto a la fecha actual por 4 dias.
+2026-05-18 05:05:14,615 - INFO - Se realizara la prediccion.
+2026-05-18 05:05:32,891 - INFO - Calculo realizado correctamente!
+2026-05-18 05:05:33,178 - INFO - 84: Localidad, 2300108
+2026-05-18 05:05:33,181 - INFO - La fecha mas reciente del ambito esta atrasada con respecto a la fecha actual por 4 dias.
+2026-05-18 05:05:33,181 - INFO - Se realizara la prediccion.
+2026-05-18 05:05:51,577 - INFO - Calculo realizado correctamente!
+2026-05-18 05:05:51,884 - INFO - 85: Localidad, 5000108
+2026-05-18 05:05:51,887 - INFO - La fecha mas reciente del ambito esta atrasada con respecto a la fecha actual por 4 dias.
+2026-05-18 05:05:51,887 - INFO - Se realizara la prediccion.
+2026-05-18 05:06:10,358 - INFO - Calculo realizado correctamente!
+2026-05-18 05:06:10,660 - INFO - 86: Localidad, 5400108
+2026-05-18 05:06:10,663 - INFO - La fecha mas reciente del ambito esta atrasada con respecto a la fecha actual por 4 dias.
+2026-05-18 05:06:10,664 - INFO - Se realizara la prediccion.
+2026-05-18 05:06:28,996 - INFO - Calculo realizado correctamente!
+2026-05-18 05:06:29,282 - INFO - 87: Localidad, 7600109
+2026-05-18 05:06:29,285 - INFO - La fecha mas reciente del ambito esta atrasada con respecto a la fecha actual por 4 dias.
+2026-05-18 05:06:29,286 - INFO - Se realizara la prediccion.
+2026-05-18 05:06:47,933 - INFO - Calculo realizado correctamente!
+2026-05-18 05:06:48,252 - INFO - 88: Localidad, 7300109
+2026-05-18 05:06:48,255 - INFO - La fecha mas reciente del ambito esta atrasada con respecto a la fecha actual por 4 dias.
+2026-05-18 05:06:48,255 - INFO - Se realizara la prediccion.
+2026-05-18 05:07:06,538 - INFO - Calculo realizado correctamente!
+2026-05-18 05:07:06,830 - INFO - 89: Localidad, 5400109
+2026-05-18 05:07:06,832 - INFO - La fecha mas reciente del ambito esta atrasada con respecto a la fecha actual por 4 dias.
+2026-05-18 05:07:06,833 - INFO - Se realizara la prediccion.
+2026-05-18 05:07:25,356 - INFO - Calculo realizado correctamente!
+2026-05-18 05:07:25,644 - INFO - 90: Localidad, 4700101
+2026-05-18 05:07:25,647 - INFO - La fecha mas reciente del ambito esta atrasada con respecto a la fecha actual por 4 dias.
+2026-05-18 05:07:25,648 - INFO - Se realizara la prediccion.
+2026-05-18 05:07:44,370 - INFO - Calculo realizado correctamente!
+2026-05-18 05:07:44,659 - INFO - 91: Localidad, 500106
+2026-05-18 05:07:44,662 - INFO - La fecha mas reciente del ambito esta atrasada con respecto a la fecha actual por 4 dias.
+2026-05-18 05:07:44,662 - INFO - Se realizara la prediccion.
+2026-05-18 05:08:03,606 - INFO - Calculo realizado correctamente!
+2026-05-18 05:08:03,902 - INFO - 92: Localidad, 500114
+2026-05-18 05:08:03,903 - INFO - La fecha mas reciente del ambito esta atrasada con respecto a la fecha actual por 4 dias.
+2026-05-18 05:08:03,903 - INFO - Se realizara la prediccion.
+2026-05-18 05:08:22,042 - INFO - Calculo realizado correctamente!
+2026-05-18 05:08:22,340 - INFO - 93: Localidad, 1100110
+2026-05-18 05:08:22,343 - INFO - La fecha mas reciente del ambito esta atrasada con respecto a la fecha actual por 4 dias.
+2026-05-18 05:08:22,343 - INFO - Se realizara la prediccion.
+2026-05-18 05:08:40,586 - INFO - Calculo realizado correctamente!
+2026-05-18 05:08:40,876 - INFO - 94: Localidad, 1100109
+2026-05-18 05:08:40,876 - INFO - La fecha mas reciente del ambito esta atrasada con respecto a la fecha actual por 4 dias.
+2026-05-18 05:08:40,876 - INFO - Se realizara la prediccion.
+2026-05-18 05:08:59,336 - INFO - Calculo realizado correctamente!
+2026-05-18 05:08:59,624 - INFO - 95: Localidad, 6800105
+2026-05-18 05:08:59,628 - INFO - La fecha mas reciente del ambito esta atrasada con respecto a la fecha actual por 4 dias.
+2026-05-18 05:08:59,628 - INFO - Se realizara la prediccion.
+2026-05-18 05:09:17,812 - INFO - Calculo realizado correctamente!
+2026-05-18 05:09:18,246 - INFO - 96: Localidad, 500115
+2026-05-18 05:09:18,249 - INFO - La fecha mas reciente del ambito esta atrasada con respecto a la fecha actual por 4 dias.
+2026-05-18 05:09:18,249 - INFO - Se realizara la prediccion.
+2026-05-18 05:09:37,081 - INFO - Calculo realizado correctamente!
+2026-05-18 05:09:37,368 - INFO - 97: Localidad, 4700102
+2026-05-18 05:09:37,371 - INFO - La fecha mas reciente del ambito esta atrasada con respecto a la fecha actual por 1 dias.
+2026-05-18 05:09:37,372 - INFO - Se realizara la prediccion.
+2026-05-18 05:09:55,813 - INFO - Calculo realizado correctamente!
+2026-05-18 05:09:56,110 - INFO - 98: Localidad, 1100108
+2026-05-18 05:09:56,113 - INFO - La fecha mas reciente del ambito esta atrasada con respecto a la fecha actual por 4 dias.
+2026-05-18 05:09:56,113 - INFO - Se realizara la prediccion.
+2026-05-18 05:10:14,572 - INFO - Calculo realizado correctamente!
+2026-05-18 05:10:14,860 - INFO - 99: Localidad, 500112
+2026-05-18 05:10:14,864 - INFO - La fecha mas reciente del ambito esta atrasada con respecto a la fecha actual por 4 dias.
+2026-05-18 05:10:14,864 - INFO - Se realizara la prediccion.
+2026-05-18 05:10:32,927 - INFO - Calculo realizado correctamente!
+2026-05-18 05:10:33,220 - INFO - 100: Localidad, 500110
+2026-05-18 05:10:33,223 - INFO - La fecha mas reciente del ambito esta atrasada con respecto a la fecha actual por 4 dias.
+2026-05-18 05:10:33,223 - INFO - Se realizara la prediccion.
+2026-05-18 05:10:51,489 - INFO - Calculo realizado correctamente!
+2026-05-18 05:10:51,777 - INFO - 101: Localidad, 6800107
+2026-05-18 05:10:51,780 - INFO - La fecha mas reciente del ambito esta atrasada con respecto a la fecha actual por 4 dias.
+2026-05-18 05:10:51,780 - INFO - Se realizara la prediccion.
+2026-05-18 05:11:10,222 - INFO - Calculo realizado correctamente!
+2026-05-18 05:11:10,514 - INFO - 102: Localidad, 6800106
+2026-05-18 05:11:10,518 - INFO - La fecha mas reciente del ambito esta atrasada con respecto a la fecha actual por 4 dias.
+2026-05-18 05:11:10,518 - INFO - Se realizara la prediccion.
+2026-05-18 05:11:28,803 - INFO - Calculo realizado correctamente!
+2026-05-18 05:11:29,068 - INFO - 103: Localidad, 6800116
+2026-05-18 05:11:29,071 - INFO - La fecha mas reciente del ambito esta atrasada con respecto a la fecha actual por 4 dias.
+2026-05-18 05:11:29,071 - INFO - Se realizara la prediccion.
+2026-05-18 05:11:29,660 - INFO - 104: Localidad, 6800109
+2026-05-18 05:11:29,663 - INFO - La fecha mas reciente del ambito esta atrasada con respecto a la fecha actual por 4 dias.
+2026-05-18 05:11:29,664 - INFO - Se realizara la prediccion.
+2026-05-18 05:11:47,744 - INFO - Calculo realizado correctamente!
+2026-05-18 05:11:48,037 - INFO - 105: Localidad, 500111
+2026-05-18 05:11:48,040 - INFO - La fecha mas reciente del ambito esta atrasada con respecto a la fecha actual por 2 dias.
+2026-05-18 05:11:48,040 - INFO - Se realizara la prediccion.
+2026-05-18 05:12:06,473 - INFO - Calculo realizado correctamente!
+2026-05-18 05:12:06,770 - INFO - 106: Localidad, 1300102
+2026-05-18 05:12:06,772 - INFO - La fecha mas reciente del ambito esta atrasada con respecto a la fecha actual por 2 dias.
+2026-05-18 05:12:06,772 - INFO - Se realizara la prediccion.
+2026-05-18 05:12:25,316 - INFO - Calculo realizado correctamente!
+2026-05-18 05:12:25,609 - INFO - 107: Localidad, 1300101
+2026-05-18 05:12:25,612 - INFO - La fecha mas reciente del ambito esta atrasada con respecto a la fecha actual por 4 dias.
+2026-05-18 05:12:25,612 - INFO - Se realizara la prediccion.
+2026-05-18 05:12:43,919 - INFO - Calculo realizado correctamente!
+2026-05-18 05:12:44,215 - INFO - 108: Localidad, 1300103
+2026-05-18 05:12:44,218 - INFO - La fecha mas reciente del ambito esta atrasada con respecto a la fecha actual por 4 dias.
+2026-05-18 05:12:44,219 - INFO - Se realizara la prediccion.
+2026-05-18 05:13:03,083 - INFO - Calculo realizado correctamente!
+2026-05-18 05:13:03,369 - INFO - 109: Localidad, 500103
+2026-05-18 05:13:03,369 - INFO - La fecha mas reciente del ambito esta atrasada con respecto a la fecha actual por 4 dias.
+2026-05-18 05:13:03,369 - INFO - Se realizara la prediccion.
+2026-05-18 05:13:21,484 - INFO - Calculo realizado correctamente!
+2026-05-18 05:13:21,785 - INFO - 110: Localidad, 1100114
+2026-05-18 05:13:21,788 - INFO - La fecha mas reciente del ambito esta atrasada con respecto a la fecha actual por 4 dias.
+2026-05-18 05:13:21,788 - INFO - Se realizara la prediccion.
+2026-05-18 05:13:39,490 - INFO - Calculo realizado correctamente!
+2026-05-18 05:13:39,773 - INFO - 111: Localidad, 6800114
+2026-05-18 05:13:39,776 - INFO - La fecha mas reciente del ambito esta atrasada con respecto a la fecha actual por 137 dias.
+2026-05-18 05:13:39,776 - INFO - No se realizara la prediccion.
+2026-05-18 05:13:40,066 - INFO - 112: Localidad, 6800117
+2026-05-18 05:13:40,069 - INFO - La fecha mas reciente del ambito esta atrasada con respecto a la fecha actual por 4 dias.
+2026-05-18 05:13:40,069 - INFO - Se realizara la prediccion.
+2026-05-18 05:13:58,089 - INFO - Calculo realizado correctamente!
+2026-05-18 05:13:58,345 - INFO - 113: Localidad, 6800102
+2026-05-18 05:13:58,348 - INFO - La fecha mas reciente del ambito esta atrasada con respecto a la fecha actual por 4 dias.
+2026-05-18 05:13:58,348 - INFO - Se realizara la prediccion.
+2026-05-18 05:13:58,932 - INFO - 114: Localidad, 6800101
+2026-05-18 05:13:58,935 - INFO - La fecha mas reciente del ambito esta atrasada con respecto a la fecha actual por 4 dias.
+2026-05-18 05:13:58,935 - INFO - Se realizara la prediccion.
+2026-05-18 05:14:17,238 - INFO - Calculo realizado correctamente!
+2026-05-18 05:14:17,529 - INFO - 115: Localidad, 875801
+2026-05-18 05:14:17,533 - INFO - La fecha mas reciente del ambito esta atrasada con respecto a la fecha actual por 4 dias.
+2026-05-18 05:14:17,533 - INFO - Se realizara la prediccion.
+2026-05-18 05:14:36,266 - INFO - Calculo realizado correctamente!
+2026-05-18 05:14:36,553 - INFO - 116: Localidad, 6800104
+2026-05-18 05:14:36,556 - INFO - La fecha mas reciente del ambito esta atrasada con respecto a la fecha actual por 4 dias.
+2026-05-18 05:14:36,557 - INFO - Se realizara la prediccion.
+2026-05-18 05:14:54,809 - INFO - Calculo realizado correctamente!
+2026-05-18 05:14:55,096 - INFO - 117: Localidad, 875804
+2026-05-18 05:14:55,099 - INFO - La fecha mas reciente del ambito esta atrasada con respecto a la fecha actual por 4 dias.
+2026-05-18 05:14:55,099 - INFO - Se realizara la prediccion.
+2026-05-18 05:15:13,269 - INFO - Calculo realizado correctamente!
+2026-05-18 05:15:13,559 - INFO - 118: Localidad, 6800113
+2026-05-18 05:15:13,562 - INFO - La fecha mas reciente del ambito esta atrasada con respecto a la fecha actual por 4 dias.
+2026-05-18 05:15:13,562 - INFO - Se realizara la prediccion.
+2026-05-18 05:15:31,704 - INFO - Calculo realizado correctamente!
+2026-05-18 05:15:32,011 - INFO - 119: Localidad, 875803
+2026-05-18 05:15:32,014 - INFO - La fecha mas reciente del ambito esta atrasada con respecto a la fecha actual por 4 dias.
+2026-05-18 05:15:32,014 - INFO - Se realizara la prediccion.
+2026-05-18 05:15:50,193 - INFO - Calculo realizado correctamente!
+2026-05-18 05:15:50,484 - INFO - 120: Localidad, 500101
+2026-05-18 05:15:50,487 - INFO - La fecha mas reciente del ambito esta atrasada con respecto a la fecha actual por 4 dias.
+2026-05-18 05:15:50,487 - INFO - Se realizara la prediccion.
+2026-05-18 05:16:09,190 - INFO - Calculo realizado correctamente!
+2026-05-18 05:16:09,477 - INFO - 121: Localidad, 6800110
+2026-05-18 05:16:09,481 - INFO - La fecha mas reciente del ambito esta atrasada con respecto a la fecha actual por 4 dias.
+2026-05-18 05:16:09,481 - INFO - Se realizara la prediccion.
+2026-05-18 05:16:28,058 - INFO - Calculo realizado correctamente!
+2026-05-18 05:16:28,348 - INFO - 122: Localidad, 1100116
+2026-05-18 05:16:28,352 - INFO - La fecha mas reciente del ambito esta atrasada con respecto a la fecha actual por 4 dias.
+2026-05-18 05:16:28,352 - INFO - Se realizara la prediccion.
+2026-05-18 05:16:46,262 - INFO - Calculo realizado correctamente!
+2026-05-18 05:16:46,550 - INFO - 123: Localidad, 1100118
+2026-05-18 05:16:46,553 - INFO - La fecha mas reciente del ambito esta atrasada con respecto a la fecha actual por 4 dias.
+2026-05-18 05:16:46,554 - INFO - Se realizara la prediccion.
+2026-05-18 05:17:04,998 - INFO - Calculo realizado correctamente!
+2026-05-18 05:17:05,289 - INFO - 124: Localidad, 500107
+2026-05-18 05:17:05,292 - INFO - La fecha mas reciente del ambito esta atrasada con respecto a la fecha actual por 4 dias.
+2026-05-18 05:17:05,293 - INFO - Se realizara la prediccion.
+2026-05-18 05:17:23,230 - INFO - Calculo realizado correctamente!
+2026-05-18 05:17:23,542 - INFO - 125: Localidad, 1100104
+2026-05-18 05:17:23,545 - INFO - La fecha mas reciente del ambito esta atrasada con respecto a la fecha actual por 4 dias.
+2026-05-18 05:17:23,545 - INFO - Se realizara la prediccion.
+2026-05-18 05:17:41,857 - INFO - Calculo realizado correctamente!
+2026-05-18 05:17:42,145 - INFO - 126: Localidad, 6800103
+2026-05-18 05:17:42,148 - INFO - La fecha mas reciente del ambito esta atrasada con respecto a la fecha actual por 1 dias.
+2026-05-18 05:17:42,148 - INFO - Se realizara la prediccion.
+2026-05-18 05:18:00,456 - INFO - Calculo realizado correctamente!
+2026-05-18 05:18:00,744 - INFO - 127: Localidad, 500113
+2026-05-18 05:18:00,747 - INFO - La fecha mas reciente del ambito esta atrasada con respecto a la fecha actual por 4 dias.
+2026-05-18 05:18:00,747 - INFO - Se realizara la prediccion.
+2026-05-18 05:18:18,973 - INFO - Calculo realizado correctamente!
+2026-05-18 05:18:19,260 - INFO - 128: Localidad, 500102
+2026-05-18 05:18:19,263 - INFO - La fecha mas reciente del ambito esta atrasada con respecto a la fecha actual por 4 dias.
+2026-05-18 05:18:19,263 - INFO - Se realizara la prediccion.
+2026-05-18 05:18:38,113 - INFO - Calculo realizado correctamente!
+2026-05-18 05:18:38,437 - INFO - 129: Localidad, 1100103
+2026-05-18 05:18:38,440 - INFO - La fecha mas reciente del ambito esta atrasada con respecto a la fecha actual por 4 dias.
+2026-05-18 05:18:38,440 - INFO - Se realizara la prediccion.
+2026-05-18 05:18:56,549 - INFO - Calculo realizado correctamente!
+2026-05-18 05:18:56,837 - INFO - 130: Localidad, 1100111
+2026-05-18 05:18:56,840 - INFO - La fecha mas reciente del ambito esta atrasada con respecto a la fecha actual por 4 dias.
+2026-05-18 05:18:56,840 - INFO - Se realizara la prediccion.
+2026-05-18 05:19:15,703 - INFO - Calculo realizado correctamente!
+2026-05-18 05:19:15,985 - INFO - 131: Localidad, 6800111
+2026-05-18 05:19:15,987 - INFO - La fecha mas reciente del ambito esta atrasada con respecto a la fecha actual por 4 dias.
+2026-05-18 05:19:15,987 - INFO - Se realizara la prediccion.
+2026-05-18 05:19:34,485 - INFO - Calculo realizado correctamente!
+2026-05-18 05:19:34,771 - INFO - 132: Localidad, 875802
+2026-05-18 05:19:34,775 - INFO - La fecha mas reciente del ambito esta atrasada con respecto a la fecha actual por 4 dias.
+2026-05-18 05:19:34,775 - INFO - Se realizara la prediccion.
+2026-05-18 05:19:53,635 - INFO - Calculo realizado correctamente!
+2026-05-18 05:19:53,924 - INFO - 133: Localidad, 6800108
+2026-05-18 05:19:53,927 - INFO - La fecha mas reciente del ambito esta atrasada con respecto a la fecha actual por 4 dias.
+2026-05-18 05:19:53,928 - INFO - Se realizara la prediccion.
+2026-05-18 05:20:11,939 - INFO - Calculo realizado correctamente!
+2026-05-18 05:20:12,228 - INFO - 134: Localidad, 1100113
+2026-05-18 05:20:12,231 - INFO - La fecha mas reciente del ambito esta atrasada con respecto a la fecha actual por 4 dias.
+2026-05-18 05:20:12,232 - INFO - Se realizara la prediccion.
+2026-05-18 05:20:30,329 - INFO - Calculo realizado correctamente!
+2026-05-18 05:20:30,630 - INFO - 135: Localidad, 1100106
+2026-05-18 05:20:30,633 - INFO - La fecha mas reciente del ambito esta atrasada con respecto a la fecha actual por 4 dias.
+2026-05-18 05:20:30,633 - INFO - Se realizara la prediccion.
+2026-05-18 05:20:49,016 - INFO - Calculo realizado correctamente!
+2026-05-18 05:20:49,304 - INFO - 136: Localidad, 4700103
+2026-05-18 05:20:49,307 - INFO - La fecha mas reciente del ambito esta atrasada con respecto a la fecha actual por 4 dias.
+2026-05-18 05:20:49,307 - INFO - Se realizara la prediccion.
+2026-05-18 05:21:08,135 - INFO - Calculo realizado correctamente!
+2026-05-18 05:21:08,438 - INFO - 137: Localidad, 1100101
+2026-05-18 05:21:08,442 - INFO - La fecha mas reciente del ambito esta atrasada con respecto a la fecha actual por 4 dias.
+2026-05-18 05:21:08,442 - INFO - Se realizara la prediccion.
+2026-05-18 05:21:27,366 - INFO - Calculo realizado correctamente!
+2026-05-18 05:21:27,656 - INFO - 138: Localidad, 1100105
+2026-05-18 05:21:27,658 - INFO - La fecha mas reciente del ambito esta atrasada con respecto a la fecha actual por 4 dias.
+2026-05-18 05:21:27,659 - INFO - Se realizara la prediccion.
+2026-05-18 05:21:45,959 - INFO - Calculo realizado correctamente!
+2026-05-18 05:21:46,254 - INFO - 139: Localidad, 500108
+2026-05-18 05:21:46,257 - INFO - La fecha mas reciente del ambito esta atrasada con respecto a la fecha actual por 4 dias.
+2026-05-18 05:21:46,257 - INFO - Se realizara la prediccion.
+2026-05-18 05:22:04,313 - INFO - Calculo realizado correctamente!
+2026-05-18 05:22:04,874 - INFO - 0: Resto de departamento, ANTIOQUIA
+2026-05-18 05:22:04,877 - INFO - La fecha mas reciente del ambito esta atrasada con respecto a la fecha actual por 4 dias.
+2026-05-18 05:22:04,877 - INFO - Se realizara la prediccion.
+2026-05-18 05:22:23,170 - INFO - Calculo realizado correctamente!
+2026-05-18 05:22:23,448 - INFO - 1: Resto de departamento, ARAUCA
+2026-05-18 05:22:23,452 - INFO - La fecha mas reciente del ambito esta atrasada con respecto a la fecha actual por 4 dias.
+2026-05-18 05:22:23,452 - INFO - Se realizara la prediccion.
+2026-05-18 05:22:42,277 - INFO - Calculo realizado correctamente!
+2026-05-18 05:22:42,565 - INFO - 2: Resto de departamento, ARCHIPIÉLAGO DE SAN ANDRÉS PROVIDENCIA Y SANTA CATALINA
+2026-05-18 05:22:42,568 - INFO - La fecha mas reciente del ambito esta atrasada con respecto a la fecha actual por 4 dias.
+2026-05-18 05:22:42,569 - INFO - Se realizara la prediccion.
+2026-05-18 05:23:00,513 - INFO - Calculo realizado correctamente!
+2026-05-18 05:23:00,813 - INFO - 3: Resto de departamento, ATLÁNTICO
+2026-05-18 05:23:00,817 - INFO - La fecha mas reciente del ambito esta atrasada con respecto a la fecha actual por 4 dias.
+2026-05-18 05:23:00,817 - INFO - Se realizara la prediccion.
+2026-05-18 05:23:19,146 - INFO - Calculo realizado correctamente!
+2026-05-18 05:23:19,427 - INFO - 4: Resto de departamento, BOLÍVAR
+2026-05-18 05:23:19,430 - INFO - La fecha mas reciente del ambito esta atrasada con respecto a la fecha actual por 4 dias.
+2026-05-18 05:23:19,430 - INFO - Se realizara la prediccion.
+2026-05-18 05:23:37,938 - INFO - Calculo realizado correctamente!
+2026-05-18 05:23:38,230 - INFO - 5: Resto de departamento, BOYACÁ
+2026-05-18 05:23:38,233 - INFO - La fecha mas reciente del ambito esta atrasada con respecto a la fecha actual por 4 dias.
+2026-05-18 05:23:38,234 - INFO - Se realizara la prediccion.
+2026-05-18 05:23:56,331 - INFO - Calculo realizado correctamente!
+2026-05-18 05:23:56,612 - INFO - 6: Resto de departamento, CALDAS
+2026-05-18 05:23:56,615 - INFO - La fecha mas reciente del ambito esta atrasada con respecto a la fecha actual por 4 dias.
+2026-05-18 05:23:56,615 - INFO - Se realizara la prediccion.
+2026-05-18 05:24:14,952 - INFO - Calculo realizado correctamente!
+2026-05-18 05:24:15,242 - INFO - 7: Resto de departamento, CAQUETÁ
+2026-05-18 05:24:15,245 - INFO - La fecha mas reciente del ambito esta atrasada con respecto a la fecha actual por 4 dias.
+2026-05-18 05:24:15,246 - INFO - Se realizara la prediccion.
+2026-05-18 05:24:33,974 - INFO - Calculo realizado correctamente!
+2026-05-18 05:24:34,254 - INFO - 8: Resto de departamento, CASANARE
+2026-05-18 05:24:34,257 - INFO - La fecha mas reciente del ambito esta atrasada con respecto a la fecha actual por 4 dias.
+2026-05-18 05:24:34,257 - INFO - Se realizara la prediccion.
+2026-05-18 05:24:52,523 - INFO - Calculo realizado correctamente!
+2026-05-18 05:24:52,806 - INFO - 9: Resto de departamento, CAUCA
+2026-05-18 05:24:52,809 - INFO - La fecha mas reciente del ambito esta atrasada con respecto a la fecha actual por 4 dias.
+2026-05-18 05:24:52,810 - INFO - Se realizara la prediccion.
+2026-05-18 05:25:10,481 - INFO - Calculo realizado correctamente!
+2026-05-18 05:25:10,770 - INFO - 10: Resto de departamento, CESAR
+2026-05-18 05:25:10,770 - INFO - La fecha mas reciente del ambito esta atrasada con respecto a la fecha actual por 4 dias.
+2026-05-18 05:25:10,770 - INFO - Se realizara la prediccion.
+2026-05-18 05:25:29,235 - INFO - Calculo realizado correctamente!
+2026-05-18 05:25:29,524 - INFO - 11: Resto de departamento, CHOCÓ
+2026-05-18 05:25:29,528 - INFO - La fecha mas reciente del ambito esta atrasada con respecto a la fecha actual por 4 dias.
+2026-05-18 05:25:29,528 - INFO - Se realizara la prediccion.
+2026-05-18 05:25:47,757 - INFO - Calculo realizado correctamente!
+2026-05-18 05:25:48,037 - INFO - 12: Resto de departamento, CÓRDOBA
+2026-05-18 05:25:48,040 - INFO - La fecha mas reciente del ambito esta atrasada con respecto a la fecha actual por 4 dias.
+2026-05-18 05:25:48,040 - INFO - Se realizara la prediccion.
+2026-05-18 05:26:06,831 - INFO - Calculo realizado correctamente!
+2026-05-18 05:26:07,106 - INFO - 13: Resto de departamento, CUNDINAMARCA
+2026-05-18 05:26:07,106 - INFO - La fecha mas reciente del ambito esta atrasada con respecto a la fecha actual por 4 dias.
+2026-05-18 05:26:07,106 - INFO - Se realizara la prediccion.
+2026-05-18 05:26:25,231 - INFO - Calculo realizado correctamente!
+2026-05-18 05:26:25,497 - INFO - 14: Resto de departamento, GUAINÍA
+2026-05-18 05:26:25,502 - INFO - La fecha mas reciente del ambito esta atrasada con respecto a la fecha actual por 16 dias.
+2026-05-18 05:26:25,502 - INFO - Se realizara la prediccion.
+2026-05-18 05:26:43,731 - INFO - Calculo realizado correctamente!
+2026-05-18 05:26:44,007 - INFO - 15: Resto de departamento, GUAVIARE
+2026-05-18 05:26:44,007 - INFO - La fecha mas reciente del ambito esta atrasada con respecto a la fecha actual por 4 dias.
+2026-05-18 05:26:44,007 - INFO - Se realizara la prediccion.
+2026-05-18 05:27:02,423 - INFO - Calculo realizado correctamente!
+2026-05-18 05:27:02,703 - INFO - 16: Resto de departamento, HUILA
+2026-05-18 05:27:02,707 - INFO - La fecha mas reciente del ambito esta atrasada con respecto a la fecha actual por 4 dias.
+2026-05-18 05:27:02,707 - INFO - Se realizara la prediccion.
+2026-05-18 05:27:21,356 - INFO - Calculo realizado correctamente!
+2026-05-18 05:27:21,663 - INFO - 17: Resto de departamento, LA GUAJIRA
+2026-05-18 05:27:21,667 - INFO - La fecha mas reciente del ambito esta atrasada con respecto a la fecha actual por 4 dias.
+2026-05-18 05:27:21,667 - INFO - Se realizara la prediccion.
+2026-05-18 05:27:40,113 - INFO - Calculo realizado correctamente!
+2026-05-18 05:27:40,395 - INFO - 18: Resto de departamento, MAGDALENA
+2026-05-18 05:27:40,398 - INFO - La fecha mas reciente del ambito esta atrasada con respecto a la fecha actual por 4 dias.
+2026-05-18 05:27:40,398 - INFO - Se realizara la prediccion.
+2026-05-18 05:27:59,112 - INFO - Calculo realizado correctamente!
+2026-05-18 05:27:59,410 - INFO - 19: Resto de departamento, META
+2026-05-18 05:27:59,413 - INFO - La fecha mas reciente del ambito esta atrasada con respecto a la fecha actual por 4 dias.
+2026-05-18 05:27:59,413 - INFO - Se realizara la prediccion.
+2026-05-18 05:28:17,912 - INFO - Calculo realizado correctamente!
+2026-05-18 05:28:18,191 - INFO - 20: Resto de departamento, NARIÑO
+2026-05-18 05:28:18,194 - INFO - La fecha mas reciente del ambito esta atrasada con respecto a la fecha actual por 4 dias.
+2026-05-18 05:28:18,194 - INFO - Se realizara la prediccion.
+2026-05-18 05:28:36,348 - INFO - Calculo realizado correctamente!
+2026-05-18 05:28:36,630 - INFO - 21: Resto de departamento, NORTE DE SANTANDER
+2026-05-18 05:28:36,630 - INFO - La fecha mas reciente del ambito esta atrasada con respecto a la fecha actual por 4 dias.
+2026-05-18 05:28:36,630 - INFO - Se realizara la prediccion.
+2026-05-18 05:28:55,254 - INFO - Calculo realizado correctamente!
+2026-05-18 05:28:55,548 - INFO - 22: Resto de departamento, PUTUMAYO
+2026-05-18 05:28:55,551 - INFO - La fecha mas reciente del ambito esta atrasada con respecto a la fecha actual por 4 dias.
+2026-05-18 05:28:55,551 - INFO - Se realizara la prediccion.
+2026-05-18 05:29:13,758 - INFO - Calculo realizado correctamente!
+2026-05-18 05:29:14,038 - INFO - 23: Resto de departamento, QUINDIO
+2026-05-18 05:29:14,041 - INFO - La fecha mas reciente del ambito esta atrasada con respecto a la fecha actual por 4 dias.
+2026-05-18 05:29:14,041 - INFO - Se realizara la prediccion.
+2026-05-18 05:29:32,329 - INFO - Calculo realizado correctamente!
+2026-05-18 05:29:32,609 - INFO - 24: Resto de departamento, RISARALDA
+2026-05-18 05:29:32,611 - INFO - La fecha mas reciente del ambito esta atrasada con respecto a la fecha actual por 4 dias.
+2026-05-18 05:29:32,611 - INFO - Se realizara la prediccion.
+2026-05-18 05:29:50,147 - INFO - Calculo realizado correctamente!
+2026-05-18 05:29:50,431 - INFO - 25: Resto de departamento, SANTANDER
+2026-05-18 05:29:50,448 - INFO - La fecha mas reciente del ambito esta atrasada con respecto a la fecha actual por 4 dias.
+2026-05-18 05:29:50,448 - INFO - Se realizara la prediccion.
+2026-05-18 05:30:08,935 - INFO - Calculo realizado correctamente!
+2026-05-18 05:30:09,215 - INFO - 26: Resto de departamento, SUCRE
+2026-05-18 05:30:09,219 - INFO - La fecha mas reciente del ambito esta atrasada con respecto a la fecha actual por 4 dias.
+2026-05-18 05:30:09,219 - INFO - Se realizara la prediccion.
+2026-05-18 05:30:27,763 - INFO - Calculo realizado correctamente!
+2026-05-18 05:30:28,043 - INFO - 27: Resto de departamento, TOLIMA
+2026-05-18 05:30:28,046 - INFO - La fecha mas reciente del ambito esta atrasada con respecto a la fecha actual por 4 dias.
+2026-05-18 05:30:28,047 - INFO - Se realizara la prediccion.
+2026-05-18 05:30:46,436 - INFO - Calculo realizado correctamente!
+2026-05-18 05:30:46,717 - INFO - 28: Resto de departamento, VALLE DEL CAUCA
+2026-05-18 05:30:46,717 - INFO - La fecha mas reciente del ambito esta atrasada con respecto a la fecha actual por 4 dias.
+2026-05-18 05:30:46,717 - INFO - Se realizara la prediccion.
+2026-05-18 05:31:05,840 - INFO - Calculo realizado correctamente!
+2026-05-18 05:31:06,095 - INFO - 29: Resto de departamento, VAUPÉS
+2026-05-18 05:31:06,100 - INFO - La fecha mas reciente del ambito esta atrasada con respecto a la fecha actual por 11 dias.
+2026-05-18 05:31:06,100 - INFO - Se realizara la prediccion.
+2026-05-18 05:31:23,612 - INFO - Calculo realizado correctamente!
+2026-05-18 05:31:23,879 - INFO - 30: Resto de departamento, VICHADA
+2026-05-18 05:31:23,882 - INFO - La fecha mas reciente del ambito esta atrasada con respecto a la fecha actual por 11 dias.
+2026-05-18 05:31:23,882 - INFO - Se realizara la prediccion.
+2026-05-18 05:31:41,535 - INFO - Calculo realizado correctamente!
+2026-05-18 05:31:42,079 - INFO - 0: Resto de municipio, BELLO
+2026-05-18 05:31:42,082 - INFO - La fecha mas reciente del ambito esta atrasada con respecto a la fecha actual por 4 dias.
+2026-05-18 05:31:42,082 - INFO - Se realizara la prediccion.
+2026-05-18 05:32:00,271 - INFO - Calculo realizado correctamente!
+2026-05-18 05:32:00,544 - INFO - 1: Resto de municipio, BOGOTÁ D.C.
+2026-05-18 05:32:00,547 - INFO - La fecha mas reciente del ambito esta atrasada con respecto a la fecha actual por 4 dias.
+2026-05-18 05:32:00,547 - INFO - Se realizara la prediccion.
+2026-05-18 05:32:11,639 - INFO - Calculo realizado correctamente!
+2026-05-18 05:32:11,927 - INFO - 2: Resto de municipio, BUCARAMANGA
+2026-05-18 05:32:11,930 - INFO - La fecha mas reciente del ambito esta atrasada con respecto a la fecha actual por 4 dias.
+2026-05-18 05:32:11,930 - INFO - Se realizara la prediccion.
+2026-05-18 05:32:29,715 - INFO - Calculo realizado correctamente!
+2026-05-18 05:32:29,963 - INFO - 3: Resto de municipio, IBAGUÉ
+2026-05-18 05:32:29,963 - INFO - df_summary_acotado esta vacio.
+2026-05-18 05:32:30,233 - INFO - 4: Resto de municipio, MONTERÍA
+2026-05-18 05:32:30,248 - INFO - La fecha mas reciente del ambito esta atrasada con respecto a la fecha actual por 4 dias.
+2026-05-18 05:32:30,248 - INFO - Se realizara la prediccion.
+2026-05-18 05:32:48,569 - INFO - Calculo realizado correctamente!
+2026-05-18 05:32:48,846 - INFO - 5: Resto de municipio, SAN JOSÉ DE CÚCUTA
+2026-05-18 05:32:48,849 - INFO - La fecha mas reciente del ambito esta atrasada con respecto a la fecha actual por 137 dias.
+2026-05-18 05:32:48,850 - INFO - No se realizara la prediccion.
+2026-05-18 05:32:49,109 - INFO - 6: Resto de municipio, VILLAVICENCIO
+2026-05-18 05:32:49,112 - INFO - La fecha mas reciente del ambito esta atrasada con respecto a la fecha actual por 4 dias.
+2026-05-18 05:32:49,113 - INFO - Se realizara la prediccion.

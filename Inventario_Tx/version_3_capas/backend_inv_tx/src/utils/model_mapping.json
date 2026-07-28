@@ -1,0 +1,25 @@
+{
+    "model_mappings": [
+        {
+            "file_pattern": "FUSION_INV",
+            "model": "InventarioMaximo",
+            "json_path": "src/utils/REPORTE_HL.json",
+            "sheet_names": [],
+            "extension": ".xlsx"
+        },
+        {
+            "file_pattern": "NE Report_\\d{4}-\\d{2}-\\d{2}_\\d{2}-\\d{2}-\\d{2}_0",
+            "model": "GestorHuawei",
+            "json_path": "src/utils/NE Report_2024-01-19_22-51-09_0.json",
+            "sheet_names": ["MaximoHuawei", "NombreNoIp_Huawei", "IpInvalidas_Huawei", "IpRepetidas_Huawei"],
+            "extension": ".csv"
+        },
+        {
+            "file_pattern": "Inventario-Nokia_Fusion_\\d{8}",
+            "model": "GestorNokia",
+            "json_path": "src/utils/Equipos-NSP_08-03-2023.json",
+            "sheet_names": ["MaximoNokia", "NombreNoIp_Nokia", "IpInvalidas_Nokia", "IpRepetidas_Nokia"],
+            "extension": ".csv"
+        }
+    ]
+}

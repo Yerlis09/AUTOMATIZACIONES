@@ -1,0 +1,12 @@
+db_telegrambot.sqlite
+create_config_file.py
+.env
+
+**/__pycache__/
+/venv
+/.info
+
+datasets/*
+!datasets
+maps/*
+!maps

@@ -1,0 +1,57 @@
+2026-01-22 11:10:03,206;INFO;2026-01-22T16:10:03;INFO;[ENTITY CREATE] status=201 context=entity_id=576086614400@INVCLMETA.co body=None
+2026-01-22 11:10:04,956;INFO;2026-01-22T16:10:04;INFO;[ENTITY CREATE] status=201 context=entity_id=576086614400-tg-0@siptrunk.movistar.co body=None
+2026-01-22 11:10:06,277;INFO;2026-01-22T16:10:06;INFO;[MAVENIR LINES CREATE] status=201 context=usageType=pilot, number=5720006086614400 body=None
+2026-01-22 11:10:07,059;INFO;2026-01-22T16:10:07;INFO;[MAVENIR LINES CREATE] status=201 context=usageType=main, number=576086614400 body=None
+2026-01-22 11:10:07,732;WARNING;[MAVENIR LINES RETRY] intento=1 status=409 context=usageType=wildcard, numberStart=576086614400, numberEnd=576086614429 body={"errors":[]}
+2026-01-22 11:10:11,451;ERROR;2026-01-22T16:10:11;ERROR;[MAVENIR LINES CREATE ERROR] status=404 context=usageType=wildcard, numberStart=576086614400, numberEnd=576086614429 body={'errors': []}
+2026-01-22 11:10:13,310;INFO;2026-01-22T16:10:13;INFO;[ENTITY CREATE] status=201 context=entity_id=576018415088@MQMIA.co body=None
+2026-01-22 11:10:15,100;INFO;2026-01-22T16:10:15;INFO;[ENTITY CREATE] status=201 context=entity_id=576018415088-tg-0@siptrunk.movistar.co body=None
+2026-01-22 11:10:15,886;INFO;2026-01-22T16:10:15;INFO;[MAVENIR LINES CREATE] status=201 context=usageType=pilot, number=5720006018415088 body=None
+2026-01-22 11:10:16,846;INFO;2026-01-22T16:10:16;INFO;[MAVENIR LINES CREATE] status=201 context=usageType=main, number=576018415088 body=None
+2026-01-22 11:10:17,546;ERROR;2026-01-22T16:10:17;ERROR;[MAVENIR LINES CREATE ERROR] status=404 context=usageType=wildcard, numberStart=576018415088, numberEnd=576018415088 body={'errors': []}
+2026-01-22 11:10:19,338;INFO;2026-01-22T16:10:19;INFO;[ENTITY CREATE] status=201 context=entity_id=576017052900@SHILLSCH.co body=None
+2026-01-22 11:10:21,043;INFO;2026-01-22T16:10:21;INFO;[ENTITY CREATE] status=201 context=entity_id=576017052900-tg-0@siptrunk.movistar.co body=None
+2026-01-22 11:10:21,832;INFO;2026-01-22T16:10:21;INFO;[MAVENIR LINES CREATE] status=201 context=usageType=pilot, number=5720006017052900 body=None
+2026-01-22 11:10:22,673;INFO;2026-01-22T16:10:22;INFO;[MAVENIR LINES CREATE] status=201 context=usageType=main, number=576017052900 body=None
+2026-01-22 11:10:23,340;WARNING;[MAVENIR LINES RETRY] intento=1 status=409 context=usageType=wildcard, numberStart=576017052900, numberEnd=576017052900 body={"errors":[]}
+2026-01-22 11:10:27,078;WARNING;[MAVENIR LINES RETRY] intento=2 status=409 context=usageType=wildcard, numberStart=576017052900, numberEnd=576017052900 body={"errors":[]}
+2026-01-22 11:10:30,900;INFO;2026-01-22T16:10:30;INFO;[MAVENIR LINES CREATE] status=201 context=usageType=wildcard, numberStart=576017052900, numberEnd=576017052900 body=None
+2026-01-22 11:10:32,632;INFO;2026-01-22T16:10:32;INFO;[ENTITY CREATE] status=201 context=entity_id=576023930300@INGCAB.co body=None
+2026-01-22 11:10:34,441;INFO;2026-01-22T16:10:34;INFO;[ENTITY CREATE] status=201 context=entity_id=576023930300-tg-0@siptrunk.movistar.co body=None
+2026-01-22 11:10:35,235;INFO;2026-01-22T16:10:35;INFO;[MAVENIR LINES CREATE] status=201 context=usageType=pilot, number=5720006023930300 body=None
+2026-01-22 11:10:36,204;INFO;2026-01-22T16:10:36;INFO;[MAVENIR LINES CREATE] status=201 context=usageType=main, number=576023930300 body=None
+2026-01-22 11:10:36,897;WARNING;[MAVENIR LINES RETRY] intento=1 status=409 context=usageType=wildcard, numberStart=576023930300, numberEnd=576023930300 body={"errors":[]}
+2026-01-22 11:10:40,601;WARNING;[MAVENIR LINES RETRY] intento=2 status=409 context=usageType=wildcard, numberStart=576023930300, numberEnd=576023930300 body={"errors":[]}
+2026-01-22 11:10:44,285;WARNING;[MAVENIR LINES RETRY] intento=3 status=409 context=usageType=wildcard, numberStart=576023930300, numberEnd=576023930300 body={"errors":[]}
+2026-01-22 11:10:47,976;WARNING;[MAVENIR LINES RETRY] intento=4 status=409 context=usageType=wildcard, numberStart=576023930300, numberEnd=576023930300 body={"errors":[]}
+2026-01-22 11:10:51,692;ERROR;2026-01-22T16:10:51;ERROR;[MAVENIR LINES CREATE CONFLICT] status=409 context=usageType=wildcard, numberStart=576023930300, numberEnd=576023930300 body={'errors': []}
+2026-01-22 11:10:53,487;INFO;2026-01-22T16:10:53;INFO;[ENTITY CREATE] status=201 context=entity_id=576053598929@SEKARL.co body=None
+2026-01-22 11:10:55,253;INFO;2026-01-22T16:10:55;INFO;[ENTITY CREATE] status=201 context=entity_id=576053598929-tg-0@siptrunk.movistar.co body=None
+2026-01-22 11:10:56,073;INFO;2026-01-22T16:10:56;INFO;[MAVENIR LINES CREATE] status=201 context=usageType=pilot, number=5720006053598929 body=None
+2026-01-22 11:10:56,920;INFO;2026-01-22T16:10:56;INFO;[MAVENIR LINES CREATE] status=201 context=usageType=main, number=576053598929 body=None
+2026-01-22 11:10:57,687;WARNING;[MAVENIR LINES RETRY] intento=1 status=409 context=usageType=wildcard, numberStart=576053598929, numberEnd=576053598929 body={"errors":[]}
+2026-01-22 11:11:01,469;WARNING;[MAVENIR LINES RETRY] intento=2 status=409 context=usageType=wildcard, numberStart=576053598929, numberEnd=576053598929 body={"errors":[]}
+2026-01-22 11:11:05,212;ERROR;2026-01-22T16:11:05;ERROR;[MAVENIR LINES CREATE ERROR] status=404 context=usageType=wildcard, numberStart=576053598929, numberEnd=576053598929 body={'errors': []}
+2026-01-22 11:11:07,048;INFO;2026-01-22T16:11:07;INFO;[ENTITY CREATE] status=201 context=entity_id=576053322020@CPTOAS.co body=None
+2026-01-22 11:11:08,874;INFO;2026-01-22T16:11:08;INFO;[ENTITY CREATE] status=201 context=entity_id=576053322020-tg-0@siptrunk.movistar.co body=None
+2026-01-22 11:11:15,996;INFO;2026-01-22T16:11:15;INFO;[MAVENIR LINES CREATE] status=201 context=usageType=pilot, number=5720006053322020 body=None
+2026-01-22 11:11:23,274;INFO;2026-01-22T16:11:23;INFO;[MAVENIR LINES CREATE] status=201 context=usageType=main, number=576053322020 body=None
+2026-01-22 11:11:30,041;INFO;2026-01-22T16:11:30;INFO;[MAVENIR LINES CREATE] status=201 context=usageType=wildcard, numberStart=576053322020, numberEnd=576053322020 body=None
+2026-01-22 11:11:37,895;INFO;2026-01-22T16:11:37;INFO;[ENTITY CREATE] status=201 context=entity_id=576015924400@MSHARP.co body=None
+2026-01-22 11:11:39,743;ERROR;2026-01-22T16:11:39;ERROR;[ENTITY CREATE CONFLICT] status=409 context=entity_id=576015924400-tg-0@siptrunk.movistar.co body={'errors': [{'code': 'ENTITY_ALREADY_EXISTS', 'description': 'Entity already exists'}]}
+2026-01-22 11:11:47,014;ERROR;2026-01-22T16:11:47;ERROR;[MAVENIR LINES CREATE CONFLICT] status=409 context=usageType=pilot, number=5720006015924400 body={'errors': [{'code': 'LINE_ALREADY_EXISTS', 'description': 'Line already exists'}]}
+2026-01-22 11:11:53,955;ERROR;2026-01-22T16:11:53;ERROR;[MAVENIR LINES CREATE CONFLICT] status=409 context=usageType=main, number=576015924400 body={'errors': [{'code': 'LINE_ALREADY_EXISTS', 'description': 'Line already exists'}]}
+2026-01-22 11:12:00,291;WARNING;[MAVENIR LINES RETRY] intento=1 status=409 context=usageType=wildcard, numberStart=576015924400, numberEnd=576015924499 body={"errors":[]}
+2026-01-22 11:12:10,231;WARNING;[MAVENIR LINES RETRY] intento=2 status=409 context=usageType=wildcard, numberStart=576015924400, numberEnd=576015924499 body={"errors":[{"code":"LINE_ALREADY_EXISTS","description":"Line already exists"}]}
+2026-01-22 11:12:20,748;WARNING;[MAVENIR LINES RETRY] intento=3 status=409 context=usageType=wildcard, numberStart=576015924400, numberEnd=576015924499 body={"errors":[]}
+2026-01-22 11:12:30,707;WARNING;[MAVENIR LINES RETRY] intento=4 status=409 context=usageType=wildcard, numberStart=576015924400, numberEnd=576015924499 body={"errors":[]}
+2026-01-22 11:12:40,586;ERROR;2026-01-22T16:12:40;ERROR;[MAVENIR LINES CREATE CONFLICT] status=409 context=usageType=wildcard, numberStart=576015924400, numberEnd=576015924499 body={'errors': [{'code': 'LINE_ALREADY_EXISTS', 'description': 'Line already exists'}]}
+2026-01-22 11:12:48,817;INFO;2026-01-22T16:12:48;INFO;[ENTITY CREATE] status=201 context=entity_id=576076200700@UIS.co body=None
+2026-01-22 11:12:57,092;INFO;2026-01-22T16:12:57;INFO;[ENTITY CREATE] status=201 context=entity_id=576076200700-tg-0@siptrunk.movistar.co body=None
+2026-01-22 11:13:04,508;INFO;2026-01-22T16:13:04;INFO;[MAVENIR LINES CREATE] status=201 context=usageType=pilot, number=5720006076200700 body=None
+2026-01-22 11:13:11,636;INFO;2026-01-22T16:13:11;INFO;[MAVENIR LINES CREATE] status=201 context=usageType=main, number=576076200700 body=None
+2026-01-22 11:13:18,839;WARNING;[MAVENIR LINES RETRY] intento=1 status=409 context=usageType=wildcard, numberStart=576076200700, numberEnd=576076200700 body={"errors":[]}
+2026-01-22 11:13:29,307;WARNING;[MAVENIR LINES RETRY] intento=2 status=409 context=usageType=wildcard, numberStart=576076200700, numberEnd=576076200700 body={"errors":[]}
+2026-01-22 11:13:40,258;WARNING;[MAVENIR LINES RETRY] intento=3 status=409 context=usageType=wildcard, numberStart=576076200700, numberEnd=576076200700 body={"errors":[]}
+2026-01-22 11:13:51,097;WARNING;[MAVENIR LINES RETRY] intento=4 status=409 context=usageType=wildcard, numberStart=576076200700, numberEnd=576076200700 body={"errors":[]}
+2026-01-22 11:14:02,358;ERROR;2026-01-22T16:14:02;ERROR;[MAVENIR LINES CREATE CONFLICT] status=409 context=usageType=wildcard, numberStart=576076200700, numberEnd=576076200700 body={'errors': []}

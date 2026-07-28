@@ -1,0 +1,26 @@
+<soap:Envelope xmlns:soap="http://schemas.xmlsoap.org/soap/envelope/">
+    <soap:Body>
+        <ns2:getUserComplaintHandlingSummaryAnalystFromSEQResponse xmlns:ns2="http://com.assistance.cem.huawei.com/">
+            <return>&lt;?xml version="1.0" encoding="UTF-8" ?&gt;
+&lt;Record&gt;
+&lt;result code= "0" message="success"&gt;&lt;/result&gt;
+&lt;data&gt;
+&lt;periodTime&gt;Time Period:2025-05-15 00:00:00~2025-05-15 23:59:00&lt;/periodTime&gt;
+&lt;chart category="Summary Analyst" name="Failure Analysis"&gt;
+    &lt;dataset&gt;
+            &lt;data Lasthappentime ="2025-05-15 21:58:19" FaultTimes="3" Causedescription="1000 Transaction Timeout" IMSI="73212366684****" Transaction="DNS_Other" Firsthappentime="2025-05-15 08:21:33" Failsceneid="-1,50,1000,1,0" Accesstype="3G" /&gt;
+            &lt;data Lasthappentime ="2025-05-15 21:57:29" FaultTimes="13" Causedescription="3 No Such Name" IMSI="73212366684****" Transaction="DNS_Other" Firsthappentime="2025-05-15 06:56:56" Failsceneid="-1,50,3,1,0" Accesstype="3G" /&gt;
+            &lt;data Lasthappentime ="2025-05-15 08:58:37" FaultTimes="1" Causedescription="10401 Reserved" IMSI="73212366684****" Transaction="HTTP_Other" Firsthappentime="2025-05-15 08:58:37" Failsceneid="-1,2,10401,1,0" Accesstype="3G" /&gt;
+    &lt;/dataset&gt;
+&lt;/chart&gt;
+&lt;chart category="Fault Description" name="Service Cause Suggestion"&gt;
+        &lt;cause FaultReason="1000 Transaction Timeout" FaultTimes="3"/&gt;
+        &lt;suggestions&gt;
+            &lt;data SceneDescription="" Suggestion="--"/&gt;
+        &lt;/suggestions&gt;
+&lt;/chart&gt;
+&lt;/data&gt;
+&lt;/Record&gt;</return>
+        </ns2:getUserComplaintHandlingSummaryAnalystFromSEQResponse>
+    </soap:Body>
+</soap:Envelope>

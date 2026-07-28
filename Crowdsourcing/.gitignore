@@ -1,0 +1,10 @@
+test.py
+database_bk.py
+utils/encrypt_credentials.py
+
+**/__pycache__/
+/venv
+/.info
+
+datasets/*
+!datasets

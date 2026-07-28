@@ -1,0 +1,41 @@
+apiVersion: networking.k8s.io/v1
+kind: Ingress
+metadata:
+  name: ingress-micro-login-aura
+  namespace: ingress-transversal
+  annotations:
+    kubernetes.io/ingress.class: nginx
+    nginx.ingress.kubernetes.io/proxy-body-size: "0"
+    nginx.ingress.kubernetes.io/rewrite-target: /$2
+    nginx.ingress.kubernetes.io/use-regex: 'true'
+spec:
+
+  tls:
+    - hosts:
+        - aura-test.telefonicawebsites.co
+      secretName: ingress-tls-csi
+  rules:
+    - host: aura-test.telefonicawebsites.co
+      http:
+        paths:
+          - path: /(/|$)(.*)
+            pathType: ImplementationSpecific
+            backend:
+              service:
+                name: micro-login-aura
+                port:
+                  number: 8080
+
+---
+apiVersion: v1
+kind: Service
+metadata:
+  name: micro-login-aura
+  namespace: ingress-transversal
+spec:
+  ports:
+    - protocol: TCP
+      port: 8080
+  type: ExternalName
+  sessionAffinity: None
+  externalName: micro-login-aura.svc.cluster.local

@@ -1,0 +1,92 @@
+2026-05-30 03:30:04,196 - INFO - ===== MEDUX X PIPELINE STARTED =====
+2026-05-30 03:30:04,196 - INFO - ===== aiops_redes =====
+2026-05-30 03:30:04,196 - INFO - ===== T3mp26** =====
+2026-05-30 03:30:04,243 - INFO - [FECHAS] Días a procesar: 23
+2026-05-30 03:30:04,243 - INFO - [PROCESO] Fecha 2026-05-07
+2026-05-30 03:30:49,166 - CRITICAL - Fatal error in MEDUX X pipeline
+Traceback (most recent call last):
+  File "F:\Crowdsourcing\.venv\lib\site-packages\sqlalchemy\engine\base.py", line 145, in __init__
+    self._dbapi_connection = engine.raw_connection()
+  File "F:\Crowdsourcing\.venv\lib\site-packages\sqlalchemy\engine\base.py", line 3288, in raw_connection
+    return self.pool.connect()
+  File "F:\Crowdsourcing\.venv\lib\site-packages\sqlalchemy\pool\base.py", line 452, in connect
+    return _ConnectionFairy._checkout(self)
+  File "F:\Crowdsourcing\.venv\lib\site-packages\sqlalchemy\pool\base.py", line 1267, in _checkout
+    fairy = _ConnectionRecord.checkout(pool)
+  File "F:\Crowdsourcing\.venv\lib\site-packages\sqlalchemy\pool\base.py", line 716, in checkout
+    rec = pool._do_get()
+  File "F:\Crowdsourcing\.venv\lib\site-packages\sqlalchemy\pool\impl.py", line 169, in _do_get
+    with util.safe_reraise():
+  File "F:\Crowdsourcing\.venv\lib\site-packages\sqlalchemy\util\langhelpers.py", line 147, in __exit__
+    raise exc_value.with_traceback(exc_tb)
+  File "F:\Crowdsourcing\.venv\lib\site-packages\sqlalchemy\pool\impl.py", line 167, in _do_get
+    return self._create_connection()
+  File "F:\Crowdsourcing\.venv\lib\site-packages\sqlalchemy\pool\base.py", line 393, in _create_connection
+    return _ConnectionRecord(self)
+  File "F:\Crowdsourcing\.venv\lib\site-packages\sqlalchemy\pool\base.py", line 678, in __init__
+    self.__connect()
+  File "F:\Crowdsourcing\.venv\lib\site-packages\sqlalchemy\pool\base.py", line 902, in __connect
+    with util.safe_reraise():
+  File "F:\Crowdsourcing\.venv\lib\site-packages\sqlalchemy\util\langhelpers.py", line 147, in __exit__
+    raise exc_value.with_traceback(exc_tb)
+  File "F:\Crowdsourcing\.venv\lib\site-packages\sqlalchemy\pool\base.py", line 898, in __connect
+    self.dbapi_connection = connection = pool._invoke_creator(self)
+  File "F:\Crowdsourcing\.venv\lib\site-packages\sqlalchemy\engine\create.py", line 637, in connect
+    return dialect.connect(*cargs, **cparams)
+  File "F:\Crowdsourcing\.venv\lib\site-packages\sqlalchemy\engine\default.py", line 615, in connect
+    return self.loaded_dbapi.connect(*cargs, **cparams)
+  File "F:\Crowdsourcing\.venv\lib\site-packages\psycopg2\__init__.py", line 122, in connect
+    conn = _connect(dsn, connection_factory=connection_factory, **kwasync)
+psycopg2.OperationalError: connection to server at "10.86.117.173", port 5432 failed: server does not support SSL, but SSL was required
+
+
+The above exception was the direct cause of the following exception:
+
+Traceback (most recent call last):
+  File "F:\Crowdsourcing\medux_x_to_db.py", line 253, in <module>
+    with engine.begin() as conn:
+  File "C:\Python\lib\contextlib.py", line 135, in __enter__
+    return next(self.gen)
+  File "F:\Crowdsourcing\.venv\lib\site-packages\sqlalchemy\engine\base.py", line 3228, in begin
+    with self.connect() as conn:
+  File "F:\Crowdsourcing\.venv\lib\site-packages\sqlalchemy\engine\base.py", line 3264, in connect
+    return self._connection_cls(self)
+  File "F:\Crowdsourcing\.venv\lib\site-packages\sqlalchemy\engine\base.py", line 147, in __init__
+    Connection._handle_dbapi_exception_noconnection(
+  File "F:\Crowdsourcing\.venv\lib\site-packages\sqlalchemy\engine\base.py", line 2426, in _handle_dbapi_exception_noconnection
+    raise sqlalchemy_exception.with_traceback(exc_info[2]) from e
+  File "F:\Crowdsourcing\.venv\lib\site-packages\sqlalchemy\engine\base.py", line 145, in __init__
+    self._dbapi_connection = engine.raw_connection()
+  File "F:\Crowdsourcing\.venv\lib\site-packages\sqlalchemy\engine\base.py", line 3288, in raw_connection
+    return self.pool.connect()
+  File "F:\Crowdsourcing\.venv\lib\site-packages\sqlalchemy\pool\base.py", line 452, in connect
+    return _ConnectionFairy._checkout(self)
+  File "F:\Crowdsourcing\.venv\lib\site-packages\sqlalchemy\pool\base.py", line 1267, in _checkout
+    fairy = _ConnectionRecord.checkout(pool)
+  File "F:\Crowdsourcing\.venv\lib\site-packages\sqlalchemy\pool\base.py", line 716, in checkout
+    rec = pool._do_get()
+  File "F:\Crowdsourcing\.venv\lib\site-packages\sqlalchemy\pool\impl.py", line 169, in _do_get
+    with util.safe_reraise():
+  File "F:\Crowdsourcing\.venv\lib\site-packages\sqlalchemy\util\langhelpers.py", line 147, in __exit__
+    raise exc_value.with_traceback(exc_tb)
+  File "F:\Crowdsourcing\.venv\lib\site-packages\sqlalchemy\pool\impl.py", line 167, in _do_get
+    return self._create_connection()
+  File "F:\Crowdsourcing\.venv\lib\site-packages\sqlalchemy\pool\base.py", line 393, in _create_connection
+    return _ConnectionRecord(self)
+  File "F:\Crowdsourcing\.venv\lib\site-packages\sqlalchemy\pool\base.py", line 678, in __init__
+    self.__connect()
+  File "F:\Crowdsourcing\.venv\lib\site-packages\sqlalchemy\pool\base.py", line 902, in __connect
+    with util.safe_reraise():
+  File "F:\Crowdsourcing\.venv\lib\site-packages\sqlalchemy\util\langhelpers.py", line 147, in __exit__
+    raise exc_value.with_traceback(exc_tb)
+  File "F:\Crowdsourcing\.venv\lib\site-packages\sqlalchemy\pool\base.py", line 898, in __connect
+    self.dbapi_connection = connection = pool._invoke_creator(self)
+  File "F:\Crowdsourcing\.venv\lib\site-packages\sqlalchemy\engine\create.py", line 637, in connect
+    return dialect.connect(*cargs, **cparams)
+  File "F:\Crowdsourcing\.venv\lib\site-packages\sqlalchemy\engine\default.py", line 615, in connect
+    return self.loaded_dbapi.connect(*cargs, **cparams)
+  File "F:\Crowdsourcing\.venv\lib\site-packages\psycopg2\__init__.py", line 122, in connect
+    conn = _connect(dsn, connection_factory=connection_factory, **kwasync)
+sqlalchemy.exc.OperationalError: (psycopg2.OperationalError) connection to server at "10.86.117.173", port 5432 failed: server does not support SSL, but SSL was required
+
+(Background on this error at: https://sqlalche.me/e/20/e3q8)

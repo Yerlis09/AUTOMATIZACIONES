@@ -1,0 +1,15 @@
+[
+    {
+        "Semana": 18.0,
+        "Celda": "MLL_TPAS_540094_005",
+        "Servidora": "Datos",
+        "Users RRC Conn (Avg)": 110.6,
+        "Tph Cell DL (Mbps)": 13.9,
+        "PRB DL Avail": 50.0,
+        "PRB DL Used": 49.6,
+        "CQI": 9.0,
+        "Banda-BW": "850_10",
+        "AC-BT": true,
+        "BC-BT": false
+    }
+]

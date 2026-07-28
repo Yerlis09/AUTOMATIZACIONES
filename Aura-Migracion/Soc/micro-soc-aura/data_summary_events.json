@@ -1,0 +1,32 @@
+[
+    {
+        "Lasthappentime": "2025-05-15 21:58:19",
+        "FaultTimes": "3",
+        "Causedescription": "1000 Transaction Timeout",
+        "IMSI": "73212366684****",
+        "Transaction": "DNS_Other",
+        "Firsthappentime": "2025-05-15 08:21:33",
+        "Failsceneid": "-1,50,1000,1,0",
+        "Accesstype": "3G"
+    },
+    {
+        "Lasthappentime": "2025-05-15 21:57:29",
+        "FaultTimes": "13",
+        "Causedescription": "3 No Such Name",
+        "IMSI": "73212366684****",
+        "Transaction": "DNS_Other",
+        "Firsthappentime": "2025-05-15 06:56:56",
+        "Failsceneid": "-1,50,3,1,0",
+        "Accesstype": "3G"
+    },
+    {
+        "Lasthappentime": "2025-05-15 08:58:37",
+        "FaultTimes": "1",
+        "Causedescription": "10401 Reserved",
+        "IMSI": "73212366684****",
+        "Transaction": "HTTP_Other",
+        "Firsthappentime": "2025-05-15 08:58:37",
+        "Failsceneid": "-1,2,10401,1,0",
+        "Accesstype": "3G"
+    }
+]

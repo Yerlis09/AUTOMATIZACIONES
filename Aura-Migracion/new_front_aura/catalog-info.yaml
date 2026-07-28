@@ -1,0 +1,53 @@
+apiVersion: backstage.io/v1alpha1
+kind: API
+metadata:
+  name: aura-front-end
+  description: aura-front-end
+  annotations:
+    backstage.io/techdocs-ref: dir:.
+  links:
+    - url: https://dev.azure.com/CelulaSoporteCasaCliente/Transversales/_git/aura-front-end?ref=test
+      title: aura-front-end
+  tags:
+    - segmento-convergente
+    - producto-movil
+    - dom-funcional-aprovisionamiento
+    - integration-sin-reuso
+    - lenguaje-typescript
+spec:
+  type: openapi
+  owner: CelulaSoporteCasaCliente
+  lifecycle: production
+  system: system:default/on-premise
+  definition:
+    $text: /docs/openapi.yaml
+---
+apiVersion: backstage.io/v1alpha1
+kind: Component
+metadata:
+  name: aura-front-end
+  description: aura-front-end
+  annotations:
+    backstage.io/techdocs-ref: dir:.
+  links:
+    - url: https://dev.azure.com/CelulaSoporteCasaCliente/Transversales/_git/aura-front-end?ref=test
+      title: aura-front-end
+  tags:
+    - segmento:convergente
+    - producto:movil
+    - dom-funcional:aprovisionamiento
+    - integration:sin-reuso
+    - lenguaje:typescript
+spec:
+  type: service
+  owner: CelulaSoporteCasaCliente
+  lifecycle: production
+  system: system:default/on-premise
+  dependsOn:
+    - component:default/authentication-resource-management
+  providesApis:
+    - aura-front-end
+  apiConsumedBy:
+    - component:default/authentication-resource-management
+  consumesApis:
+    - component:default/authentication-resource-management

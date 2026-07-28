@@ -1,0 +1,422 @@
+{
+	"info": {
+		"_postman_id": "9633d0f8-1dc6-47a6-860c-d5a37893fb28",
+		"name": "MicroServicio-Aura-Migrado",
+		"schema": "https://schema.getpostman.com/json/collection/v2.1.0/collection.json",
+		"_exporter_id": "9445040"
+	},
+	"item": [
+		{
+			"name": "Get Soc Scenario Details",
+			"request": {
+				"method": "POST",
+				"header": [],
+				"body": {
+					"mode": "raw",
+					"raw": "{\r\n    \"msisdn\": \"3173720709\",\r\n    \"complaint_scene\": \"1\"\r\n}",
+					"options": {
+						"raw": {
+							"language": "json"
+						}
+					}
+				},
+				"url": {
+					"raw": "{{url}}api/soc/details/",
+					"host": [
+						"{{url}}api"
+					],
+					"path": [
+						"soc",
+						"details",
+						""
+					]
+				}
+			},
+			"response": [
+				{
+					"name": "200 Ok",
+					"originalRequest": {
+						"method": "POST",
+						"header": [],
+						"body": {
+							"mode": "raw",
+							"raw": "{\r\n    \"msisdn\": \"3173720709\",\r\n    \"complaint_scene\": \"1\"\r\n}",
+							"options": {
+								"raw": {
+									"language": "json"
+								}
+							}
+						},
+						"url": {
+							"raw": "{{url}}api/soc/details/",
+							"host": [
+								"{{url}}api"
+							],
+							"path": [
+								"soc",
+								"details",
+								""
+							]
+						}
+					},
+					"status": "OK",
+					"code": 200,
+					"_postman_previewlanguage": "json",
+					"header": [
+						{
+							"key": "Date",
+							"value": "Tue, 20 May 2025 11:23:01 GMT"
+						},
+						{
+							"key": "Server",
+							"value": "WSGIServer/0.2 CPython/3.13.3"
+						},
+						{
+							"key": "Content-Type",
+							"value": "application/json"
+						},
+						{
+							"key": "Vary",
+							"value": "Accept, origin"
+						},
+						{
+							"key": "Allow",
+							"value": "POST, OPTIONS"
+						},
+						{
+							"key": "X-Frame-Options",
+							"value": "DENY"
+						},
+						{
+							"key": "Content-Length",
+							"value": "2592"
+						},
+						{
+							"key": "X-Content-Type-Options",
+							"value": "nosniff"
+						},
+						{
+							"key": "Referrer-Policy",
+							"value": "same-origin"
+						},
+						{
+							"key": "Cross-Origin-Opener-Policy",
+							"value": "same-origin"
+						}
+					],
+					"cookie": [],
+					"body": "[\n    {\n        \"MNC\": \"123\",\n        \"Roamingstatus\": \"No Roaming\",\n        \"Devicemodel\": \"IPHONE 15 PRO MAX(A3106)\",\n        \"Devicebrand\": \"APPLE\",\n        \"CauseDescription\": \"--\",\n        \"Roamingoperator\": \"--\",\n        \"IMSI\": \"73212362702****\",\n        \"Begintime\": \"2025-05-15 17:03:29\",\n        \"Roamingdirection\": \"--\",\n        \"Cell\": \"732123A8B7633\",\n        \"Status\": \"Success\",\n        \"Failsceneid\": \"105,1,255,255,14\",\n        \"PeerNumber\": \"316651****\",\n        \"CI\": \"A8B7633\",\n        \"Deviceswversion\": \"08\",\n        \"IMEI\": \"35610350260****\",\n        \"MCC\": \"732\",\n        \"CallDuration\": \"0\",\n        \"SAI_CGI_ECGI_DEC\": \"--\",\n        \"DeviceOS\": \"iOS\",\n        \"LAC\": \"2203\",\n        \"Accesstype\": \"4G\",\n        \"Endtime\": \"2025-05-15 17:03:40\",\n        \"Transaction\": \"volte moc\",\n        \"Cellname\": \"--\",\n        \"statusforsrv\": \"0\",\n        \"Roamingcountry\": \"--\",\n        \"Apn\": \"--\"\n    },\n    {\n        \"MNC\": \"--\",\n        \"Roamingstatus\": \"No Roaming\",\n        \"Devicemodel\": \"IPHONE 15 PRO MAX(A3106)\",\n        \"Devicebrand\": \"APPLE\",\n        \"CauseDescription\": \"--\",\n        \"Roamingoperator\": \"--\",\n        \"IMSI\": \"73212362702****\",\n        \"Begintime\": \"2025-05-15 14:51:16\",\n        \"Roamingdirection\": \"--\",\n        \"Cell\": \"732123A8B7633\",\n        \"Status\": \"Success\",\n        \"Failsceneid\": \"105,200,255,255,14\",\n        \"PeerNumber\": \"317404****\",\n        \"CI\": \"A8B7633\",\n        \"Deviceswversion\": \"08\",\n        \"IMEI\": \"35610350260****\",\n        \"MCC\": \"--\",\n        \"CallDuration\": \"406000\",\n        \"SAI_CGI_ECGI_DEC\": \"--\",\n        \"DeviceOS\": \"iOS\",\n        \"LAC\": \"2203\",\n        \"Accesstype\": \"4G\",\n        \"Endtime\": \"2025-05-15 14:58:09\",\n        \"Transaction\": \"volte moc\",\n        \"Cellname\": \"--\",\n        \"statusforsrv\": \"0\",\n        \"Roamingcountry\": \"--\",\n        \"Apn\": \"--\"\n    },\n    {\n        \"MNC\": \"--\",\n        \"Roamingstatus\": \"No Roaming\",\n        \"Devicemodel\": \"IPHONE 15 PRO MAX(A3106)\",\n        \"Devicebrand\": \"APPLE\",\n        \"CauseDescription\": \"--\",\n        \"Roamingoperator\": \"--\",\n        \"IMSI\": \"73212362702****\",\n        \"Begintime\": \"2025-05-15 14:30:36\",\n        \"Roamingdirection\": \"--\",\n        \"Cell\": \"732123509166C\",\n        \"Status\": \"Success\",\n        \"Failsceneid\": \"105,2,255,255,14\",\n        \"PeerNumber\": \"318244****\",\n        \"CI\": \"509166C\",\n        \"Deviceswversion\": \"08\",\n        \"IMEI\": \"35610350260****\",\n        \"MCC\": \"--\",\n        \"CallDuration\": \"1199000\",\n        \"SAI_CGI_ECGI_DEC\": \"732-123-330006-108\",\n        \"DeviceOS\": \"iOS\",\n        \"LAC\": \"2203\",\n        \"Accesstype\": \"4G\",\n        \"Endtime\": \"2025-05-15 14:34:16\",\n        \"Transaction\": \"volte moc\",\n        \"Cellname\": \"L_PER-330006_108\",\n        \"statusforsrv\": \"0\",\n        \"Roamingcountry\": \"--\",\n        \"Apn\": \"--\"\n    },\n    {\n        \"MNC\": \"--\",\n        \"Roamingstatus\": \"No Roaming\",\n        \"Devicemodel\": \"IPHONE 15 PRO MAX(A3106)\",\n        \"Devicebrand\": \"APPLE\",\n        \"CauseDescription\": \"--\",\n        \"Roamingoperator\": \"--\",\n        \"IMSI\": \"73212362702****\",\n        \"Begintime\": \"2025-05-15 14:24:09\",\n        \"Roamingdirection\": \"--\",\n        \"Cell\": \"732123509166C\",\n        \"Status\": \"Success\",\n        \"Failsceneid\": \"105,200,255,255,14\",\n        \"PeerNumber\": \"318306****\",\n        \"CI\": \"509166C\",\n        \"Deviceswversion\": \"08\",\n        \"IMEI\": \"35610350260****\",\n        \"MCC\": \"--\",\n        \"CallDuration\": \"1200000\",\n        \"SAI_CGI_ECGI_DEC\": \"732-123-330006-108\",\n        \"DeviceOS\": \"iOS\",\n        \"LAC\": \"2203\",\n        \"Accesstype\": \"4G\",\n        \"Endtime\": \"2025-05-15 14:27:09\",\n        \"Transaction\": \"volte moc\",\n        \"Cellname\": \"L_PER-330006_108\",\n        \"statusforsrv\": \"0\",\n        \"Roamingcountry\": \"--\",\n        \"Apn\": \"--\"\n    }\n]"
+				}
+			]
+		},
+		{
+			"name": "Get Soc Cells",
+			"request": {
+				"method": "POST",
+				"header": [],
+				"body": {
+					"mode": "raw",
+					"raw": "{\r\n    \"msisdn\": \"3173720709\",\r\n    \"complaint_scene\": \"1\"\r\n}",
+					"options": {
+						"raw": {
+							"language": "json"
+						}
+					}
+				},
+				"url": {
+					"raw": "{{url}}api/soc/details/",
+					"host": [
+						"{{url}}api"
+					],
+					"path": [
+						"soc",
+						"details",
+						""
+					]
+				}
+			},
+			"response": [
+				{
+					"name": "200 Ok",
+					"originalRequest": {
+						"method": "POST",
+						"header": [],
+						"body": {
+							"mode": "raw",
+							"raw": "{\r\n    \"msisdn\": \"3173720709\",\r\n    \"complaint_scene\": \"1\"\r\n}",
+							"options": {
+								"raw": {
+									"language": "json"
+								}
+							}
+						},
+						"url": {
+							"raw": "{{url}}api/soc/cells/",
+							"host": [
+								"{{url}}api"
+							],
+							"path": [
+								"soc",
+								"cells",
+								""
+							]
+						}
+					},
+					"status": "OK",
+					"code": 200,
+					"_postman_previewlanguage": "json",
+					"header": [
+						{
+							"key": "Date",
+							"value": "Tue, 27 May 2025 12:53:02 GMT"
+						},
+						{
+							"key": "Server",
+							"value": "WSGIServer/0.2 CPython/3.13.3"
+						},
+						{
+							"key": "Content-Type",
+							"value": "application/json"
+						},
+						{
+							"key": "Vary",
+							"value": "Accept, origin"
+						},
+						{
+							"key": "Allow",
+							"value": "POST, OPTIONS"
+						},
+						{
+							"key": "X-Frame-Options",
+							"value": "DENY"
+						},
+						{
+							"key": "Content-Length",
+							"value": "272"
+						},
+						{
+							"key": "X-Content-Type-Options",
+							"value": "nosniff"
+						},
+						{
+							"key": "Referrer-Policy",
+							"value": "same-origin"
+						},
+						{
+							"key": "Cross-Origin-Opener-Policy",
+							"value": "same-origin"
+						}
+					],
+					"cookie": [],
+					"body": "[\n    {\n        \"cell_id\": 176911923,\n        \"CINUM\": \"L_PER-330051_051\",\n        \"Cellname\": \"L_PER-330051_051 - PER_GALICIA\",\n        \"Accesstype\": \"4G\",\n        \"Cantidad\": 2,\n        \"Total\": 4\n    },\n    {\n        \"cell_id\": 84481644,\n        \"CINUM\": \"L_PER-330006_108\",\n        \"Cellname\": \"L_PER-330006_108 - GALICIA PEREIRA\",\n        \"Accesstype\": \"4G\",\n        \"Cantidad\": 2,\n        \"Total\": 4\n    }\n]"
+				}
+			]
+		},
+		{
+			"name": "Get Soc Scenario Summary",
+			"request": {
+				"method": "POST",
+				"header": [],
+				"body": {
+					"mode": "raw",
+					"raw": "{\r\n    \"msisdn\": \"3173720709\",\r\n    \"complaint_scene\": \"1\"\r\n}",
+					"options": {
+						"raw": {
+							"language": "json"
+						}
+					}
+				},
+				"url": {
+					"raw": "{{url}}api/soc/summary/",
+					"host": [
+						"{{url}}api"
+					],
+					"path": [
+						"soc",
+						"summary",
+						""
+					]
+				}
+			},
+			"response": [
+				{
+					"name": "200 Ok",
+					"originalRequest": {
+						"method": "POST",
+						"header": [],
+						"body": {
+							"mode": "raw",
+							"raw": "{\r\n    \"msisdn\": \"3173720709\",\r\n    \"complaint_scene\": \"1\"\r\n}",
+							"options": {
+								"raw": {
+									"language": "json"
+								}
+							}
+						},
+						"url": {
+							"raw": "{{url}}api/soc/summary/",
+							"host": [
+								"{{url}}api"
+							],
+							"path": [
+								"soc",
+								"summary",
+								""
+							]
+						}
+					},
+					"status": "OK",
+					"code": 200,
+					"_postman_previewlanguage": "json",
+					"header": [
+						{
+							"key": "Date",
+							"value": "Tue, 20 May 2025 11:33:16 GMT"
+						},
+						{
+							"key": "Server",
+							"value": "WSGIServer/0.2 CPython/3.13.3"
+						},
+						{
+							"key": "Content-Type",
+							"value": "application/json"
+						},
+						{
+							"key": "Vary",
+							"value": "Accept, origin"
+						},
+						{
+							"key": "Allow",
+							"value": "POST, OPTIONS"
+						},
+						{
+							"key": "X-Frame-Options",
+							"value": "DENY"
+						},
+						{
+							"key": "Content-Length",
+							"value": "712"
+						},
+						{
+							"key": "X-Content-Type-Options",
+							"value": "nosniff"
+						},
+						{
+							"key": "Referrer-Policy",
+							"value": "same-origin"
+						},
+						{
+							"key": "Cross-Origin-Opener-Policy",
+							"value": "same-origin"
+						}
+					],
+					"cookie": [],
+					"body": "[\n    {\n        \"Lasthappentime\": \"2025-05-15 21:58:19\",\n        \"FaultTimes\": \"3\",\n        \"Causedescription\": \"1000 Transaction Timeout\",\n        \"IMSI\": \"73212366684****\",\n        \"Transaction\": \"DNS_Other\",\n        \"Firsthappentime\": \"2025-05-15 08:21:33\",\n        \"Failsceneid\": \"-1,50,1000,1,0\",\n        \"Accesstype\": \"3G\"\n    },\n    {\n        \"Lasthappentime\": \"2025-05-15 21:57:29\",\n        \"FaultTimes\": \"13\",\n        \"Causedescription\": \"3 No Such Name\",\n        \"IMSI\": \"73212366684****\",\n        \"Transaction\": \"DNS_Other\",\n        \"Firsthappentime\": \"2025-05-15 06:56:56\",\n        \"Failsceneid\": \"-1,50,3,1,0\",\n        \"Accesstype\": \"3G\"\n    },\n    {\n        \"Lasthappentime\": \"2025-05-15 08:58:37\",\n        \"FaultTimes\": \"1\",\n        \"Causedescription\": \"10401 Reserved\",\n        \"IMSI\": \"73212366684****\",\n        \"Transaction\": \"HTTP_Other\",\n        \"Firsthappentime\": \"2025-05-15 08:58:37\",\n        \"Failsceneid\": \"-1,2,10401,1,0\",\n        \"Accesstype\": \"3G\"\n    }\n]"
+				}
+			]
+		},
+		{
+			"name": "Get Soc Scenario Device Events",
+			"request": {
+				"method": "POST",
+				"header": [],
+				"body": {
+					"mode": "raw",
+					"raw": "{\r\n    \"msisdn\": \"3173720709\",\r\n    \"complaint_scene\": \"1\"\r\n}",
+					"options": {
+						"raw": {
+							"language": "json"
+						}
+					}
+				},
+				"url": {
+					"raw": "{{url}}api/soc/device_events/",
+					"host": [
+						"{{url}}api"
+					],
+					"path": [
+						"soc",
+						"device_events",
+						""
+					]
+				}
+			},
+			"response": [
+				{
+					"name": "200 Ok",
+					"originalRequest": {
+						"method": "POST",
+						"header": [],
+						"body": {
+							"mode": "raw",
+							"raw": "{\r\n    \"msisdn\": \"3173720709\",\r\n    \"complaint_scene\": \"1\"\r\n}",
+							"options": {
+								"raw": {
+									"language": "json"
+								}
+							}
+						},
+						"url": {
+							"raw": "{{url}}api/soc/device_events/",
+							"host": [
+								"{{url}}api"
+							],
+							"path": [
+								"soc",
+								"device_events",
+								""
+							]
+						}
+					},
+					"status": "OK",
+					"code": 200,
+					"_postman_previewlanguage": "json",
+					"header": [
+						{
+							"key": "Date",
+							"value": "Tue, 20 May 2025 11:33:12 GMT"
+						},
+						{
+							"key": "Server",
+							"value": "WSGIServer/0.2 CPython/3.13.3"
+						},
+						{
+							"key": "Content-Type",
+							"value": "application/json"
+						},
+						{
+							"key": "Vary",
+							"value": "Accept, origin"
+						},
+						{
+							"key": "Allow",
+							"value": "POST, OPTIONS"
+						},
+						{
+							"key": "X-Frame-Options",
+							"value": "DENY"
+						},
+						{
+							"key": "Content-Length",
+							"value": "742"
+						},
+						{
+							"key": "X-Content-Type-Options",
+							"value": "nosniff"
+						},
+						{
+							"key": "Referrer-Policy",
+							"value": "same-origin"
+						},
+						{
+							"key": "Cross-Origin-Opener-Policy",
+							"value": "same-origin"
+						}
+					],
+					"cookie": [],
+					"body": "[\n    [\n        {\n            \"MSISDN\": \"316495****\",\n            \"IMSI\": \"73212366684****\",\n            \"Roaming\": \"Local\",\n            \"IMEI\": \"35025739181****\",\n            \"DeviceModel\": \"SM-A325M(GALAXY A32)\",\n            \"DeviceBrand\": \"SAMSUNG\",\n            \"DeviceOS\": \"Android\",\n            \"DeviceMode\": \"2G/3G/LTE\",\n            \"VoLTE\": \"Support\",\n            \"DeviceReplaceTime\": \"--\",\n            \"DeviceReplace\": \"--\",\n            \"OSChangeTime\": \"--\",\n            \"OSChange\": \"--\",\n            \"Type\": \"--\",\n            \"Customer Grade\": \"--\",\n            \"Prepaid\": \"--\",\n            \"PRIMARY OFFERING\": \"--\",\n            \"CEI\": \"--\"\n        }\n    ],\n    [\n        {\n            \"Counter\": \"Data User Success\",\n            \"Value\": \"9\",\n            \"unit\": \"times\"\n        },\n        {\n            \"Counter\": \"Data User Failures\",\n            \"Value\": \"0\",\n            \"unit\": \"times\"\n        },\n        {\n            \"Counter\": \"Data Signaling Success\",\n            \"Value\": \"0\",\n            \"unit\": \"times\"\n        },\n        {\n            \"Counter\": \"Data Signaling Failures\",\n            \"Value\": \"0\",\n            \"unit\": \"times\"\n        },\n        {\n            \"Counter\": \"MMS Success\",\n            \"Value\": \"0\",\n            \"unit\": \"times\"\n        },\n        {\n            \"Counter\": \"MMS Failure\",\n            \"Value\": \"0\",\n            \"unit\": \"times\"\n        }\n    ]\n]"
+				}
+			]
+		}
+	]
+}

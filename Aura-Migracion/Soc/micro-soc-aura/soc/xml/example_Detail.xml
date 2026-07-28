@@ -1,0 +1,27 @@
+<soap:Envelope xmlns:soap="http://schemas.xmlsoap.org/soap/envelope/">
+    <soap:Body>
+        <ns2:getUserComplaintHandlingScenarioDetailFromSEQResponse xmlns:ns2="http://com.assistance.cem.huawei.com/">
+            <return>&lt;?xml version="1.0" encoding="UTF-8" ?&gt;
+&lt;Record&gt;
+&lt;result code= "0" message="success"&gt;&lt;/result&gt;
+&lt;data&gt;
+&lt;periodTime&gt;Time Period:2025-05-15 00:00:00~2025-05-15 23:59:00&lt;/periodTime&gt;
+&lt;chart category="Service Quality Issues Detail" name="Voice_CCA Detail-Signal Plane"&gt;
+    &lt;dataset&gt;
+            &lt;data MNC="123" Roamingstatus="No Roaming" Devicemodel="IPHONE 15 PRO MAX(A3106)" Devicebrand="APPLE" CauseDescription="--" Roamingoperator="--" IMSI="73212362702****" Begintime="2025-05-15 17:03:29" Roamingdirection="--" Cell="732123A8B7633" Status="Success" Failsceneid="105,1,255,255,14" PeerNumber="316651****" CI="A8B7633" Deviceswversion="08" IMEI="35610350260****" MCC="732" CallDuration="0" SAI_CGI_ECGI_DEC="--" DeviceOS="iOS" LAC="2203" Accesstype="4G" Endtime="2025-05-15 17:03:40" Transaction="volte moc" Cellname="--" statusforsrv="0" Roamingcountry="--" Apn="--" /&gt;
+            &lt;data MNC="--" Roamingstatus="No Roaming" Devicemodel="IPHONE 15 PRO MAX(A3106)" Devicebrand="APPLE" CauseDescription="--" Roamingoperator="--" IMSI="73212362702****" Begintime="2025-05-15 14:51:16" Roamingdirection="--" Cell="732123A8B7633" Status="Success" Failsceneid="105,200,255,255,14" PeerNumber="317404****" CI="A8B7633" Deviceswversion="08" IMEI="35610350260****" MCC="--" CallDuration="406000" SAI_CGI_ECGI_DEC="--" DeviceOS="iOS" LAC="2203" Accesstype="4G" Endtime="2025-05-15 14:58:09" Transaction="volte moc" Cellname="--" statusforsrv="0" Roamingcountry="--" Apn="--" /&gt;
+            &lt;data MNC="--" Roamingstatus="No Roaming" Devicemodel="IPHONE 15 PRO MAX(A3106)" Devicebrand="APPLE" CauseDescription="--" Roamingoperator="--" IMSI="73212362702****" Begintime="2025-05-15 14:30:36" Roamingdirection="--" Cell="732123509166C" Status="Success" Failsceneid="105,2,255,255,14" PeerNumber="318244****" CI="509166C" Deviceswversion="08" IMEI="35610350260****" MCC="--" CallDuration="1199000" SAI_CGI_ECGI_DEC="732-123-330006-108" DeviceOS="iOS" LAC="2203" Accesstype="4G" Endtime="2025-05-15 14:34:16" Transaction="volte moc" Cellname="L_PER-330006_108" statusforsrv="0" Roamingcountry="--" Apn="--" /&gt;
+            &lt;data MNC="--" Roamingstatus="No Roaming" Devicemodel="IPHONE 15 PRO MAX(A3106)" Devicebrand="APPLE" CauseDescription="--" Roamingoperator="--" IMSI="73212362702****" Begintime="2025-05-15 14:24:09" Roamingdirection="--" Cell="732123509166C" Status="Success" Failsceneid="105,200,255,255,14" PeerNumber="318306****" CI="509166C" Deviceswversion="08" IMEI="35610350260****" MCC="--" CallDuration="1200000" SAI_CGI_ECGI_DEC="732-123-330006-108" DeviceOS="iOS" LAC="2203" Accesstype="4G" Endtime="2025-05-15 14:27:09" Transaction="volte moc" Cellname="L_PER-330006_108" statusforsrv="0" Roamingcountry="--" Apn="--" /&gt;
+    &lt;/dataset&gt;
+&lt;/chart&gt;
+&lt;chart category="Fault Description" name="Fault Detail"&gt;
+    &lt;cause  FaultReason="--" FaultTimes="1"/&gt;
+    &lt;suggestions&gt;
+        &lt;data SceneDescription="" Suggestion="--"/&gt;
+    &lt;/suggestions&gt;
+&lt;/chart&gt;
+&lt;/data&gt;
+&lt;/Record&gt;</return>
+        </ns2:getUserComplaintHandlingScenarioDetailFromSEQResponse>
+    </soap:Body>
+</soap:Envelope>

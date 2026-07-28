@@ -1,0 +1,70 @@
+[
+    [
+        {
+            "MSISDN": "317372****",
+            "IMSI": "73212362702****",
+            "Roaming": "Local",
+            "IMEI": "35610350260****",
+            "DeviceModel": "IPHONE 15 PRO MAX(A3106)",
+            "DeviceBrand": "APPLE",
+            "DeviceOS": "iOS",
+            "DeviceMode": "2G/3G/LTE/NR",
+            "VoLTE": "Support",
+            "DeviceReplaceTime": "--",
+            "DeviceReplace": "--",
+            "OSChangeTime": "--",
+            "OSChange": "--",
+            "Type": "--",
+            "Customer Grade": "--",
+            "Prepaid": "--",
+            "PRIMARY OFFERING": "--",
+            "CEI": "67"
+        }
+    ],
+    [
+        {
+            "Counter": "Voice Success",
+            "Value": "7",
+            "unit": "times"
+        },
+        {
+            "Counter": "Voice Failures",
+            "Value": "0",
+            "unit": "times"
+        }
+    ],
+    [
+        {
+            "MSISDN": "--",
+            "IMSI": "--",
+            "Roaming": "--",
+            "IMEI": "--",
+            "DeviceModel": "--",
+            "DeviceBrand": "--",
+            "DeviceOS": "--",
+            "DeviceMode": "--",
+            "VoLTE": "--",
+            "DeviceReplaceTime": "--",
+            "DeviceReplace": "--",
+            "OSChangeTime": "--",
+            "OSChange": "--",
+            "Type": "--",
+            "Customer Grade": "--",
+            "Prepaid": "--",
+            "PRIMARY OFFERING": "--",
+            "CEI": "--"
+        }
+    ],
+    [
+        {
+            "Counter": "Voice Success",
+            "Value": "0",
+            "unit": "times"
+        },
+        {
+            "Counter": "Voice Failures",
+            "Value": "0",
+            "unit": "times"
+        }
+    ]
+]

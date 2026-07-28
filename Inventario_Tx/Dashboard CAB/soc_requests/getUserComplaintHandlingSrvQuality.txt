@@ -1,0 +1,23 @@
+<soapenv:Envelope xmlns:soapenv="http://schemas.xmlsoap.org/soap/envelope/" xmlns:com="http://com.assistance.cem.huawei.com/">
+<soapenv:Header>
+   <auth:authentication xmlns:auth="http://seq.huawei.com/authentication">
+	  <auth:loginId>{}</auth:loginId>
+	  <auth:password>{}</auth:password>
+	  <auth:timestamp>{}</auth:timestamp>
+   </auth:authentication>
+</soapenv:Header>
+   <soapenv:Body>
+	  <com:getUserComplaintHandlingSrvQualityFromSEQ>
+		 <!--Optional:-->
+		 <msisdn>{}</msisdn>
+		 <!--Optional:-->
+		 <imsi></imsi>
+		 <startTime>{}</startTime>
+		 <endTime>{}</endTime>
+		 <!--Optional:-->
+		 <extend></extend>
+		 <!--Optional:-->
+		 <complaintScene>{}</complaintScene>
+	  </com:getUserComplaintHandlingSrvQualityFromSEQ>
+   </soapenv:Body>
+</soapenv:Envelope>

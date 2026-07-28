@@ -1,0 +1,16 @@
+{
+    "status": "success",
+    "detail": null,
+    "data": {
+        "Cliente": "IJ. Oscar Guerrero ",
+        "Línea Afectada": "3164956456",
+        "Tipificación": "COBERTURA O SENAL VOZ",
+        "Originador": "RAUL GARCIA",
+        "Fecha Creación": "2024-12-10 01:25:05",
+        "Días Transcurridos": 189,
+        "Latitud": 5.651895,
+        "Longitud": -74.157205,
+        "Notas": "Tiempo máximo de atención: 300 Horas de domingo a domingo las 24 horas\nTeléfono de contacto asesor/ originador: 3187073564\nSegmento: Empresas\nMarca y modelo del Telefono: Samsung A32\nDireccion en la que se presenta el error: 5.651895, -74.157205\nCoordenadas decimales Latitud: 5.653198\nCoordenadas decimales Longitud:  -74.156654\nTelefono de contacto alternativo: 3136621153 \nPQR: No\nEquipo Traido: No\nTipo documento: Nit\nNo documento del cliente: 800141397\nNombre del Cliente: IJ. Oscar Guerrero \nLinea que presenta la falla: 3164956456\nEmpresa: Policía Nacional\nFecha de portabilidad: \nTipo de Requerimiento: Validación de Cobertura por negociación B2B en curso\nDescripción de la solicitud: Cordial saludo, se solicita validar la cobertura de voz y datos en San Pablo de Borbur - Boyacá. El usuario manifiesta que se han presentado fallas en toda la zona indicando que los equipos se queda sin señal, refiere intermitencia en datos.\nCoordenadas: 5.653198, -74.156654,\t5.651895, -74.157205, 5.649861, -74.158889\ty 5.653494, -74.155732\nLineas: 3164956456 y 3177008351\nContactos para pruebas: IJ. Oscar Guerrero 3136621153 – PT. Maribel Casas 3134163421",
+        "Status": "Assigned"
+    }
+}

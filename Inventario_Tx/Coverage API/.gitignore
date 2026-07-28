@@ -1,0 +1,9 @@
+.env
+create_config_file.py
+main.bat
+
+/__pycache__
+/venv
+
+datasets/*
+!datasets

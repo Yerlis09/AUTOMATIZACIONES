@@ -1,0 +1,10 @@
+[theme]
+base="light"
+primaryColor="#019DF4"
+secondaryBackgroundColor="#F2F4FF"
+
+[client]
+showSidebarNavigation = false
+
+[server]
+headless = true

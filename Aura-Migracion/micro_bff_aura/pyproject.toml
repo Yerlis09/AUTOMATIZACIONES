@@ -1,0 +1,15 @@
+[project]
+name = "micro-bff-aura"
+version = "0.1.0"
+description = "Add your description here"
+readme = "README.md"
+requires-python = ">=3.13"
+dependencies = [
+    "drf-yasg>=1.21.10",
+    "microservice-aura-config",
+    "pandas",
+    "requests>=2.32.3",
+]
+
+[tool.uv.sources]
+microservice-aura-config = { git = "https://github.com/JRodriguezAmaris/microservice-aura-config" }

@@ -1,0 +1,64 @@
+{
+	"info": {
+		"_postman_id": "e22c4857-49c8-4f90-ae50-9e2c7290fd95",
+		"name": "Micro-Maximo-Aura",
+		"schema": "https://schema.getpostman.com/json/collection/v2.0.0/collection.json",
+		"_exporter_id": "14107570"
+	},
+	"item": [
+		{
+			"name": "query_perfomance",
+			"request": {
+				"auth": {
+					"type": "basic",
+					"basic": {
+						"password": "restusr2023",
+						"username": "restusr"
+					}
+				},
+				"method": "GET",
+				"header": [],
+				"url": {
+					"raw": "http://10.80.123.11:8001/maximo/oslc/os/RESTINCIDENT?savedQuery=INCIDENT:RESTQCINUM&oslc.select=ticketid,description,status,cinum,hierarchypath,affectedstart,affectedfinish,            rel.classstructure{description},rel.incidentmultiassetloci_afec{multiid,duration,cinum}&opmodeor=1&oslc.where=REP_MULTIASSETLOCCI.CINUM=\"MLR_TRIS_570019_009\"&",
+					"protocol": "http",
+					"host": [
+						"10",
+						"80",
+						"123",
+						"11"
+					],
+					"port": "8001",
+					"path": [
+						"maximo",
+						"oslc",
+						"os",
+						"RESTINCIDENT"
+					],
+					"query": [
+						{
+							"key": "savedQuery",
+							"value": "INCIDENT:RESTQCINUM"
+						},
+						{
+							"key": "oslc.select",
+							"value": "ticketid,description,status,cinum,hierarchypath,affectedstart,affectedfinish,            rel.classstructure{description},rel.incidentmultiassetloci_afec{multiid,duration,cinum}"
+						},
+						{
+							"key": "opmodeor",
+							"value": "1"
+						},
+						{
+							"key": "oslc.where",
+							"value": "REP_MULTIASSETLOCCI.CINUM=\"MLR_TRIS_570019_009\""
+						},
+						{
+							"key": "",
+							"value": null
+						}
+					]
+				}
+			},
+			"response": []
+		}
+	]
+}

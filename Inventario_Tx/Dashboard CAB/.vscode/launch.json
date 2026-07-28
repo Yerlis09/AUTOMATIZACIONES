@@ -1,0 +1,20 @@
+{
+    "version": "0.2.0",
+    "configurations": [
+      {"name":"Python Debugger: Flask","type":"debugpy","request":"launch","module":"flask","env":{"FLASK_APP":"app.py","FLASK_DEBUG":"1"},"args":["run","--no-debugger","--no-reload"],"jinja":true,"autoStartBrowser":false},
+      {
+        "name": "Django Test Debug",
+        "type": "debugpy",
+        "request": "launch",
+        "program": "${workspaceFolder}/manage.py",
+        "args": ["test", 
+        "apps.maximo.test.test_acbt",
+       "--settings=micro_maximo_aura.settings.test_local",
+       "--keepdb"],   
+        "django": true,
+        "justMyCode": false,
+        "console": "integratedTerminal"
+      }
+    ]
+  }
+  

@@ -1,0 +1,10 @@
+pandas==2.0.3
+plotly==5.15.0
+SQLAlchemy==2.0.20
+psycopg2==2.9.7
+streamlit==1.39.0
+cryptography==41.0.3
+python-decouple==3.8
+python-dotenv==1.0.1
+xlsxwriter==3.2.0
+streamlit-ldap-authenticator==0.2.6

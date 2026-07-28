@@ -1,0 +1,19 @@
+# Ignorar entorno local
+.venv/
+__pycache__/
+*.py[cod]
+*.log
+
+# Ignorar Git, VSCode, Pipenv, etc.
+.git/
+.gitignore
+.vscode/
+.idea/
+Dockerfile*
+docker-compose*.yml
+
+# Otros posibles artefactos pesados
+*.sqlite3
+node_modules/
+dist/
+build/

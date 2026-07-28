@@ -1,0 +1,10 @@
+site_name: 'aura-front-end'
+
+nav:
+  - Home: index.md
+  - Description: 01-Descripcion-General-de-la-Integracion.md
+  - App-Login: 02-Pantalla-de-Autenticacion.md
+  - Dashboard-Designer: 03-Dashboard-Designer.md
+
+plugins:
+  - techdocs-core

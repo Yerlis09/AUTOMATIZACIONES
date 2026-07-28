@@ -1,0 +1,18 @@
+{
+  "CINUM": "cinum",
+  "STATUS": "status",
+  "CILOCATION": "cilocation",
+  "PERSONGROUP": "persongroup",
+  "CAPA": "capa",
+  "CRITICIDAD": "criticidad",
+  "DIR_IP": "dir_ip",
+  "FABRICANTE": "fabricante",
+  "ID_BGP_MPLS": "id_bgp_mpls",
+  "MODELO": "modelo",
+  "NOMBRE_OSS": "nombre_oss",
+  "OBSOLECENCIA": "obsolescencia",
+  "PARCHADO": "parchado",
+  "SITIO": "sitio",
+  "TIPO_SITIO": "tipo_sitio",
+  "UBI_FILA": "ubi_fila"
+}

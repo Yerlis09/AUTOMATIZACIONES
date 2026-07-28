@@ -1,0 +1,134 @@
+[
+  {
+    "model": "auth.permission",
+    "pk": 25,
+    "fields": {
+      "name": "Can view soc details",
+      "content_type": 7,
+      "codename": "get_details"
+    }
+  },
+  {
+    "model": "auth.permission",
+    "pk": 26,
+    "fields": {
+      "name": "Can view soc device events",
+      "content_type": 7,
+      "codename": "get_device_events"
+    }
+  },
+  {
+    "model": "auth.permission",
+    "pk": 27,
+    "fields": {
+      "name": "Can view soc summary",
+      "content_type": 7,
+      "codename": "get_summary"
+    }
+  },
+  {
+    "model": "auth.permission",
+    "pk": 28,
+    "fields": {
+      "name": "Can view soc cells data",
+      "content_type": 7,
+      "codename": "get_cells_data"
+    }
+  },
+  {
+    "model": "auth.permission",
+    "pk": 29,
+    "fields": {
+      "name": "Can view remedy incident",
+      "content_type": 8,
+      "codename": "get_incident_info_view"
+    }
+  },
+  {
+    "model": "auth.permission",
+    "pk": 30,
+    "fields": {
+      "name": "Can add remedy worklog",
+      "content_type": 8,
+      "codename": "add_note_to_incident_view"
+    }
+  },
+  {
+    "model": "auth.permission",
+    "pk": 31,
+    "fields": {
+      "name": "Can change remedy incident status",
+      "content_type": 8,
+      "codename": "resolve_incident_view"
+    }
+  },
+  {
+    "model": "auth.permission",
+    "pk": 32,
+    "fields": {
+      "name": "Can view remedy incident status",
+      "content_type": 8,
+      "codename": "get_incident_status_view"
+    }
+  },
+  {
+    "model": "auth.group",
+    "pk": 1,
+    "fields": {
+      "name": "AuraAdmin",
+      "permissions": [
+          25, 26, 27, 28
+      ]
+    }
+  },
+  {
+    "model": "auth.group",
+    "pk": 2,
+    "fields": {
+      "name": "AuraQA",
+      "permissions": [
+          25, 26, 27, 28
+      ]
+    }
+  },
+  {
+    "model": "auth.group",
+    "pk": 3,
+    "fields": {
+      "name": "AuraTec",
+      "permissions": [
+          25, 26, 27, 28
+      ]
+    }
+  },
+  {
+    "model": "auth.group",
+    "pk": 4,
+    "fields": {
+      "name": "AuraUser",
+      "permissions": [
+          25, 26, 27, 28
+      ]
+    }
+  },
+  {
+    "model": "auth.group",
+    "pk": 5,
+    "fields": {
+      "name": "Aura_Aliados_B2B",
+      "permissions": [
+          25, 26, 27, 28
+      ]
+    }
+  },
+  {
+    "model": "auth.group",
+    "pk": 6,
+    "fields": {
+      "name": "Aura_Aliados_B2C",
+      "permissions": [
+          25, 26, 27, 28
+      ]
+    }
+  }
+]

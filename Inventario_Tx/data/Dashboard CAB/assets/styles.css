@@ -1,0 +1,117 @@
+@import url('https://fonts.googleapis.com/css2?family=Roboto:wght@100;200;300;400;500;900&display=swap');
+
+body {
+    font-family: "Roboto" !important;
+    font-weight: 300;
+}
+
+.mantine-m78iz4 {
+    width: 250px;
+    position: fixed;
+}
+
+.mantine-cmp7wy {
+    text-align: center;
+}
+
+button {
+    border-radius: 5px;
+}
+
+.mantine-14tvve9 {
+    background-color: white;
+}
+
+.mantine-w29q45 {
+    color: white;
+}
+
+.mantine-rgw2m6 {
+    height: inherit;
+}
+
+.mantine-gyncl {
+    background-color: #f5f7fa;
+}
+
+.mantine-137kca9 {
+    height: 12rem;
+}
+
+.mantine-jl3r5k {
+    padding-top: 0;
+}
+
+.mantine-1vech0b {
+    padding: 6px 8px !important;
+    font-size: 14px;
+}
+
+.mantine-b876ks tbody tr td {
+    padding: 2px 10px;
+}
+
+.mantine-b876ks thead th:last-of-type, .mantine-b876ks tbody td:last-of-type {
+    text-align: end;
+}
+
+.mantine-qo1k2 {
+    font-weight: 400;
+}
+
+.mantine-hz86fr {
+    font-weight: 500;
+}
+
+.mantine-ittua2 {
+    font-weight: 400;
+}
+
+.mantine-1s0jndf {
+    text-transform: capitalize;
+    font-weight: 500;
+}
+
+.mantine-1jc5t4g {
+    font-size: 14px;
+    font-weight: 400;
+}
+
+.mantine-x9lvds::placeholder {
+    color: #757575;
+    opacity: 1;
+}
+
+.mantine-j4opqp::placeholder {
+    color: #757575;
+    opacity: 1;
+}
+
+.mantine-1xp1att {
+    color: black;
+    font-weight: bolder;
+}
+
+.mantine-1fx05pq {
+    color: #000000;
+}
+
+#sidebar:hover {
+    width: 300px;
+}
+
+#sidebar:hover #sidebar-logo {
+    width: 150px;
+    height: 30px;
+    background-image: url("/assets/telefonica_blue.png");
+    background-size:100% 100%;
+}
+ 
+#sidebar-logo {
+    width: 30px;
+    height: 30px;
+    margin-left: auto;
+    margin-right: auto;
+    background-image: url("/assets/telefonica-4.svg");
+    background-size:100% 100%;
+}

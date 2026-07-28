@@ -1,0 +1,16 @@
+2026-05-30 03:00:07,997 - INFO - ===== MEDUX ETL PROCESS STARTED =====
+2026-05-30 03:00:08,044 - INFO - Database max date: 2026-05-26, Today: 2026-05-30
+2026-05-30 03:00:08,044 - INFO - Date range generated: ['2026-05-27', '2026-05-28', '2026-05-29']
+2026-05-30 03:00:08,044 - INFO - Processing date: 2026-05-27
+2026-05-30 03:02:42,852 - INFO - [AMBITS] Generando ambit_summary | schema=medux | table=mayo_2026 | date=2026-05-27
+2026-05-30 03:02:49,076 - INFO - [AMBITS] ambit_summary actualizado correctamente
+2026-05-30 03:02:49,076 - INFO - Finished date 2026-05-27
+2026-05-30 03:02:49,076 - INFO - Processing date: 2026-05-28
+2026-05-30 03:05:04,668 - INFO - [AMBITS] Generando ambit_summary | schema=medux | table=mayo_2026 | date=2026-05-28
+2026-05-30 03:05:10,117 - INFO - [AMBITS] ambit_summary actualizado correctamente
+2026-05-30 03:05:10,117 - INFO - Finished date 2026-05-28
+2026-05-30 03:05:10,117 - INFO - Processing date: 2026-05-29
+2026-05-30 03:07:16,250 - INFO - [AMBITS] Generando ambit_summary | schema=medux | table=mayo_2026 | date=2026-05-29
+2026-05-30 03:07:21,940 - INFO - [AMBITS] ambit_summary actualizado correctamente
+2026-05-30 03:07:21,940 - INFO - Finished date 2026-05-29
+2026-05-30 03:07:21,940 - INFO - ===== MEDUX ETL PROCESS COMPLETED SUCCESSFULLY =====

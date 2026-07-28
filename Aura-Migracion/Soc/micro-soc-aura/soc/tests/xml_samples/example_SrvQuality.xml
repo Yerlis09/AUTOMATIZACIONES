@@ -1,0 +1,28 @@
+<soap:Envelope xmlns:soap="http://schemas.xmlsoap.org/soap/envelope/">
+    <soap:Body>
+        <ns2:getUserComplaintHandlingSrvQualityFromSEQResponse xmlns:ns2="http://com.assistance.cem.huawei.com/">
+            <return>&lt;?xml version="1.0" encoding="UTF-8" ?&gt;
+&lt;Record&gt;
+&lt;result code="0" message="success"&gt;&lt;/result&gt;
+&lt;data&gt;
+&lt;periodTime&gt;Time Period:2025-05-16 00:00:00~2025-05-16 01:06:00&lt;/periodTime&gt;
+&lt;chart  category="label" name="UserInfo" &gt;
+    &lt;dataset&gt;
+        &lt;data  MSISDN="316495****" IMSI="73212366684****" Roaming="Local" IMEI="35025739181****" DeviceModel="SM-A325M(GALAXY A32)" DeviceBrand="SAMSUNG" DeviceOS="Android" DeviceMode="2G/3G/LTE" VoLTE="Support" DeviceReplaceTime="--" DeviceReplace="--" OSChangeTime="--" OSChange="--" Customer Type="--" Customer Grade="--" Prepaid="--" PRIMARY OFFERING="--" CEI="--"/&gt;
+    &lt;/dataset&gt;
+&lt;/chart&gt; 
+&lt;chart category="Overall Quality" name="Counter"&gt;
+    &lt;dataset&gt;
+            &lt;data Counter="Data User Success" Value="9" unit="times"/&gt;
+            &lt;data Counter="Data User Failures" Value="0" unit="times"/&gt;
+            &lt;data Counter="Data Signaling Success" Value="0" unit="times"/&gt;
+            &lt;data Counter="Data Signaling Failures" Value="0" unit="times"/&gt;
+            &lt;data Counter="MMS Success" Value="0" unit="times"/&gt;
+            &lt;data Counter="MMS Failure" Value="0" unit="times"/&gt;
+    &lt;/dataset&gt;
+&lt;/chart&gt;
+&lt;/data&gt;
+&lt;/Record&gt;</return>
+        </ns2:getUserComplaintHandlingSrvQualityFromSEQResponse>
+    </soap:Body>
+</soap:Envelope>
